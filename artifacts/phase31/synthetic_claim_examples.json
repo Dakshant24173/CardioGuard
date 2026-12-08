@@ -1,0 +1,154 @@
+{
+  "synthetic_only": true,
+  "clinical_validation": false,
+  "examples": [
+    {
+      "schema_version": "1.1",
+      "report_id": "synthetic-example-1",
+      "original_report": "Sinus rhythm at 78 bpm. No AF. Mild ST depression in leads II, III and aVF.",
+      "claims": [
+        {
+          "schema_version": "1.1",
+          "claim_id": "claim_0001_0_23",
+          "finding": "sinus_rhythm",
+          "polarity": "positive",
+          "certainty": "definite",
+          "lead_localization": null,
+          "severity": null,
+          "original_text": "Sinus rhythm at 78 bpm.",
+          "location": null,
+          "rate_or_qualifier": "78 bpm",
+          "source_start": 0,
+          "source_end": 23,
+          "normalization_status": "normalized"
+        },
+        {
+          "schema_version": "1.1",
+          "claim_id": "claim_0002_24_30",
+          "finding": "atrial_fibrillation",
+          "polarity": "negative",
+          "certainty": "definite",
+          "lead_localization": null,
+          "severity": null,
+          "original_text": "No AF.",
+          "location": null,
+          "rate_or_qualifier": null,
+          "source_start": 24,
+          "source_end": 30,
+          "normalization_status": "normalized"
+        },
+        {
+          "schema_version": "1.1",
+          "claim_id": "claim_0003_31_75",
+          "finding": null,
+          "polarity": "positive",
+          "certainty": "definite",
+          "lead_localization": [
+            "II",
+            "III",
+            "aVF"
+          ],
+          "severity": "Mild",
+          "original_text": "Mild ST depression in leads II, III and aVF.",
+          "location": "in leads II, III and aVF",
+          "rate_or_qualifier": null,
+          "source_start": 31,
+          "source_end": 75,
+          "normalization_status": "partially_normalized"
+        }
+      ],
+      "parser_version": "rules-0.1.0"
+    },
+    {
+      "schema_version": "1.1",
+      "report_id": "synthetic-example-2",
+      "original_report": "Possible AF or sinus tachycardia.",
+      "claims": [
+        {
+          "schema_version": "1.1",
+          "claim_id": "claim_0001_0_33",
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "possible",
+          "lead_localization": null,
+          "severity": null,
+          "original_text": "Possible AF or sinus tachycardia.",
+          "location": null,
+          "rate_or_qualifier": null,
+          "source_start": 0,
+          "source_end": 33,
+          "normalization_status": "normalized"
+        },
+        {
+          "schema_version": "1.1",
+          "claim_id": "claim_0002_0_33",
+          "finding": "sinus_tachycardia",
+          "polarity": "positive",
+          "certainty": "possible",
+          "lead_localization": null,
+          "severity": null,
+          "original_text": "Possible AF or sinus tachycardia.",
+          "location": null,
+          "rate_or_qualifier": null,
+          "source_start": 0,
+          "source_end": 33,
+          "normalization_status": "normalized"
+        }
+      ],
+      "parser_version": "rules-0.1.0"
+    },
+    {
+      "schema_version": "1.1",
+      "report_id": "synthetic-example-3",
+      "original_report": "Normal ECG. Irregular rhythm. Mobitz II block.",
+      "claims": [
+        {
+          "schema_version": "1.1",
+          "claim_id": "claim_0001_0_11",
+          "finding": null,
+          "polarity": "positive",
+          "certainty": "definite",
+          "lead_localization": null,
+          "severity": null,
+          "original_text": "Normal ECG.",
+          "location": null,
+          "rate_or_qualifier": "Normal",
+          "source_start": 0,
+          "source_end": 11,
+          "normalization_status": "partially_normalized"
+        },
+        {
+          "schema_version": "1.1",
+          "claim_id": "claim_0002_12_29",
+          "finding": null,
+          "polarity": "positive",
+          "certainty": "definite",
+          "lead_localization": null,
+          "severity": null,
+          "original_text": "Irregular rhythm.",
+          "location": null,
+          "rate_or_qualifier": null,
+          "source_start": 12,
+          "source_end": 29,
+          "normalization_status": "partially_normalized"
+        },
+        {
+          "schema_version": "1.1",
+          "claim_id": "claim_0003_30_46",
+          "finding": null,
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "lead_localization": null,
+          "severity": null,
+          "original_text": "Mobitz II block.",
+          "location": null,
+          "rate_or_qualifier": null,
+          "source_start": 30,
+          "source_end": 46,
+          "normalization_status": "unrecognized"
+        }
+      ],
+      "parser_version": "rules-0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "app_test_is_not_manual_transfer_evidence": true,
+  "browser_control": "Unavailable: local browser use is disabled in Work settings",
+  "configuration": {
+    "bind": "127.0.0.1",
+    "cors": true,
+    "file_watcher": "none",
+    "header_content_limit_bytes": 4096,
+    "max_upload_mib": 1,
+    "signal_content_limit_bytes": 24000,
+    "xsrf": true
+  },
+  "current_server_check": {
+    "bind": "127.0.0.1:8501",
+    "health_endpoint": "/_stcore/health",
+    "health_response": "ok",
+    "root_http_status": 200,
+    "root_response_bytes": 7863,
+    "stderr_bytes": 0,
+    "stdout_bytes": 0,
+    "stopped_after_check": true,
+    "temporary_streamlit_server_started": true
+  },
+  "diagnosis": "Not resolved: HTTP startup/health passed, but there was no browser or WebSocket protocol trace; no application-side cause can be confirmed. Previous failure occurred before confirmed inference start.",
+  "inference_execution_model": "Synchronous Streamlit script call with isolated subprocess and fixed 120-second timeout; existing failure evidence does not implicate this stage. No async queue or timeout relaxation added.",
+  "manual_browser_upload_verified": false,
+  "phase": "6.3-extension",
+  "previous_failure": {
+    "cause_seen": "in-app file chooser stalled; WebSocket closed with code 1006; session returned to Overview",
+    "elapsed_seconds": 642.956,
+    "manual_inference_started": false
+  },
+  "private_ecg_or_report_content_captured": false,
+  "websocket_stability_verified": false
+}

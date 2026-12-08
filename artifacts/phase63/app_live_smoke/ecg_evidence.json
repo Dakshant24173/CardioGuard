@@ -1,0 +1,697 @@
+{
+  "approved_targets": [
+    {
+      "canonical_finding": "atrial_fibrillation",
+      "class_index": 4,
+      "model_class": "AFIB",
+      "raw_probability": 4.262502625351772e-05
+    },
+    {
+      "canonical_finding": "sinus_bradycardia",
+      "class_index": 59,
+      "model_class": "SBRAD",
+      "raw_probability": 0.0005692398990504444
+    },
+    {
+      "canonical_finding": "sinus_rhythm",
+      "class_index": 61,
+      "model_class": "SR",
+      "raw_probability": 0.9749876856803894
+    },
+    {
+      "canonical_finding": "sinus_tachycardia",
+      "class_index": 62,
+      "model_class": "STACH",
+      "raw_probability": 0.0001816354924812913
+    }
+  ],
+  "calibration": {
+    "reason": "Raw multilabel crop-max scores have no validated calibration or operating cutoff",
+    "status": "unassessed"
+  },
+  "clinical_diagnostic_validity": {
+    "reason": "Ten-record archived parity is numerical reproduction only",
+    "status": "unassessed"
+  },
+  "contract_type": "cardioguard.ecg_evidence",
+  "evidence_id": "ecg-exp0:8:6fc0f1d7321a1e3a77e89601c6c42d98ec4a651d9f98f3d7dffd7964f2e7518e",
+  "evidence_origin": "saved_inference",
+  "inference": {
+    "aggregation": "classwise maximum of sigmoid probabilities after crop forward passes",
+    "evaluation_mode": true,
+    "gradient_tracking": false,
+    "implementation": [
+      {
+        "path": "src/cardioguard/preprocessing.py",
+        "sha256": "d78819be0213cea490396071331e0fd495d9ae10da6e2a11ae86e6fd0dc11cdc"
+      },
+      {
+        "path": "src/cardioguard/ecg_inference.py",
+        "sha256": "d78c4ada084235969c367ad225f2fc16e36c09d5b64169481265f2137190c54b"
+      },
+      {
+        "path": "scripts/run_single_record_inference.py",
+        "sha256": "6628a10256fed9cfa0cf7cc962f8743404b143400b5353fecc1eefa1449884af"
+      }
+    ],
+    "model_execution_in_adapter": false,
+    "runtime_packages": {
+      "fastai": "1.0.59",
+      "matplotlib": "3.1.1",
+      "numpy": "1.17.2",
+      "pandas": "0.25.2",
+      "pip": "24.0",
+      "scikit-learn": "0.21.3",
+      "scipy": "1.3.1",
+      "torch": "1.2.0+cpu",
+      "wfdb": "2.2.1"
+    },
+    "runtime_python": "3.7.4",
+    "score_semantics": "uncalibrated_multilabel_sigmoid_crop_max",
+    "source_report": {
+      "path": "session://18d970845d7348e2990c22fcad745a1c/inference_report.json",
+      "sha256": "6fc0f1d7321a1e3a77e89601c6c42d98ec4a651d9f98f3d7dffd7964f2e7518e"
+    },
+    "strict_loading": true
+  },
+  "input_validation": {
+    "basis": "Fresh Phase 6.3 checks by the unchanged Phase 2.3 runner on an uploaded checksum-matched original PTB-XL record; not a clinical quality assessment",
+    "reasons": [],
+    "status": "valid"
+  },
+  "limitations": [
+    "numerical_reproduction_only",
+    "uncalibrated_scores",
+    "signal_quality_unassessed",
+    "temporal_applicability_unassessed",
+    "clinical_validity_unassessed",
+    "four_finding_scope_only",
+    "short_recording",
+    "no_verification_verdict",
+    "fresh_execution_on_verified_ptbxl_upload_only"
+  ],
+  "model": {
+    "architecture": "fastai_xresnet1d101",
+    "encoder": {
+      "path": "artifacts/ptbxl_exp0_audit/recovery_sources/original_mlb.pkl",
+      "sha256": "d7d209e072c4c09500a53f6d86b7671f73fc3a11a639153dec7bfefd3037a25b"
+    },
+    "experiment": "exp0",
+    "identity_basis": "pinned_bundle_and_saved_report_hashes",
+    "official_commit": "903cadc903772b7800fa17f1556c6a320de45fd3",
+    "output_dimension": 71,
+    "scaler": {
+      "path": "artifacts/ptbxl_exp0_audit/recovery_sources/original_standard_scaler.pkl",
+      "sha256": "3c5273f9b2375fcb8605382219b9f8b823d2cbb22334dccc6d3bc870b7f9173d"
+    },
+    "weights": {
+      "path": "artifacts/ptbxl_exp0_audit/output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth",
+      "sha256": "ca52f8c81308d9fb07ccbfca2a0f53db9007e8fb5c5de3c28b382d05d6c087cb"
+    }
+  },
+  "output_status": "available",
+  "output_unavailable_reason": null,
+  "preprocessing": {
+    "aggregation": "maximum of per-crop sigmoid probabilities",
+    "cast_order": "scaler transform at physical input precision, then float32",
+    "crop_count": 7,
+    "crop_ends": [
+      250,
+      375,
+      500,
+      625,
+      750,
+      875,
+      1000
+    ],
+    "crop_samples": 250,
+    "crop_starts": [
+      0,
+      125,
+      250,
+      375,
+      500,
+      625,
+      750
+    ],
+    "filters": [],
+    "input": {
+      "dtype": "float64",
+      "duration_seconds": 10.0,
+      "infinite_values": 0,
+      "lead_count": 12,
+      "lead_names": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "missing_values": 0,
+      "nan_values": 0,
+      "samples": 1000,
+      "sampling_frequency": 100.0,
+      "shape": [
+        1000,
+        12
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ]
+    },
+    "lead_reordering": false,
+    "model_input_dtype": "float32",
+    "model_input_shape": [
+      7,
+      12,
+      250
+    ],
+    "normalization": "saved_original_global_standard_scaler",
+    "resampling": false,
+    "stride_samples": 125,
+    "unit_conversion": false
+  },
+  "record": {
+    "dataset": "PTB-XL",
+    "dataset_release": "1.0.3",
+    "ecg_id": "8",
+    "input_files": [
+      {
+        "path": "00008_lr.dat",
+        "sha256": "8fbb29fe211d4fbfd718111c459efdcb6788bb5e9598a30961d98d54c7d490e7"
+      },
+      {
+        "path": "00008_lr.hea",
+        "sha256": "76578466fc1fb3813652a5642380b7eafb23aa5ad88aa1acb7217eb9b1d05941"
+      }
+    ],
+    "metadata_sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+    "patient_id": null,
+    "record_path": "records100/00000/00008_lr",
+    "strat_fold": null
+  },
+  "recording_time": {
+    "assurance": "unassessed",
+    "interval_end": null,
+    "interval_start": null,
+    "raw_value": null,
+    "reason": "Saved inference report contains no recording timestamp; acquisition timezone/clock reliability not established",
+    "source": null,
+    "source_field": null,
+    "status": "unknown",
+    "timestamp": null
+  },
+  "schema_version": "1.0",
+  "scores": [
+    {
+      "canonical_finding": null,
+      "class_index": 0,
+      "model_class": "1AVB",
+      "raw_probability": 0.000603294640313834
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 1,
+      "model_class": "2AVB",
+      "raw_probability": 3.4035625873229947e-08
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 2,
+      "model_class": "3AVB",
+      "raw_probability": 1.713264765612621e-07
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 3,
+      "model_class": "ABQRS",
+      "raw_probability": 0.3048551678657532
+    },
+    {
+      "canonical_finding": "atrial_fibrillation",
+      "class_index": 4,
+      "model_class": "AFIB",
+      "raw_probability": 4.262502625351772e-05
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 5,
+      "model_class": "AFLT",
+      "raw_probability": 1.5584583934469265e-06
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 6,
+      "model_class": "ALMI",
+      "raw_probability": 1.3840974133927375e-05
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 7,
+      "model_class": "AMI",
+      "raw_probability": 0.004780523478984833
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 8,
+      "model_class": "ANEUR",
+      "raw_probability": 7.404855568893254e-05
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 9,
+      "model_class": "ASMI",
+      "raw_probability": 0.0010456388117745519
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 10,
+      "model_class": "BIGU",
+      "raw_probability": 8.739559416426346e-05
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 11,
+      "model_class": "CLBBB",
+      "raw_probability": 2.8211528046995227e-07
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 12,
+      "model_class": "CRBBB",
+      "raw_probability": 3.7553948004642734e-06
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 13,
+      "model_class": "DIG",
+      "raw_probability": 5.33259935764363e-06
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 14,
+      "model_class": "EL",
+      "raw_probability": 0.0003305816790089011
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 15,
+      "model_class": "HVOLT",
+      "raw_probability": 0.0003525486681610346
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 16,
+      "model_class": "ILBBB",
+      "raw_probability": 0.00017894929624162614
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 17,
+      "model_class": "ILMI",
+      "raw_probability": 0.0009936988353729248
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 18,
+      "model_class": "IMI",
+      "raw_probability": 0.8177076578140259
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 19,
+      "model_class": "INJAL",
+      "raw_probability": 8.064112648753508e-07
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 20,
+      "model_class": "INJAS",
+      "raw_probability": 6.201151336426847e-06
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 21,
+      "model_class": "INJIL",
+      "raw_probability": 7.32811922254939e-10
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 22,
+      "model_class": "INJIN",
+      "raw_probability": 2.5619996790737787e-08
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 23,
+      "model_class": "INJLA",
+      "raw_probability": 8.727145228704103e-09
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 24,
+      "model_class": "INVT",
+      "raw_probability": 5.49784854229074e-05
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 25,
+      "model_class": "IPLMI",
+      "raw_probability": 1.9075869204243645e-05
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 26,
+      "model_class": "IPMI",
+      "raw_probability": 0.0009273624746128917
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 27,
+      "model_class": "IRBBB",
+      "raw_probability": 0.0021893938537687063
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 28,
+      "model_class": "ISCAL",
+      "raw_probability": 1.0537518392084166e-05
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 29,
+      "model_class": "ISCAN",
+      "raw_probability": 5.544855866901344e-06
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 30,
+      "model_class": "ISCAS",
+      "raw_probability": 2.326829417143017e-06
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 31,
+      "model_class": "ISCIL",
+      "raw_probability": 3.4691115615714807e-06
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 32,
+      "model_class": "ISCIN",
+      "raw_probability": 0.00021069453214295208
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 33,
+      "model_class": "ISCLA",
+      "raw_probability": 4.6356479288078845e-05
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 34,
+      "model_class": "ISC_",
+      "raw_probability": 4.5479286200134084e-05
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 35,
+      "model_class": "IVCD",
+      "raw_probability": 0.03784016892313957
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 36,
+      "model_class": "LAFB",
+      "raw_probability": 0.000725068966858089
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 37,
+      "model_class": "LAO/LAE",
+      "raw_probability": 0.004597065970301628
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 38,
+      "model_class": "LMI",
+      "raw_probability": 0.00013685470912605524
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 39,
+      "model_class": "LNGQT",
+      "raw_probability": 0.0007331957458518445
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 40,
+      "model_class": "LOWT",
+      "raw_probability": 0.0001556451024953276
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 41,
+      "model_class": "LPFB",
+      "raw_probability": 6.417617441911716e-06
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 42,
+      "model_class": "LPR",
+      "raw_probability": 0.0014241046737879515
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 43,
+      "model_class": "LVH",
+      "raw_probability": 0.0017098222160711884
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 44,
+      "model_class": "LVOLT",
+      "raw_probability": 0.0024176950100809336
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 45,
+      "model_class": "NDT",
+      "raw_probability": 0.004253017716109753
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 46,
+      "model_class": "NORM",
+      "raw_probability": 0.7480396628379822
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 47,
+      "model_class": "NST_",
+      "raw_probability": 0.0027968783397227526
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 48,
+      "model_class": "NT_",
+      "raw_probability": 0.0015782928094267845
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 49,
+      "model_class": "PAC",
+      "raw_probability": 0.013277754187583923
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 50,
+      "model_class": "PACE",
+      "raw_probability": 7.713178092672024e-06
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 51,
+      "model_class": "PMI",
+      "raw_probability": 4.649893071473343e-06
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 52,
+      "model_class": "PRC(S)",
+      "raw_probability": 7.83049654273782e-06
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 53,
+      "model_class": "PSVT",
+      "raw_probability": 2.480633725099324e-07
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 54,
+      "model_class": "PVC",
+      "raw_probability": 0.060990769416093826
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 55,
+      "model_class": "QWAVE",
+      "raw_probability": 0.16661767661571503
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 56,
+      "model_class": "RAO/RAE",
+      "raw_probability": 0.0003529229434207082
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 57,
+      "model_class": "RVH",
+      "raw_probability": 3.0564756343665067e-06
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 58,
+      "model_class": "SARRH",
+      "raw_probability": 0.0340360589325428
+    },
+    {
+      "canonical_finding": "sinus_bradycardia",
+      "class_index": 59,
+      "model_class": "SBRAD",
+      "raw_probability": 0.0005692398990504444
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 60,
+      "model_class": "SEHYP",
+      "raw_probability": 0.00017556535021867603
+    },
+    {
+      "canonical_finding": "sinus_rhythm",
+      "class_index": 61,
+      "model_class": "SR",
+      "raw_probability": 0.9749876856803894
+    },
+    {
+      "canonical_finding": "sinus_tachycardia",
+      "class_index": 62,
+      "model_class": "STACH",
+      "raw_probability": 0.0001816354924812913
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 63,
+      "model_class": "STD_",
+      "raw_probability": 0.002820962341502309
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 64,
+      "model_class": "STE_",
+      "raw_probability": 0.00017548518371768296
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 65,
+      "model_class": "SVARR",
+      "raw_probability": 0.00010689602640923113
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 66,
+      "model_class": "SVTAC",
+      "raw_probability": 8.893453014024999e-07
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 67,
+      "model_class": "TAB_",
+      "raw_probability": 0.0006359402323141694
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 68,
+      "model_class": "TRIGU",
+      "raw_probability": 6.972772825974971e-05
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 69,
+      "model_class": "VCLVH",
+      "raw_probability": 0.002282098401337862
+    },
+    {
+      "canonical_finding": null,
+      "class_index": 70,
+      "model_class": "WPW",
+      "raw_probability": 4.141111276112497e-05
+    }
+  ],
+  "signal": {
+    "dtype": "float64",
+    "duration_seconds": 10.0,
+    "infinite_values": 0,
+    "lead_count": 12,
+    "lead_order": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "missing_values": 0,
+    "nan_values": 0,
+    "sample_count": 1000,
+    "sampling_frequency_hz": 100.0,
+    "units": [
+      "mV",
+      "mV",
+      "mV",
+      "mV",
+      "mV",
+      "mV",
+      "mV",
+      "mV",
+      "mV",
+      "mV",
+      "mV",
+      "mV"
+    ]
+  },
+  "signal_quality": {
+    "reason": "Existing pipeline has no clinical signal-quality assessment",
+    "status": "unassessed"
+  },
+  "temporal_applicability": {
+    "reason": "No report/ECG time alignment is implemented",
+    "status": "unassessed"
+  }
+}

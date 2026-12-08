@@ -1,0 +1,50 @@
+{
+  "ambiguous_polarity": "Legacy-incompatible input is rejected; original enum remains an explicitly unvalidated scalar reference, not a clinical claim",
+  "attention_policy_canonical_sha256": "1da482c35e44d8720a26183e23936cdbf9c5c0ebff036d1b1bb0825e733ed572",
+  "attention_schema_sha256": "b554443d43a59769a1af49c3cfd059a9afa84febce64a8811e0a064ecbcb7986",
+  "clinical_performance_calculated": false,
+  "contract_type": "cardioguard.review_explanations",
+  "epoch_meaning": "Before-change preservation capture, fixed for deterministic replay; not a new runtime clock",
+  "evaluation_code_sha256": {
+    "scripts/evaluate_review_explanations.py": "6d1310a589a695d78b409cafaf8c0e36df41bf7ae9d5eb089e16f13076c6bf7f",
+    "src/cardioguard/review_attention.py": "c0f62f403c2a4067e63bae2650525369f8e79f7ac0eb2b643751c436e4c80f04",
+    "src/cardioguard/review_explanations.py": "376db7ef6bc324625c9e643976ad79c4cc6bf8adb5595f9e101894c9e15f54a0"
+  },
+  "evaluation_epoch_utc": "2026-11-08T21:24:20.200119+00:00",
+  "evaluation_version": "phase54-source-explanations-1.0",
+  "explanation_schema_sha256": "78707b123bced9b35796f8e0201aff2e7d18c142613fa8df0b2cb83062be5682",
+  "file_reference_limit": "Canonical object references resolve supplied objects; opaque/projection/file locators are not independent authentication",
+  "independent_human_annotation_claimed": false,
+  "phase": "5.4",
+  "policy_version": "phase54-verification-attention-1.0",
+  "schema_version": "1.0",
+  "six_questions": [
+    "report_claim",
+    "available_evidence",
+    "unavailable_evidence",
+    "remaining_limitations",
+    "abstention",
+    "prerequisites"
+  ],
+  "source_artifact_sha256": {
+    "artifacts/phase42/integration_results.json": "178d1c2b43ed69ceadd9ffd743cbc55d8a59188b3cd4a605d02a725bed879e36",
+    "artifacts/phase42/synthetic_integration_examples.json": "46eba7a0395dcbaa53fc7352ef8f073186626b30365100bbd744d9b0132630b0",
+    "artifacts/phase43/comparison_results.json": "676d8e5d19b5c3db2468338de1d7d7a050c0aab4bbcc93021360bf96857bcf1e",
+    "artifacts/phase43/synthetic_comparison_examples.json": "e50cc4c88a1a21beebea71a61b411d49205c07a2621d550590473f8daaced4c8",
+    "artifacts/phase44/pipeline_results.json": "66f2f1346ec8a0eacc8be689c4d5874d1f48339b1374a4909e485bbf03411bb0",
+    "artifacts/phase44/synthetic_pipeline_examples.json": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79",
+    "artifacts/phase52/engineering_metrics.json": "57d4473270e0487832fba094f0513b4e08365ad6604109c1cd78d6da5dde7f36",
+    "artifacts/phase52/error_analysis.json": "54025eda28acb24afc077a988c7b13b1781295aae922af9d3316aa17911bcae3",
+    "artifacts/phase53/annotation_readiness.json": "6e46942b2b00a6d3efe44e7513787af9570e5c7aafcafd43abcc4c547c8204d3"
+  },
+  "source_validation": "Existing Phase 4 APIs, plus original-object JSON pointer/hash and full new-template reconstruction",
+  "synthetic_engineering_only": true,
+  "trace_chain": [
+    "Report",
+    "Claim",
+    "Evidence",
+    "Validation",
+    "Review reason",
+    "Explanation"
+  ]
+}

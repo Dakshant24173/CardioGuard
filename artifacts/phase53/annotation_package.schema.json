@@ -1,0 +1,1176 @@
+{
+  "$comment": "Distinct human-annotation contract. Python package/source/adjudication validation adds cross-file hash, scope, privacy, blinding and immutability checks. No clinical or parser agreement is established.",
+  "$defs": {
+    "AnnotationRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "adjudication_references": {
+          "items": {
+            "$ref": "#/$defs/Reference"
+          },
+          "title": "Adjudication References",
+          "type": "array"
+        },
+        "annotation_id": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Annotation Id"
+        },
+        "annotation_version": {
+          "const": 1,
+          "title": "Annotation Version",
+          "type": "integer"
+        },
+        "annotator_id": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Annotator Id"
+        },
+        "blinding": {
+          "$ref": "#/$defs/Blinding"
+        },
+        "comments": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Comments"
+        },
+        "contract_type": {
+          "const": "cardioguard.independent_annotation",
+          "title": "Contract Type",
+          "type": "string"
+        },
+        "created_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Created At"
+        },
+        "decisions": {
+          "items": {
+            "$ref": "#/$defs/Decision"
+          },
+          "title": "Decisions",
+          "type": "array"
+        },
+        "findings": {
+          "items": {
+            "$ref": "#/$defs/Finding"
+          },
+          "title": "Findings",
+          "type": "array"
+        },
+        "human_authorship_attested": {
+          "title": "Human Authorship Attested",
+          "type": "boolean"
+        },
+        "protocol_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Protocol Sha256"
+        },
+        "protocol_version": {
+          "const": "phase53-independent-annotation-1.0",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "record_origin": {
+          "enum": [
+            "unassigned",
+            "fictional_infrastructure_fixture",
+            "human_submission"
+          ],
+          "title": "Record Origin",
+          "type": "string"
+        },
+        "report_disposition": {
+          "enum": [
+            "unreviewed",
+            "contains_findings",
+            "no_explicit_findings",
+            "empty_report"
+          ],
+          "title": "Report Disposition",
+          "type": "string"
+        },
+        "report_id": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Report Id"
+        },
+        "role": {
+          "enum": [
+            "annotator_a",
+            "annotator_b",
+            "adjudicator"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": "1.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "source_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source Sha256"
+        },
+        "study_id": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Study Id"
+        },
+        "study_manifest_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Study Manifest Sha256"
+        },
+        "submission_status": {
+          "enum": [
+            "draft",
+            "submitted"
+          ],
+          "title": "Submission Status",
+          "type": "string"
+        },
+        "submitted_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Submitted At"
+        }
+      },
+      "required": [
+        "contract_type",
+        "schema_version",
+        "protocol_version",
+        "protocol_sha256",
+        "study_id",
+        "study_manifest_sha256",
+        "annotation_id",
+        "annotation_version",
+        "report_id",
+        "source_sha256",
+        "annotator_id",
+        "role",
+        "record_origin",
+        "human_authorship_attested",
+        "created_at",
+        "submitted_at",
+        "submission_status",
+        "report_disposition",
+        "findings",
+        "blinding",
+        "comments",
+        "adjudication_references",
+        "decisions"
+      ],
+      "title": "AnnotationRecord",
+      "type": "object"
+    },
+    "Attribute": {
+      "additionalProperties": false,
+      "properties": {
+        "attachment": {
+          "enum": [
+            "local",
+            "shared",
+            "uncertain"
+          ],
+          "title": "Attachment",
+          "type": "string"
+        },
+        "comment": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Comment"
+        },
+        "span": {
+          "$ref": "#/$defs/Span"
+        }
+      },
+      "required": [
+        "span",
+        "attachment",
+        "comment"
+      ],
+      "title": "Attribute",
+      "type": "object"
+    },
+    "Attributes": {
+      "additionalProperties": false,
+      "properties": {
+        "duration": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Attribute"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lead_location": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Attribute"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "other": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/OtherAttribute"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Other"
+        },
+        "rate": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Attribute"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "severity": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Attribute"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "rate",
+        "severity",
+        "lead_location",
+        "duration",
+        "other"
+      ],
+      "title": "Attributes",
+      "type": "object"
+    },
+    "Authorization": {
+      "additionalProperties": false,
+      "properties": {
+        "access_control_attested": {
+          "title": "Access Control Attested",
+          "type": "boolean"
+        },
+        "access_control_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Access Control Reference"
+        },
+        "authorization_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Authorization Reference"
+        },
+        "independence_coordinator_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Independence Coordinator Reference"
+        },
+        "privacy_review_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Privacy Review Reference"
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "fixture_only",
+            "approved"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "authorization_reference",
+        "privacy_review_reference",
+        "access_control_attested",
+        "access_control_reference",
+        "independence_coordinator_reference"
+      ],
+      "title": "Authorization",
+      "type": "object"
+    },
+    "Blinding": {
+      "additionalProperties": false,
+      "properties": {
+        "parser_predictions_seen": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Parser Predictions Seen"
+        },
+        "peer_labels_seen": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Peer Labels Seen"
+        },
+        "working_independently": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Working Independently"
+        }
+      },
+      "required": [
+        "parser_predictions_seen",
+        "peer_labels_seen",
+        "working_independently"
+      ],
+      "title": "Blinding",
+      "type": "object"
+    },
+    "Context": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "temporal",
+            "negation",
+            "certainty",
+            "heading",
+            "scope",
+            "other"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "span": {
+          "$ref": "#/$defs/Span"
+        }
+      },
+      "required": [
+        "kind",
+        "span"
+      ],
+      "title": "Context",
+      "type": "object"
+    },
+    "Corpus": {
+      "additionalProperties": false,
+      "properties": {
+        "corpus_version": {
+          "const": "1.0",
+          "title": "Corpus Version",
+          "type": "string"
+        },
+        "data_classification": {
+          "enum": [
+            "fictional",
+            "clinical"
+          ],
+          "title": "Data Classification",
+          "type": "string"
+        },
+        "reports": {
+          "items": {
+            "$ref": "#/$defs/SourceReport"
+          },
+          "title": "Reports",
+          "type": "array"
+        }
+      },
+      "required": [
+        "corpus_version",
+        "data_classification",
+        "reports"
+      ],
+      "title": "Corpus",
+      "type": "object"
+    },
+    "Decision": {
+      "additionalProperties": false,
+      "properties": {
+        "annotator_a_labels": {
+          "items": {
+            "$ref": "#/$defs/Finding"
+          },
+          "title": "Annotator A Labels",
+          "type": "array"
+        },
+        "annotator_a_occurrence_ids": {
+          "items": {
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+            "type": "string"
+          },
+          "title": "Annotator A Occurrence Ids",
+          "type": "array"
+        },
+        "annotator_a_report_disposition": {
+          "anyOf": [
+            {
+              "enum": [
+                "unreviewed",
+                "contains_findings",
+                "no_explicit_findings",
+                "empty_report"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Annotator A Report Disposition"
+        },
+        "annotator_b_labels": {
+          "items": {
+            "$ref": "#/$defs/Finding"
+          },
+          "title": "Annotator B Labels",
+          "type": "array"
+        },
+        "annotator_b_occurrence_ids": {
+          "items": {
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+            "type": "string"
+          },
+          "title": "Annotator B Occurrence Ids",
+          "type": "array"
+        },
+        "annotator_b_report_disposition": {
+          "anyOf": [
+            {
+              "enum": [
+                "unreviewed",
+                "contains_findings",
+                "no_explicit_findings",
+                "empty_report"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Annotator B Report Disposition"
+        },
+        "decision_id": {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+          "title": "Decision Id",
+          "type": "string"
+        },
+        "disagreement_categories": {
+          "items": {
+            "enum": [
+              "no_disagreement",
+              "extraction",
+              "source_span",
+              "canonical_finding",
+              "polarity",
+              "certainty",
+              "temporal_context",
+              "attributes",
+              "unsupported_status",
+              "ambiguity",
+              "report_disposition",
+              "other"
+            ],
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Disagreement Categories",
+          "type": "array"
+        },
+        "final_occurrence_ids": {
+          "items": {
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+            "type": "string"
+          },
+          "title": "Final Occurrence Ids",
+          "type": "array"
+        },
+        "final_report_disposition": {
+          "anyOf": [
+            {
+              "enum": [
+                "unreviewed",
+                "contains_findings",
+                "no_explicit_findings",
+                "empty_report"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Final Report Disposition"
+        },
+        "rationale": {
+          "minLength": 1,
+          "title": "Rationale",
+          "type": "string"
+        },
+        "scope": {
+          "enum": [
+            "occurrences",
+            "report_disposition"
+          ],
+          "title": "Scope",
+          "type": "string"
+        }
+      },
+      "required": [
+        "decision_id",
+        "scope",
+        "annotator_a_occurrence_ids",
+        "annotator_b_occurrence_ids",
+        "annotator_a_labels",
+        "annotator_b_labels",
+        "final_occurrence_ids",
+        "annotator_a_report_disposition",
+        "annotator_b_report_disposition",
+        "final_report_disposition",
+        "disagreement_categories",
+        "rationale"
+      ],
+      "title": "Decision",
+      "type": "object"
+    },
+    "Finding": {
+      "additionalProperties": false,
+      "properties": {
+        "ambiguity_flags": {
+          "items": {
+            "enum": [
+              "finding",
+              "polarity",
+              "certainty",
+              "temporal",
+              "attributes",
+              "scope",
+              "source_span",
+              "other"
+            ],
+            "type": "string"
+          },
+          "title": "Ambiguity Flags",
+          "type": "array"
+        },
+        "attributes": {
+          "$ref": "#/$defs/Attributes"
+        },
+        "canonical_finding": {
+          "anyOf": [
+            {
+              "enum": [
+                "atrial_fibrillation",
+                "sinus_bradycardia",
+                "sinus_rhythm",
+                "sinus_tachycardia"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Canonical Finding"
+        },
+        "certainty": {
+          "enum": [
+            "definite",
+            "possible",
+            "probable",
+            "uncertain",
+            "unknown"
+          ],
+          "title": "Certainty",
+          "type": "string"
+        },
+        "comments": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Comments"
+        },
+        "context_cues": {
+          "items": {
+            "$ref": "#/$defs/Context"
+          },
+          "title": "Context Cues",
+          "type": "array"
+        },
+        "finding_status": {
+          "enum": [
+            "supported",
+            "unsupported",
+            "ambiguous",
+            "unrecognized"
+          ],
+          "title": "Finding Status",
+          "type": "string"
+        },
+        "mention_span": {
+          "$ref": "#/$defs/Span"
+        },
+        "occurrence_id": {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+          "title": "Occurrence Id",
+          "type": "string"
+        },
+        "polarity": {
+          "enum": [
+            "positive",
+            "negative",
+            "unknown",
+            "ambiguous"
+          ],
+          "title": "Polarity",
+          "type": "string"
+        },
+        "source_span": {
+          "$ref": "#/$defs/Span"
+        },
+        "temporal_context": {
+          "enum": [
+            "current",
+            "historical",
+            "unspecified",
+            "uncertain"
+          ],
+          "title": "Temporal Context",
+          "type": "string"
+        }
+      },
+      "required": [
+        "occurrence_id",
+        "source_span",
+        "mention_span",
+        "canonical_finding",
+        "finding_status",
+        "polarity",
+        "certainty",
+        "temporal_context",
+        "attributes",
+        "context_cues",
+        "ambiguity_flags",
+        "comments"
+      ],
+      "title": "Finding",
+      "type": "object"
+    },
+    "Grouping": {
+      "additionalProperties": false,
+      "properties": {
+        "provenance_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Provenance Reference"
+        },
+        "pseudonymous_group_id": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Pseudonymous Group Id"
+        },
+        "status": {
+          "enum": [
+            "unavailable",
+            "trusted"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "pseudonymous_group_id",
+        "provenance_reference"
+      ],
+      "title": "Grouping",
+      "type": "object"
+    },
+    "OtherAttribute": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+          "title": "Name",
+          "type": "string"
+        },
+        "value": {
+          "$ref": "#/$defs/Attribute"
+        }
+      },
+      "required": [
+        "name",
+        "value"
+      ],
+      "title": "OtherAttribute",
+      "type": "object"
+    },
+    "Reference": {
+      "additionalProperties": false,
+      "properties": {
+        "annotation_id": {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+          "title": "Annotation Id",
+          "type": "string"
+        },
+        "annotation_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Annotation Sha256",
+          "type": "string"
+        },
+        "annotator_id": {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+          "title": "Annotator Id",
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "annotator_a",
+            "annotator_b"
+          ],
+          "title": "Role",
+          "type": "string"
+        }
+      },
+      "required": [
+        "role",
+        "annotation_id",
+        "annotator_id",
+        "annotation_sha256"
+      ],
+      "title": "Reference",
+      "type": "object"
+    },
+    "Roster": {
+      "additionalProperties": false,
+      "properties": {
+        "adjudicator": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Adjudicator"
+        },
+        "annotator_a": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Annotator A"
+        },
+        "annotator_b": {
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Annotator B"
+        }
+      },
+      "required": [
+        "annotator_a",
+        "annotator_b",
+        "adjudicator"
+      ],
+      "title": "Roster",
+      "type": "object"
+    },
+    "SourceReport": {
+      "additionalProperties": false,
+      "properties": {
+        "language": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Language"
+        },
+        "language_provenance": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Language Provenance"
+        },
+        "language_status": {
+          "enum": [
+            "unassessed",
+            "coordinator_verified"
+          ],
+          "title": "Language Status",
+          "type": "string"
+        },
+        "patient_grouping": {
+          "$ref": "#/$defs/Grouping"
+        },
+        "report_id": {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+          "title": "Report Id",
+          "type": "string"
+        },
+        "source_reference": {
+          "minLength": 1,
+          "title": "Source Reference",
+          "type": "string"
+        },
+        "source_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Source Sha256",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "report_id",
+        "source_sha256",
+        "text",
+        "source_reference",
+        "language",
+        "language_status",
+        "language_provenance",
+        "patient_grouping"
+      ],
+      "title": "SourceReport",
+      "type": "object"
+    },
+    "Span": {
+      "additionalProperties": false,
+      "properties": {
+        "end": {
+          "exclusiveMinimum": 0,
+          "title": "End",
+          "type": "integer"
+        },
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        },
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "text"
+      ],
+      "title": "Span",
+      "type": "object"
+    },
+    "StudyManifest": {
+      "additionalProperties": false,
+      "properties": {
+        "adjudication_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Adjudication Sha256",
+          "type": "string"
+        },
+        "authorization": {
+          "$ref": "#/$defs/Authorization"
+        },
+        "contract_type": {
+          "const": "cardioguard.annotation_study",
+          "title": "Contract Type",
+          "type": "string"
+        },
+        "corpus_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Corpus Sha256",
+          "type": "string"
+        },
+        "data_classification": {
+          "enum": [
+            "fictional",
+            "clinical"
+          ],
+          "title": "Data Classification",
+          "type": "string"
+        },
+        "eligible_report_ids": {
+          "items": {
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+            "type": "string"
+          },
+          "title": "Eligible Report Ids",
+          "type": "array"
+        },
+        "frozen_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Frozen At"
+        },
+        "guidelines_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Guidelines Sha256",
+          "type": "string"
+        },
+        "protocol_frozen_at": {
+          "title": "Protocol Frozen At",
+          "type": "string"
+        },
+        "protocol_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Protocol Sha256",
+          "type": "string"
+        },
+        "protocol_version": {
+          "const": "phase53-independent-annotation-1.0",
+          "title": "Protocol Version",
+          "type": "string"
+        },
+        "roster": {
+          "$ref": "#/$defs/Roster"
+        },
+        "schema_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Schema Sha256",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": "1.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "prepared",
+            "frozen_for_annotation"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "study_id": {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+          "title": "Study Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "contract_type",
+        "schema_version",
+        "protocol_version",
+        "study_id",
+        "status",
+        "data_classification",
+        "protocol_sha256",
+        "guidelines_sha256",
+        "adjudication_sha256",
+        "schema_sha256",
+        "protocol_frozen_at",
+        "corpus_sha256",
+        "eligible_report_ids",
+        "roster",
+        "authorization",
+        "frozen_at"
+      ],
+      "title": "StudyManifest",
+      "type": "object"
+    }
+  },
+  "$id": "urn:cardioguard:independent-annotation-package:1.0",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "annotations": {
+      "items": {
+        "$ref": "#/$defs/AnnotationRecord"
+      },
+      "title": "Annotations",
+      "type": "array"
+    },
+    "corpus": {
+      "$ref": "#/$defs/Corpus"
+    },
+    "study": {
+      "$ref": "#/$defs/StudyManifest"
+    }
+  },
+  "required": [
+    "study",
+    "corpus",
+    "annotations"
+  ],
+  "title": "AnnotationPackage",
+  "type": "object"
+}

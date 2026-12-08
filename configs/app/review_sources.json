@@ -1,0 +1,132 @@
+{
+  "approval_basis": "User Phase6.2 instruction authorizes a local saved-evidence/fictional review prototype. This explicit technical allowlist selects only source-verified existing numerical evidence without patient identifiers or source narratives; not an independent clinical, institutional, privacy or consent approval.",
+  "approval_scope": "local-engineering-review-only",
+  "clinical_pairing_approved": false,
+  "public_deployment_approved": false,
+  "saved_source_rationale": "ECG8 is a preserved numerical-reproducibility case. Its existing saved report and adapter output match recorded source hashes. No PTBXL narrative/report cell is loaded; patient_id remains null. It is not a clinical reference cohort.",
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "enabled": true,
+      "evidence_canonical_sha256": "66c31bf4379ceca5b72439f642dc4c8dc1baf955d732314233972fe474a603e8",
+      "evidence_id": "ecg-exp0:8:411c087fa8416db9af28cc473c9b16616fb7487ae7e3abe839451363b6773645",
+      "kind": "saved",
+      "selection_id": "saved-ecg8",
+      "source_files": [
+        {
+          "path": "artifacts/phase41/adapted_saved_evidence.json",
+          "role": "evidence",
+          "sha256": "7c08bb01dda783c38bfd4f51be244df0145836135b3de91c820fd2c171cceb21"
+        },
+        {
+          "path": "artifacts/ptbxl_exp0_runtime/phase25_records/8.json",
+          "role": "inference",
+          "sha256": "411c087fa8416db9af28cc473c9b16616fb7487ae7e3abe839451363b6773645"
+        },
+        {
+          "path": "configs/exp0/selected_bundle.json",
+          "role": "bundle",
+          "sha256": "54a1398bcda3d6f27e90a945dcf7eaded299a2c7cec7814a38cf24610b52b3c3"
+        }
+      ],
+      "source_reference": "artifacts/phase41/adapted_saved_evidence.json#/evidence/1",
+      "title": "Saved ECG evidence \u00b7 Example A"
+    },
+    {
+      "enabled": true,
+      "evidence_canonical_sha256": "fb6f0feeddd633cd87462a082f70d08ea1e4cbcaa1c919619047ce5f34ade9d2",
+      "fixture_case_id": "v11_four_targets",
+      "kind": "fictional",
+      "selection_id": "demo-rhythm",
+      "source_files": [
+        {
+          "path": "artifacts/phase44/synthetic_pipeline_examples.json",
+          "role": "fixtures",
+          "sha256": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79"
+        }
+      ],
+      "source_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available",
+      "title": "Rhythm mentions"
+    },
+    {
+      "enabled": true,
+      "evidence_canonical_sha256": "fb6f0feeddd633cd87462a082f70d08ea1e4cbcaa1c919619047ce5f34ade9d2",
+      "fixture_case_id": "historical",
+      "kind": "fictional",
+      "selection_id": "demo-history",
+      "source_files": [
+        {
+          "path": "artifacts/phase44/synthetic_pipeline_examples.json",
+          "role": "fixtures",
+          "sha256": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79"
+        }
+      ],
+      "source_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available",
+      "title": "Historical wording"
+    },
+    {
+      "enabled": true,
+      "evidence_canonical_sha256": "85f157b9f4cade5be7b1f6de3aeb68020743823539d6259275a9e27113ec5e43",
+      "fixture_case_id": "unavailable",
+      "kind": "fictional",
+      "selection_id": "demo-unavailable",
+      "source_files": [
+        {
+          "path": "artifacts/phase44/synthetic_pipeline_examples.json",
+          "role": "fixtures",
+          "sha256": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79"
+        }
+      ],
+      "source_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/unavailable",
+      "title": "Unavailable evidence"
+    },
+    {
+      "enabled": true,
+      "evidence_canonical_sha256": "fb6f0feeddd633cd87462a082f70d08ea1e4cbcaa1c919619047ce5f34ade9d2",
+      "fixture_case_id": "st_t",
+      "kind": "fictional",
+      "selection_id": "demo-unsupported",
+      "source_files": [
+        {
+          "path": "artifacts/phase44/synthetic_pipeline_examples.json",
+          "role": "fixtures",
+          "sha256": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79"
+        }
+      ],
+      "source_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available",
+      "title": "Outside the supported vocabulary"
+    },
+    {
+      "enabled": true,
+      "evidence_canonical_sha256": "fb6f0feeddd633cd87462a082f70d08ea1e4cbcaa1c919619047ce5f34ade9d2",
+      "fixture_case_id": "unknown_polarity",
+      "kind": "fictional",
+      "selection_id": "demo-unknown",
+      "source_files": [
+        {
+          "path": "artifacts/phase44/synthetic_pipeline_examples.json",
+          "role": "fixtures",
+          "sha256": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79"
+        }
+      ],
+      "source_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available",
+      "title": "Uncertain wording"
+    },
+    {
+      "enabled": true,
+      "evidence_canonical_sha256": "fb6f0feeddd633cd87462a082f70d08ea1e4cbcaa1c919619047ce5f34ade9d2",
+      "fixture_case_id": "repeated",
+      "kind": "fictional",
+      "selection_id": "demo-repeated",
+      "source_files": [
+        {
+          "path": "artifacts/phase44/synthetic_pipeline_examples.json",
+          "role": "fixtures",
+          "sha256": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79"
+        }
+      ],
+      "source_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available",
+      "title": "Repeated claims"
+    }
+  ]
+}

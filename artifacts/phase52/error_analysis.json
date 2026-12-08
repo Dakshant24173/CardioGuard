@@ -1,0 +1,184 @@
+{
+  "categories": [
+    {
+      "applicable_checks": 40,
+      "category": "incorrect_source_acceptance",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    },
+    {
+      "applicable_checks": 98,
+      "category": "incorrect_source_rejection",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    },
+    {
+      "applicable_checks": 70,
+      "category": "mapping_mismatch",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    },
+    {
+      "applicable_checks": 82,
+      "category": "polarity_alteration",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    },
+    {
+      "applicable_checks": 64,
+      "category": "score_alteration",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    },
+    {
+      "applicable_checks": 6,
+      "category": "missing_evidence_incorrect",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    },
+    {
+      "applicable_checks": 12,
+      "category": "unsupported_claim_incorrect",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    },
+    {
+      "applicable_checks": 320,
+      "category": "review_or_abstention_loss",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    },
+    {
+      "applicable_checks": 91,
+      "category": "explanation_reference_mismatch",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    },
+    {
+      "applicable_checks": 25,
+      "category": "incorrect_stage_attribution",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    },
+    {
+      "applicable_checks": 24,
+      "category": "final_output_after_failure",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    },
+    {
+      "applicable_checks": 139,
+      "category": "nondeterministic_output",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    },
+    {
+      "applicable_checks": 139,
+      "category": "input_mutation",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    },
+    {
+      "applicable_checks": 170,
+      "category": "blocker_loss",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    },
+    {
+      "applicable_checks": 261,
+      "category": "source_validation_or_historical_replay_mismatch",
+      "failures": [],
+      "interpretation": "Zero observed failures means only within the tested synthetic specification units; correlated checks, no general error-free claim",
+      "observed_failed_checks": 0
+    }
+  ],
+  "categories_may_overlap": true,
+  "clinical_errors_assessed": false,
+  "clinical_performance_calculated": false,
+  "engineering_only": true,
+  "evaluation_code_sha256": {
+    "scripts/evaluate_phase52_engineering.py": "35f60db41f5510c2a753a9fd6b845402cc386051e1f7091d8e8ad180493795ba",
+    "src/cardioguard/engineering_evaluation.py": "a2312a52bd252d9938c9b0571cf6ddd2afa59c73e7d46d4e92fb09e87637a844"
+  },
+  "evaluation_manifest_sha256": "0c8c4ec87224501fb31b0ba9ff3182528225697f730539c0cda67f6da5529353",
+  "evaluation_timestamp_utc": "2026-11-08T17:24:23.039480+00:00",
+  "evaluation_version": "phase52-engineering-1.0",
+  "protocol_identifier": "phase51-four-track-1.0",
+  "protocol_sha256": "8b8f1ac9aec8f3cf524a5a40f497338ecc1836d72ac2cfa62ace63a23d22c59d",
+  "source_artifact_sha256": {
+    "artifacts/phase42/integration.schema.json": "94069997686ae7f5c8e38698f53939cb203d6a96f23562e23cc77e69ef5a174a",
+    "artifacts/phase42/integration_results.json": "178d1c2b43ed69ceadd9ffd743cbc55d8a59188b3cd4a605d02a725bed879e36",
+    "artifacts/phase42/phase42_summary.json": "7737b078931caa6a4337766e28bbcb187941ad216c52506d676b92f92a1e8d96",
+    "artifacts/phase42/synthetic_integration_examples.json": "46eba7a0395dcbaa53fc7352ef8f073186626b30365100bbd744d9b0132630b0",
+    "artifacts/phase43/comparison.schema.json": "032d53c1e4c2737d366c2c224017661a87b64de1e914b5518ee30e28b2bbdb60",
+    "artifacts/phase43/comparison_results.json": "676d8e5d19b5c3db2468338de1d7d7a050c0aab4bbcc93021360bf96857bcf1e",
+    "artifacts/phase43/phase43_summary.json": "919008fbd83ec50e554ee2a48d9fd122b698d1f4b3ea429210e775b66afd304e",
+    "artifacts/phase43/preservation_manifest.json": "2b5a5b41945670a66c4cf38219b7451a0c220e3dfbe25d330c4c08ede8511521",
+    "artifacts/phase43/synthetic_comparison_examples.json": "e50cc4c88a1a21beebea71a61b411d49205c07a2621d550590473f8daaced4c8",
+    "artifacts/phase44/cli_inputs/ecg_evidence.json": "82ac4fccdf5e8fe78cb8121267de13201c42a396644033d25adb937de4dc9d8b",
+    "artifacts/phase44/cli_inputs/raw_association.json": "e2978f1236829575f20d2d10c9d48632f004182514905cb167a8aa71febf9852",
+    "artifacts/phase44/cli_inputs/report_claims.json": "6144f7fa0287adde7806b10748f2fd04053f575cf711d930f3d9a7eebd95097a",
+    "artifacts/phase44/cli_inputs/structured_association.json": "f62a3decd2172a4fc8c33978959e77e03b6bc1310e25d2eafeaef85c3a49a3c0",
+    "artifacts/phase44/phase44_summary.json": "5025e51e57b01c27b31b114c97c2e8a4e0295768ad2c3d1e455b7c742fd0ab90",
+    "artifacts/phase44/pipeline.schema.json": "c752ca07ad0f2c5e96e49844567b371cb0adfc56716f85859ec5ac96fa06f369",
+    "artifacts/phase44/pipeline_results.json": "66f2f1346ec8a0eacc8be689c4d5874d1f48339b1374a4909e485bbf03411bb0",
+    "artifacts/phase44/preservation_manifest.json": "3be1d534edbfd5841244a10785c3e7c57ba9c08701cd99aa5a99c19b9200e4ce",
+    "artifacts/phase44/synthetic_pipeline_examples.json": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79",
+    "artifacts/phase51/benchmark_readiness.json": "4b9922c90ee712756e4d2a21c8dd78784ec78a59cb46a2b14036a55f5e77d037",
+    "artifacts/phase51/phase51_summary.json": "912c0c2edf6d2f14b52c32648c0a36d590b4d5bed7a18718e68867528c0320c6",
+    "artifacts/phase51/protocol_freeze.json": "8901a23e6447f3ee925efc9cdd1c6a285082ead47d5d3b89c078a4d7b8f4ab62",
+    "configs/exp0/selected_bundle.json": "54a1398bcda3d6f27e90a945dcf7eaded299a2c7cec7814a38cf24610b52b3c3",
+    "docs/phase5_1_evaluation_protocol.md": "8b8f1ac9aec8f3cf524a5a40f497338ecc1836d72ac2cfa62ace63a23d22c59d",
+    "scripts/evaluate_evidence_comparison.py": "32f6eed19710aece373eedc5e0e0cf14f759f137b6c09a78f0779b38033d4098",
+    "scripts/evaluate_pipeline.py": "fc28a4cc951c1eeb96694bbb92bc3737dcec4278e45b33cbdc6b056d48f1a014",
+    "scripts/evaluate_report_ecg_integration.py": "6b1763df0bd6e58a1ab684e9c20060633f5abe3a6aebee779a8ff5530a009d2a",
+    "src/cardioguard/__init__.py": "7e1f762bfb821ae3f8f732caec8ca17109ac6dc06f08c938ab8077dc19c2a169",
+    "src/cardioguard/advanced_parser.py": "9973658da7511d4c5c2621f0ca8d4db284da12f7c7e98b3b217ab517466942d9",
+    "src/cardioguard/adversarial_evaluation.py": "5b94804957706a4549117e12dae7efe5c6ce5321d17f913bdae8756284ffe437",
+    "src/cardioguard/benchmark_audit.py": "571ef243c8572d105762e878a0ae81954130d1309c5be3bab4355a940c3e43f2",
+    "src/cardioguard/claim_evaluation.py": "1ee03865a0f2576708aafa972f9366c3f3d3c7b6801b67d7ae7d825e6379fbac",
+    "src/cardioguard/claim_schema.py": "01462e5d6ccce120c0d4214e0193a95dd27975368e581e261d8d0a4937bc53b7",
+    "src/cardioguard/claim_schema_v12.py": "98fd7fc94e6bd798a7541c03dacb57d5fbe79c0d187b03a0b22a4109e9594190",
+    "src/cardioguard/comparison_contract.py": "5c9faccbb37c9e45784eab5b60d7528184b6193f536b5ebaaa11c1daaac64c3b",
+    "src/cardioguard/dataset.py": "24c0eb140e9c421cc4e35dca2acdaf9c24d4db5a45475297991be826d639a73c",
+    "src/cardioguard/ecg_evidence.py": "fdc7559eb65e9fdced8fa35a40c1684fdf5776a7027901f1164c8ae89dd0c8c2",
+    "src/cardioguard/ecg_inference.py": "d78c4ada084235969c367ad225f2fc16e36c09d5b64169481265f2137190c54b",
+    "src/cardioguard/evidence_adapter.py": "aae3e26b8fc06f33fac5405e40d5b801c5ae34103a949f2dc86ad99791f51fd1",
+    "src/cardioguard/evidence_comparison.py": "fc6b65dc549e1c407a98be44bad25cc7958b44abfe16c12c663fac94778bbda0",
+    "src/cardioguard/expanded_parity.py": "afe1937d0f98efb7b4cfafe39cc1f2e1205dbbcf101ca5a4b6391721b219576a",
+    "src/cardioguard/integration_contract.py": "153f2c566c3034d629e95b9cc5d8b1f957c9aff9977c1244782bf65d11d7be9d",
+    "src/cardioguard/pipeline.py": "3cb95a1d980d2fe8f735a9d4f8453f2c8dca2c1f7378921011e881ad2a34aa16",
+    "src/cardioguard/pipeline_contract.py": "2e0e800a265fafa6568fd0abf9d338272325f03a4afe2bbb2de33e648eb420c4",
+    "src/cardioguard/plotting.py": "b7f97a1facd86bb61f0b91b32bb459760618ac50a52ab1930f1fd3abbf4e88e7",
+    "src/cardioguard/preprocessing.py": "d78819be0213cea490396071331e0fd495d9ae10da6e2a11ae86e6fd0dc11cdc",
+    "src/cardioguard/reference_parity.py": "9c4ef4034cce99349cd70bd4db5f81169d18fcd109eedb74519c2e73ff226561",
+    "src/cardioguard/report_contracts.py": "776bbb77d245a2d06c7b6a2eb0a1344915567601540785a5defc5398e0aae76a",
+    "src/cardioguard/report_ecg_integration.py": "59e999df0d885606b8931e672269a6a18f44bc96e8dd219bda462ccceccc948b",
+    "src/cardioguard/report_parser.py": "7f1c7b784e9ecba64b734259a8bdcc4c6fcbcb7d840c516b83d4a4993b946634",
+    "src/cardioguard/schemas.py": "7088663ac53f163c5910f53b18be473c5f66916445404dc71c0d3b8968cadaaf"
+  },
+  "test_results": {
+    "meaning": "Executed test results recorded separately at closure; no pass count inferred from metric rates",
+    "reference": "artifacts/phase52/phase52_summary.json#/tests"
+  },
+  "total_failed_metric_observations": 0,
+  "tracks": [
+    "C",
+    "D"
+  ],
+  "unexpected_api_exceptions_reported_in_case_ledgers": true
+}

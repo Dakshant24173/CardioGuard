@@ -1,0 +1,68 @@
+{
+  "phase": "6.4",
+  "date": "2026-11-09",
+  "release_decision": "READY_WITH_DOCUMENTED_LIMITATIONS",
+  "roadmap_status": "closed_after_phase_6_4",
+  "engineering_release_readiness": true,
+  "clinical_validation_performed": false,
+  "generic_ecg_supported": false,
+  "verification": {
+    "app_tests": {
+      "tests": 133,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "backend_tests": {
+      "tests": 648,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "app_pip_check": "No broken requirements found",
+    "retained_phase63_real_worker_audit": "passed_read_only; two jobs on ECG 8; 71 outputs each; no inference rerun",
+    "local_server": "health ok; root HTTP 200; bound to 127.0.0.1:8501; stopped after check",
+    "manual_browser_upload": "not_verified",
+    "browser_control_restriction": "Local browser use is disabled in Work settings",
+    "preservation": {
+      "baseline_files": 516,
+      "unchanged": 514,
+      "changed": [
+        "PROJECT_STATUS.md",
+        "app/streamlit_app.py"
+      ],
+      "missing": [],
+      "protected_venv_metadata_matches": 42,
+      "frozen_identities_match": 3,
+      "selected_model_bundle_artifacts_match": 5,
+      "app_runtime_packages_match": 44,
+      "legacy_runtime_packages_match": 27
+    }
+  },
+  "scope_boundary": "The accepted fresh-inference source remains the exact checksum-matched PTB-XL 1.0.3 100 Hz WFDB16 pair allowlist. No generic ECGs, new ECG inference, model training, or clinical verdicts were added. Clinical comparison remains abstaining under unresolved clinical blockers.",
+  "limitations": [
+    "Ordinary-browser file transfer and WebSocket continuity remain unverified; AppTest and HTTP checks are not browser-transfer evidence.",
+    "The full historical test suite was not rerun; the relevant application and backend regressions listed above were run.",
+    "No independent clinical validation, calibration, accuracy estimate, or clinical deployment readiness is established.",
+    "Runtime binary trees are excluded from preservation hashing; package inventories and selected model artifacts were verified."
+  ],
+  "created_files": [
+    "artifacts/phase64/application_tests.xml",
+    "artifacts/phase64/backend_tests.xml",
+    "artifacts/phase64/browser_verification.json",
+    "artifacts/phase64/phase64_summary.json",
+    "artifacts/phase64/preservation_manifest.json",
+    "artifacts/phase64/preservation_results.json",
+    "artifacts/phase64/release_checklist.json",
+    "artifacts/phase64/security_audit.json",
+    "docs/cardioguard_v1_0_release_notes.md",
+    "docs/phase6_4_final_stabilization.md",
+    "docs/phase6_4_release_and_run_instructions.md",
+    "tests/test_phase64_release_ui.py"
+  ],
+  "modified_existing_files": [
+    "PROJECT_STATUS.md",
+    "app/streamlit_app.py"
+  ],
+  "repeat_instructions": "docs/phase6_4_release_and_run_instructions.md"
+}

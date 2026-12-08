@@ -1,0 +1,11 @@
+{
+  "adjudication_sha256": "0e2975223d51fc28c0840d87d5378f5763ab8899e4529777180559a37ead656c",
+  "guidelines_sha256": "98b7e3af12f2dc6c8bb12abc3f3be33b1bf8023f10be34955e4bf8eb201da54b",
+  "history_manifest_sha256": "f1fcb6f702c86e576c71d140906c95e11e7ff3a7ad220ca21b42ece99820ca8d",
+  "independent_human_annotation_started": false,
+  "parser_predictions_used": false,
+  "protocol_frozen_at": "2026-11-08T19:02:34.299761+00:00",
+  "protocol_sha256": "55a3059c89813171614fe4032c13e31c068f2fec2381e817f7bcedce3aaf3059",
+  "protocol_version": "phase53-independent-annotation-1.0",
+  "schema_sha256": "4bba843951e0db3e031eafe5d018fad3e68e3082289472f5db8a32a6562a962b"
+}

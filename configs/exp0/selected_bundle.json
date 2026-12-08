@@ -1,0 +1,127 @@
+{
+  "selection": "exp0",
+  "architecture": "fastai_xresnet1d101",
+  "official_commit": "903cadc903772b7800fa17f1556c6a320de45fd3",
+  "output_dimension": 71,
+  "target_indices": {
+    "AFIB": 4,
+    "SBRAD": 59,
+    "SR": 61,
+    "STACH": 62
+  },
+  "classes": [
+    "1AVB",
+    "2AVB",
+    "3AVB",
+    "ABQRS",
+    "AFIB",
+    "AFLT",
+    "ALMI",
+    "AMI",
+    "ANEUR",
+    "ASMI",
+    "BIGU",
+    "CLBBB",
+    "CRBBB",
+    "DIG",
+    "EL",
+    "HVOLT",
+    "ILBBB",
+    "ILMI",
+    "IMI",
+    "INJAL",
+    "INJAS",
+    "INJIL",
+    "INJIN",
+    "INJLA",
+    "INVT",
+    "IPLMI",
+    "IPMI",
+    "IRBBB",
+    "ISCAL",
+    "ISCAN",
+    "ISCAS",
+    "ISCIL",
+    "ISCIN",
+    "ISCLA",
+    "ISC_",
+    "IVCD",
+    "LAFB",
+    "LAO/LAE",
+    "LMI",
+    "LNGQT",
+    "LOWT",
+    "LPFB",
+    "LPR",
+    "LVH",
+    "LVOLT",
+    "NDT",
+    "NORM",
+    "NST_",
+    "NT_",
+    "PAC",
+    "PACE",
+    "PMI",
+    "PRC(S)",
+    "PSVT",
+    "PVC",
+    "QWAVE",
+    "RAO/RAE",
+    "RVH",
+    "SARRH",
+    "SBRAD",
+    "SEHYP",
+    "SR",
+    "STACH",
+    "STD_",
+    "STE_",
+    "SVARR",
+    "SVTAC",
+    "TAB_",
+    "TRIGU",
+    "VCLVH",
+    "WPW"
+  ],
+  "scaler": {
+    "with_mean": true,
+    "with_std": true,
+    "copy": true,
+    "n_samples_seen_": 209292000,
+    "mean_": [
+      -0.0008197140693385297
+    ],
+    "var_": [
+      0.0557998598653823
+    ],
+    "scale_": [
+      0.23621993960159735
+    ],
+    "_sklearn_version": "0.21.3"
+  },
+  "files": {
+    "weights": {
+      "path": "artifacts/ptbxl_exp0_audit/output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth",
+      "sha256": "ca52f8c81308d9fb07ccbfca2a0f53db9007e8fb5c5de3c28b382d05d6c087cb"
+    },
+    "scaler": {
+      "path": "artifacts/ptbxl_exp0_audit/recovery_sources/original_standard_scaler.pkl",
+      "sha256": "3c5273f9b2375fcb8605382219b9f8b823d2cbb22334dccc6d3bc870b7f9173d"
+    },
+    "encoder": {
+      "path": "artifacts/ptbxl_exp0_audit/recovery_sources/original_mlb.pkl",
+      "sha256": "d7d209e072c4c09500a53f6d86b7671f73fc3a11a639153dec7bfefd3037a25b"
+    },
+    "xresnet1d.py": {
+      "path": "artifacts/ptbxl_exp0_audit/original_source/code/models/xresnet1d.py",
+      "sha256": "74d2969f51070deddb281d77f04a8c0ba5075faffbf89e77bbb385333594a2a1"
+    },
+    "basic_conv1d.py": {
+      "path": "artifacts/ptbxl_exp0_audit/original_source/code/models/basic_conv1d.py",
+      "sha256": "1d5ca4466be036bf97c593c7ce3c9db62dfe05b637ba59bd61d57c72f312cd7d"
+    }
+  },
+  "selection_date": "2026-11-07",
+  "selection_authority": "Explicit user Phase 2.2 instruction",
+  "replaces_active_experiment": "exp3",
+  "scope": "Single-record engineering inference validation only; clinical findings disabled"
+}

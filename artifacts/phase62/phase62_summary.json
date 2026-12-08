@@ -1,0 +1,317 @@
+{
+  "application_environment": {
+    "installed_distribution_count": 44,
+    "path": ".runtime/app",
+    "pip_check": "No broken requirements found",
+    "protected_environments_changed": false,
+    "pydantic": "2.14.3",
+    "python": "3.14.7",
+    "requirements": "requirements-app.txt",
+    "streamlit": "1.67.0"
+  },
+  "backend_interfaces_connected": [
+    "parse_report",
+    "validate_report_claims",
+    "validate_ecg_evidence",
+    "adapt_saved_inference (saved evidence only; no model execution)",
+    "ExplicitAssociation.model_validate and payload_hash",
+    "run_pipeline (structured mode)",
+    "validate_pipeline_sources with exact full original request",
+    "explain_sources (pipeline mode)",
+    "audit_review_sources"
+  ],
+  "client_date": "2026-11-09",
+  "clinical_validation_available": false,
+  "completed_at_utc": "2026-11-09T11:03:09.519078+00:00",
+  "deterministic_audit_replay": {
+    "byte_identical": true,
+    "products": [
+      "application_test_results.json",
+      "session_isolation_results.json",
+      "preservation_results.json",
+      "environment_manifest.json"
+    ]
+  },
+  "development_notes": [
+    "Restricted package DNS retry succeeded with authorized network installation only in new app environment",
+    "Windows AppTest event loop stalled under socket restrictions; diagnosed using stack trace and rerun with permitted local sockets",
+    "Incorrect initial test expectations were corrected to actual frozen-parser outputs; backend unchanged",
+    "Final widget-state handling avoids redundant default-value warnings",
+    "Environment provenance lists only the new environment site-packages; repository source metadata is not represented as an installed app dependency."
+  ],
+  "environment_files_inventory_scope": "New .runtime/app environment recorded by version manifest and pinned requirements; individual installed binaries/caches/temp/debug files excluded from project-deliverable inventory.",
+  "files_created": [
+    ".streamlit/config.toml",
+    "app/streamlit_app.py",
+    "artifacts/phase62/app_tests.xml",
+    "artifacts/phase62/application_test_results.json",
+    "artifacts/phase62/backend_tests.xml",
+    "artifacts/phase62/browser_smoke.json",
+    "artifacts/phase62/desktop_overview.jpg",
+    "artifacts/phase62/environment_manifest.json",
+    "artifacts/phase62/narrow_overview.jpg",
+    "artifacts/phase62/phase62_summary.json",
+    "artifacts/phase62/preservation_manifest.json",
+    "artifacts/phase62/preservation_results.json",
+    "artifacts/phase62/session_isolation_results.json",
+    "artifacts/phase62/startup_recheck.xml",
+    "configs/app/review_sources.json",
+    "docs/phase6_2_application_implementation.md",
+    "docs/phase6_2_run_instructions.md",
+    "requirements-app.txt",
+    "scripts/evaluate_local_application.py",
+    "src/cardioguard_app/__init__.py",
+    "src/cardioguard_app/application_events.py",
+    "src/cardioguard_app/demo_loader.py",
+    "src/cardioguard_app/review_adapter.py",
+    "src/cardioguard_app/session_controller.py",
+    "tests/test_app_adapters.py",
+    "tests/test_app_session.py",
+    "tests/test_app_workflow.py"
+  ],
+  "files_updated": [
+    "PROJECT_STATUS.md"
+  ],
+  "final_consistency": {
+    "historical_changes": [
+      "PROJECT_STATUS.md"
+    ],
+    "installed_distributions": 44,
+    "local_document_links_resolve": true,
+    "matching_dependency_pins": 43,
+    "no_unlisted_project_files": true,
+    "product_hashes_verified": 27
+  },
+  "launch_command": ".\\.runtime\\app\\Scripts\\python.exe -m streamlit run app\\streamlit_app.py --server.address=127.0.0.1 --server.port=8501 --browser.gatherUsageStats=false",
+  "limitations": [
+    "Caller-confirmed pairing remains unauthenticated; no patient/acquisition relationship inferred",
+    "Saved ECG8 is a numerical-reproduction example, not a clinical reference",
+    "Frozen parser emits positive/definite for an existing unknown_polarity fixture wording; mandatory review retained, no repair or endorsement",
+    "Signal quality, calibration, clinical/temporal validity and independent clinical/NLP validation unresolved",
+    "New ECG upload/inference and PDF/DOCX/OCR unavailable",
+    "No public/shared service, accounts, authentication, persistent storage, clinical verdict, urgency/risk score or treatment recommendation",
+    "Reset drops references only; no secure memory deletion claim",
+    "Synchronous backend stages displayed after completion; no live callback or fake progress"
+  ],
+  "operations_not_performed": [
+    "New ECG inference or model/scaler/encoder loading",
+    "ECG or dataset download",
+    "Arbitrary upload handling",
+    "Training or fine-tuning",
+    "Threshold/calibration/clinical accuracy evaluation",
+    "Frozen backend/parser/schema/protocol/gold/results modification",
+    "Private patient narrative demonstration or invented report/ECG authentication",
+    "Public deployment",
+    "Phase6.3"
+  ],
+  "phase": "6.2",
+  "phase63_started": false,
+  "preservation": {
+    "allowed_changes": [
+      "PROJECT_STATUS.md"
+    ],
+    "captured": 444,
+    "complete_environment_binary_tree_hashed": false,
+    "frozen_identities": {
+      "artifacts/phase53/annotation_package.schema.json": "4bba843951e0db3e031eafe5d018fad3e68e3082289472f5db8a32a6562a962b",
+      "docs/phase5_1_evaluation_protocol.md": "8b8f1ac9aec8f3cf524a5a40f497338ecc1836d72ac2cfa62ace63a23d22c59d",
+      "docs/phase5_3_annotation_protocol.md": "55a3059c89813171614fe4032c13e31c068f2fec2381e817f7bcedce3aaf3059"
+    },
+    "legacy_distribution_versions_unchanged": 27,
+    "phase1_metadata_files_unchanged": 42,
+    "scope": "All regular project source, scripts, tests, docs, configs, artifacts and data; previous Phase54 captured paths; Phase1 distribution METADATA. Caches and complete runtime binary trees excluded.",
+    "unchanged": 443,
+    "unexpected_changes": []
+  },
+  "products_sha256": {
+    ".streamlit/config.toml": {
+      "bytes": 307,
+      "sha256": "97500ba6720464f664afc552a84e02f25dc7b9f650cdc4a4de7ceeac40b65099"
+    },
+    "PROJECT_STATUS.md": {
+      "bytes": 46032,
+      "sha256": "2c4857268d073015f50a20eacf0a668808b9a307e81227360bd98d99b5e41bab"
+    },
+    "app/streamlit_app.py": {
+      "bytes": 21021,
+      "sha256": "b7e6142eacab4f1c96096102985c93bfb34c9f6e837fab4b4128d54b19e76ea7"
+    },
+    "artifacts/phase62/app_tests.xml": {
+      "bytes": 7887,
+      "sha256": "fd9a89fff1b228d41596381ad1c6a6281cad4df8479bc051fb386862b20900af"
+    },
+    "artifacts/phase62/application_test_results.json": {
+      "bytes": 2931,
+      "sha256": "587f04778b6eb657116af5f24cdbfe01d0dc860d6ff2da32d64eadf0663a68b2"
+    },
+    "artifacts/phase62/backend_tests.xml": {
+      "bytes": 102893,
+      "sha256": "b890369cb4c5c0bea260a278316b108d4bc56a014dae234dbfc9ec50e1cb7c43"
+    },
+    "artifacts/phase62/browser_smoke.json": {
+      "bytes": 1338,
+      "sha256": "676d487c3435d82a9045004a914a08243befda1e7f91f6492012ad4d77ac6bc3"
+    },
+    "artifacts/phase62/desktop_overview.jpg": {
+      "bytes": 93995,
+      "sha256": "fb965e8b517439130e2e4a9b0b93c56062ca7df7b7e7af417bfdd10802b4776d"
+    },
+    "artifacts/phase62/environment_manifest.json": {
+      "bytes": 1514,
+      "sha256": "7c2ba7596651c2a9337ec62f8c592d63f3836c9b8fd814b4f207d83b27818aa3"
+    },
+    "artifacts/phase62/narrow_overview.jpg": {
+      "bytes": 35839,
+      "sha256": "120b8fd5acb730b8658d63010fc5221983d1d099b79f12efacdbd4d423798e94"
+    },
+    "artifacts/phase62/preservation_manifest.json": {
+      "bytes": 56819,
+      "sha256": "d36980766e8b4d23fc0b209e4667f5256d44513e78dcfafa3c44046e5694bbc4"
+    },
+    "artifacts/phase62/preservation_results.json": {
+      "bytes": 847,
+      "sha256": "290c24b60737d528ff34390fb6cc06848dee3569bcfabbab0ef8051bb3428411"
+    },
+    "artifacts/phase62/session_isolation_results.json": {
+      "bytes": 1426,
+      "sha256": "83f6b763d7cbf4e8dcc57dd1a12797fbae845e1aab8b4e64024af7ac0bd73d36"
+    },
+    "artifacts/phase62/startup_recheck.xml": {
+      "bytes": 367,
+      "sha256": "9f6a54794f6b0b957e3e979ff07b2f6e1435dbdd43101a28b15850ad45c58a81"
+    },
+    "configs/app/review_sources.json": {
+      "bytes": 5650,
+      "sha256": "2da851487b1dec46a92520c0a4e59ea0e31f9ff0c5b21bd69e9f6b591a257319"
+    },
+    "docs/phase6_2_application_implementation.md": {
+      "bytes": 11715,
+      "sha256": "7884fb502e694dc5acc770d1eaec5e2f08137894b08f1789a3c37cc335299f26"
+    },
+    "docs/phase6_2_run_instructions.md": {
+      "bytes": 6620,
+      "sha256": "6d4800798302edc7785096458c1e7cfa9320383683d57b7d0af0bd2299d55697"
+    },
+    "requirements-app.txt": {
+      "bytes": 925,
+      "sha256": "24c300a430e4ea7a6582d4439ced19890dea79e3f0f2ded52d72e492333162b1"
+    },
+    "scripts/evaluate_local_application.py": {
+      "bytes": 8932,
+      "sha256": "27c767b5811e8e80d755b42a4c8b700bc092c9bc1faad370639ab87a04699322"
+    },
+    "src/cardioguard_app/__init__.py": {
+      "bytes": 110,
+      "sha256": "7fd43cf96503d8694a682657ed500dc9d89a6395cb7e1cf10aab4553583d59b3"
+    },
+    "src/cardioguard_app/application_events.py": {
+      "bytes": 2132,
+      "sha256": "a43de81736c966195d62fb1f3fb4921d5d1351dcb93469ba81d8981eaa954042"
+    },
+    "src/cardioguard_app/demo_loader.py": {
+      "bytes": 4545,
+      "sha256": "32d06d572c7677a1ef92baf291199123650729adc3f3be0f0ab8603003725343"
+    },
+    "src/cardioguard_app/review_adapter.py": {
+      "bytes": 5689,
+      "sha256": "582fc151f5008b36f665e74bfafd600bd46b634e6612c885f1faf165a5c0ff8b"
+    },
+    "src/cardioguard_app/session_controller.py": {
+      "bytes": 4529,
+      "sha256": "374b24bcb64c95845c2c6adf0d5157db245a84faf4f03f9151f6cc782ccfcea3"
+    },
+    "tests/test_app_adapters.py": {
+      "bytes": 9412,
+      "sha256": "94937d5546cd31b5d025be9d4f9aad50d3b0c2ce7759c4dbce47f527ac9363f2"
+    },
+    "tests/test_app_session.py": {
+      "bytes": 4456,
+      "sha256": "ce41ec46700aebe3f89310a71e93fa00fb58e71dce09372028434eebab79e920"
+    },
+    "tests/test_app_workflow.py": {
+      "bytes": 6842,
+      "sha256": "01405830daecca86a06500e60a61ef128ef392e2dc744b2794d67070f09836bf"
+    }
+  },
+  "protected_implementation_modified": false,
+  "remaining_phase62_blockers": [],
+  "reproduction_commands": "docs/phase6_2_run_instructions.md",
+  "scope": "First working local Streamlit web application with source-verified saved evidence and existing fictional demonstrations",
+  "session_audit": {
+    "changes_invalidate_old_results": true,
+    "duplicate_submissions_suppressed": true,
+    "failed": 0,
+    "failed_audits_publish_no_partial_claims": true,
+    "no_private_payload_persistence": true,
+    "passed": 11,
+    "reset_scoped": true,
+    "secure_erasure_claimed": false,
+    "two_independent_AppTest_sessions_passed": true
+  },
+  "source_policy": {
+    "all_completed_abstaining": true,
+    "allowlist": "configs/app/review_sources.json",
+    "approval_scope": "local-engineering-review-only under Phase6.2 user instruction; technical allowlist, no authenticated clinical pairing or independent institutional/consent approval",
+    "fictional_original_cases": 6,
+    "no_patient_narrative_read": true,
+    "saved_numerical_examples": 1,
+    "saved_patient_identifier": null,
+    "saved_record": "ECG8",
+    "saved_report_provided": false,
+    "source_round_trips_completed": 7
+  },
+  "status": "complete",
+  "stop": "Stop after Phase6.2",
+  "summary_self_hash_excluded": true,
+  "tests": {
+    "backend_console_seconds": 78.91,
+    "final_errors": 0,
+    "final_failures": 0,
+    "final_pytest_warnings": 0,
+    "final_skips": 0,
+    "focused": {
+      "errors": 0,
+      "failures": 0,
+      "junit_suite_seconds": 24.439,
+      "sha256": "fd9a89fff1b228d41596381ad1c6a6281cad4df8479bc051fb386862b20900af",
+      "skipped": 0,
+      "tests": 57
+    },
+    "focused_console_seconds": 24.43,
+    "full_historical_suite_rerun": false,
+    "latest_full_historical_result": "Phase5.4: 1373 passed; preserved as history, not a Phase6.2 full-suite run",
+    "post_suite_startup_recheck": {
+      "additional_unique_tests": 0,
+      "console_seconds": 3.72,
+      "evidence": "artifacts/phase62/startup_recheck.xml",
+      "passed": 1,
+      "reason": "Confirm app startup after dependency-gated UI test import; the protected backend environment does not require Streamlit",
+      "tests": 1
+    },
+    "relevant_backend": {
+      "errors": 0,
+      "failures": 0,
+      "junit_suite_seconds": 78.7,
+      "sha256": "b890369cb4c5c0bea260a278316b108d4bc56a014dae234dbfc9ec50e1cb7c43",
+      "skipped": 0,
+      "tests": 648
+    },
+    "total_selected_tests": 705
+  },
+  "website": {
+    "actual_browser_fictional_review_completed": true,
+    "browser_started_and_verified": true,
+    "desktop_and_narrow_verified": true,
+    "loopback_only": true,
+    "no_mock_backend": true,
+    "saved_mode_actual_script_verified_by_AppTest": true,
+    "sections": [
+      "Overview",
+      "ECG & report",
+      "Processing",
+      "Results",
+      "Limitations & audit"
+    ],
+    "url": "http://127.0.0.1:8501"
+  }
+}

@@ -1,0 +1,4975 @@
+{
+  "synthetic_only": true,
+  "clinical_validation": false,
+  "scoring_version": "exact-mention-end-to-end-1.0",
+  "overall": {
+    "reports": 80,
+    "valid_reports": 74,
+    "gold_claims": 93,
+    "predicted_claims": 93,
+    "extraction": {
+      "true_positive": 93,
+      "false_positive": 0,
+      "false_negative": 0,
+      "precision": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "recall": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      }
+    },
+    "field_accuracy": {
+      "finding": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "polarity": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "certainty": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "temporal_context": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "severity": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "rate_or_qualifier": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "location": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "normalization_status": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      }
+    },
+    "finding_strata": {
+      "canonical_finding": {
+        "correct": 73,
+        "total": 73,
+        "value": 1.0
+      },
+      "explicit_null_finding": {
+        "correct": 20,
+        "total": 20,
+        "value": 1.0
+      }
+    },
+    "nonnull_attributes": {
+      "severity": {
+        "exact_value_true_positive": 6,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 6,
+          "total": 6,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 6,
+          "total": 6,
+          "value": 1.0
+        }
+      },
+      "rate_or_qualifier": {
+        "exact_value_true_positive": 9,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        }
+      },
+      "location": {
+        "exact_value_true_positive": 6,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 6,
+          "total": 6,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 6,
+          "total": 6,
+          "value": 1.0
+        }
+      }
+    },
+    "exact_gold_source_span": {
+      "correct": 93,
+      "total": 93,
+      "value": 1.0
+    },
+    "source_slice_integrity": {
+      "correct": 93,
+      "total": 93,
+      "value": 1.0
+    },
+    "mention_offset_integrity": {
+      "correct": 93,
+      "total": 93,
+      "value": 1.0
+    },
+    "original_report_preservation": {
+      "correct": 74,
+      "total": 74,
+      "value": 1.0
+    },
+    "malformed_input": {
+      "correct": 6,
+      "total": 6,
+      "value": 1.0
+    },
+    "unexpected_parser_errors": 0,
+    "mismatches": []
+  },
+  "by_category": {
+    "abbreviations": {
+      "reports": 10,
+      "valid_reports": 10,
+      "gold_claims": 11,
+      "predicted_claims": 11,
+      "extraction": {
+        "true_positive": 11,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 2,
+          "total": 2,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 11,
+        "total": 11,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 11,
+        "total": 11,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 11,
+        "total": 11,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 10,
+        "total": 10,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0,
+      "mismatches": []
+    },
+    "ambiguous": {
+      "reports": 7,
+      "valid_reports": 7,
+      "gold_claims": 8,
+      "predicted_claims": 8,
+      "extraction": {
+        "true_positive": 8,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 7,
+          "total": 7,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 1,
+          "total": 1,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 7,
+        "total": 7,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0,
+      "mismatches": []
+    },
+    "attributes": {
+      "reports": 13,
+      "valid_reports": 13,
+      "gold_claims": 14,
+      "predicted_claims": 14,
+      "extraction": {
+        "true_positive": 14,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 6,
+          "total": 6,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 6,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 6,
+            "total": 6,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 6,
+            "total": 6,
+            "value": 1.0
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 6,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 6,
+            "total": 6,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 6,
+            "total": 6,
+            "value": 1.0
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 6,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 6,
+            "total": 6,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 6,
+            "total": 6,
+            "value": 1.0
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 14,
+        "total": 14,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 14,
+        "total": 14,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 14,
+        "total": 14,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 13,
+        "total": 13,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0,
+      "mismatches": []
+    },
+    "coordination": {
+      "reports": 10,
+      "valid_reports": 10,
+      "gold_claims": 20,
+      "predicted_claims": 20,
+      "extraction": {
+        "true_positive": 20,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 18,
+          "total": 18,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 2,
+          "total": 2,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 20,
+        "total": 20,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 20,
+        "total": 20,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 20,
+        "total": 20,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 10,
+        "total": 10,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0,
+      "mismatches": []
+    },
+    "formatting": {
+      "reports": 11,
+      "valid_reports": 11,
+      "gold_claims": 17,
+      "predicted_claims": 17,
+      "extraction": {
+        "true_positive": 17,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 15,
+          "total": 15,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 2,
+          "total": 2,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 17,
+        "total": 17,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 17,
+        "total": 17,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 17,
+        "total": 17,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 11,
+        "total": 11,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0,
+      "mismatches": []
+    },
+    "input_validation": {
+      "reports": 8,
+      "valid_reports": 2,
+      "gold_claims": 0,
+      "predicted_claims": 0,
+      "extraction": {
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "recall": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "polarity": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "certainty": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "temporal_context": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "severity": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "rate_or_qualifier": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "location": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "normalization_status": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "explicit_null_finding": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "source_slice_integrity": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "mention_offset_integrity": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "original_report_preservation": {
+        "correct": 2,
+        "total": 2,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 6,
+        "total": 6,
+        "value": 1.0
+      },
+      "unexpected_parser_errors": 0,
+      "mismatches": []
+    },
+    "negation": {
+      "reports": 13,
+      "valid_reports": 13,
+      "gold_claims": 19,
+      "predicted_claims": 19,
+      "extraction": {
+        "true_positive": 19,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 3,
+          "total": 3,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 19,
+        "total": 19,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 19,
+        "total": 19,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 19,
+        "total": 19,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 13,
+        "total": 13,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0,
+      "mismatches": []
+    },
+    "repetition": {
+      "reports": 4,
+      "valid_reports": 4,
+      "gold_claims": 8,
+      "predicted_claims": 8,
+      "extraction": {
+        "true_positive": 8,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 4,
+        "total": 4,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0,
+      "mismatches": []
+    },
+    "safeguards": {
+      "reports": 7,
+      "valid_reports": 7,
+      "gold_claims": 9,
+      "predicted_claims": 9,
+      "extraction": {
+        "true_positive": 9,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 1,
+          "total": 1,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 4,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 4,
+            "total": 4,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 4,
+            "total": 4,
+            "value": 1.0
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 9,
+        "total": 9,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 9,
+        "total": 9,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 9,
+        "total": 9,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 7,
+        "total": 7,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0,
+      "mismatches": []
+    },
+    "simple": {
+      "reports": 8,
+      "valid_reports": 8,
+      "gold_claims": 8,
+      "predicted_claims": 8,
+      "extraction": {
+        "true_positive": 8,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 4,
+          "total": 4,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 4,
+          "total": 4,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 3,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 3,
+            "total": 3,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 3,
+            "total": 3,
+            "value": 1.0
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0,
+      "mismatches": []
+    },
+    "temporal": {
+      "reports": 14,
+      "valid_reports": 14,
+      "gold_claims": 19,
+      "predicted_claims": 19,
+      "extraction": {
+        "true_positive": 19,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 19,
+        "total": 19,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 19,
+        "total": 19,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 19,
+        "total": 19,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 14,
+        "total": 14,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0,
+      "mismatches": []
+    },
+    "uncertainty": {
+      "reports": 13,
+      "valid_reports": 13,
+      "gold_claims": 16,
+      "predicted_claims": 16,
+      "extraction": {
+        "true_positive": 16,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 2,
+          "total": 2,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 16,
+        "total": 16,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 16,
+        "total": 16,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 16,
+        "total": 16,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 13,
+        "total": 13,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0,
+      "mismatches": []
+    },
+    "unknown": {
+      "reports": 8,
+      "valid_reports": 8,
+      "gold_claims": 9,
+      "predicted_claims": 9,
+      "extraction": {
+        "true_positive": 9,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "explicit_null_finding": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 3,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 3,
+            "total": 3,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 3,
+            "total": 3,
+            "value": 1.0
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 3,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 3,
+            "total": 3,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 3,
+            "total": 3,
+            "value": 1.0
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 9,
+        "total": 9,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 9,
+        "total": 9,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 9,
+        "total": 9,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0,
+      "mismatches": []
+    }
+  },
+  "outputs": [
+    {
+      "case_id": "r001",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_4ee078a466ec11f8aeb79977bde411d22bf12fb712ecd4464f897eb4fa5aab5f",
+        "original_report": "Sinus rhythm.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_13",
+            "finding": "sinus_rhythm",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Sinus rhythm.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 13,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 12,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r002",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_911ae969aa8cca6a859f7f9b75fbc031bedf11118f7ff6f441964d3429b96d23",
+        "original_report": "Atrial fibrillation.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_20",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Atrial fibrillation.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 20,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 19,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r003",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_d2e27a4369a9cce6cf334c142bf51d05d33480248fbf369102fbe8bc3a0db4b6",
+        "original_report": "Sinus tachycardia.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_18",
+            "finding": "sinus_tachycardia",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Sinus tachycardia.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 18,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 17,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r004",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_ae8f3219daa37d024c01d5aedbb5e56f929255dc98b2e7c3364812fdd91da8b0",
+        "original_report": "Sinus bradycardia.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_18",
+            "finding": "sinus_bradycardia",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Sinus bradycardia.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 18,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 17,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r005",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_c880a1cda9ea45aa8a34272019a1eed9a85e4f9b8d2468657ab7469f572460a8",
+        "original_report": "Normal ECG.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_11",
+            "finding": null,
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Normal ECG.",
+            "location": null,
+            "rate_or_qualifier": "Normal",
+            "source_start": 0,
+            "source_end": 11,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 10,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r006",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_974e9f7bf0cb80b929db50df70670485504266db08c2bd01d0e5a1ee561469b0",
+        "original_report": "Irregular rhythm.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_17",
+            "finding": null,
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Irregular rhythm.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 17,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 16,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r007",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_be9f85c50e0ecd3921d90e7f17d8221c60cb6ef5f445fb21ea1fe7a428ad67ec",
+        "original_report": "Tachycardia at 120 bpm.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_23",
+            "finding": null,
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Tachycardia at 120 bpm.",
+            "location": null,
+            "rate_or_qualifier": "120 bpm",
+            "source_start": 0,
+            "source_end": 23,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 11,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r008",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_2c940d158069f70224799be5651d9a9344c71d27c70b69809e7aa001fc9da633",
+        "original_report": "Bradycardia.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_12",
+            "finding": null,
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Bradycardia.",
+            "location": null,
+            "rate_or_qualifier": "Bradycardia",
+            "source_start": 0,
+            "source_end": 12,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 11,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r009",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_60b9a65a37184326bacf832ddad0159a9c6a8ef50a37e282e9e9bec2a25a6232",
+        "original_report": "AF and sinus tachycardia.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_2",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 2,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_7_25",
+            "finding": "sinus_tachycardia",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "sinus tachycardia.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 7,
+            "source_end": 25,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 7,
+            "mention_end": 24,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r010",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_514c56267e6c58307a69be48e86c75c6a6291dbb54acdc4aa733910a3b607839",
+        "original_report": "No AF or sinus tachycardia.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_27",
+            "finding": "atrial_fibrillation",
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "No AF or sinus tachycardia.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 27,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 3,
+            "mention_end": 5,
+            "context_cues": []
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_0_27",
+            "finding": "sinus_tachycardia",
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "No AF or sinus tachycardia.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 27,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 9,
+            "mention_end": 26,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r011",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_cd7f0efdd0b940cef74e38d5edb8ff6ec22cb91ee979a6c2cd5fd8076850e8a4",
+        "original_report": "Neither AF nor sinus bradycardia.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_33",
+            "finding": "atrial_fibrillation",
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Neither AF nor sinus bradycardia.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 33,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 8,
+            "mention_end": 10,
+            "context_cues": []
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_0_33",
+            "finding": "sinus_bradycardia",
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Neither AF nor sinus bradycardia.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 33,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 15,
+            "mention_end": 32,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r012",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_a6f70741065b24920afc4c96e68e0a24afa8b9c4812366ba899f6d1d829d5f6b",
+        "original_report": "AF and sinus tachycardia are absent.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_36",
+            "finding": "atrial_fibrillation",
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF and sinus tachycardia are absent.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 36,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_0_36",
+            "finding": "sinus_tachycardia",
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF and sinus tachycardia are absent.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 36,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 7,
+            "mention_end": 24,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r013",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_10c1a1f7603dd4ab6ce8f6b6c7fd5ba1b6aef5c4e82de95e75faa78a2e3224da",
+        "original_report": "Sinus rhythm but no AF.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_12",
+            "finding": "sinus_rhythm",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Sinus rhythm",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 12,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 12,
+            "context_cues": []
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_17_23",
+            "finding": "atrial_fibrillation",
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "no AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 17,
+            "source_end": 23,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 20,
+            "mention_end": 22,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r014",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_db84f17e6c28b6cb212ba94fb76d7df7fd9c9cf20775f7c031fb877226d4478d",
+        "original_report": "No AF and sinus rhythm.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_23",
+            "finding": "atrial_fibrillation",
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "No AF and sinus rhythm.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 23,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 3,
+            "mention_end": 5,
+            "context_cues": []
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_0_23",
+            "finding": "sinus_rhythm",
+            "polarity": "unknown",
+            "certainty": "uncertain",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "No AF and sinus rhythm.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 23,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 10,
+            "mention_end": 22,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r015",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_268e48b1dfdc2e62ec3dc49ba2f847c4acba4eba0f445385341b199c567c0d1f",
+        "original_report": "Sinus tachycardia and bradycardia.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_17",
+            "finding": "sinus_tachycardia",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Sinus tachycardia",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 17,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 17,
+            "context_cues": []
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_22_34",
+            "finding": null,
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "bradycardia.",
+            "location": null,
+            "rate_or_qualifier": "bradycardia",
+            "source_start": 22,
+            "source_end": 34,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 22,
+            "mention_end": 33,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r016",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_80ca550155e92136491938cc2989dcf8e2d85bc69ea84e393b7319d94882825f",
+        "original_report": "History of AF and sinus tachycardia.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_36",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "History of AF and sinus tachycardia.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 36,
+            "normalization_status": "normalized",
+            "temporal_context": "historical",
+            "mention_start": 11,
+            "mention_end": 13,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "History of",
+                "source_start": 0,
+                "source_end": 10
+              }
+            ]
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_0_36",
+            "finding": "sinus_tachycardia",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "History of AF and sinus tachycardia.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 36,
+            "normalization_status": "normalized",
+            "temporal_context": "historical",
+            "mention_start": 18,
+            "mention_end": 35,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "History of",
+                "source_start": 0,
+                "source_end": 10
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r017",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_fac7d86fa45aeb10d529f863d412d50daa1d26184ea8c59d5958ae0200cfdd1e",
+        "original_report": "Possible AF.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_12",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "possible",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Possible AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 12,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 9,
+            "mention_end": 11,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r018",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_a131f86167955763d48841a9a4cfe1e0dba67bc16289c7c9836d844d61fcc4ea",
+        "original_report": "Probable sinus bradycardia.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_27",
+            "finding": "sinus_bradycardia",
+            "polarity": "positive",
+            "certainty": "possible",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Probable sinus bradycardia.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 27,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 9,
+            "mention_end": 26,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r019",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_10b53db5192e9b47fd1465ed7bb1bc5d75bf99cbfed988957db62c48363fac4e",
+        "original_report": "Suspected atrial fibrillation.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_30",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "possible",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Suspected atrial fibrillation.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 30,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 10,
+            "mention_end": 29,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r020",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_fd3bba6239cd28b163d8de2f1bfbcdd98013fdbb985fc33ba01679768ac27b00",
+        "original_report": "Cannot exclude AF.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_18",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "possible",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Cannot exclude AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 18,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 15,
+            "mention_end": 17,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r021",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_c4383716893dfb4a2ea3d69f91255c6b9519aaf647c768e7225da05271fd6c66",
+        "original_report": "AF cannot be ruled out.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_23",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "possible",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF cannot be ruled out.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 23,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r022",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_b9893b12187c8c00c8569432e46f3b972805419ff8e0de3fbe53029e1c41ead8",
+        "original_report": "AF has not been excluded.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_25",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "possible",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF has not been excluded.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 25,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r023",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_f2c8280f442081f1b32e2776afe3e651f8d40ac49075f2f1edad7c47b0a2b992",
+        "original_report": "AF?",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_3",
+            "finding": "atrial_fibrillation",
+            "polarity": "unknown",
+            "certainty": "uncertain",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF?",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 3,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r024",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_dd216b2da03d13aac5bde8de1cb19db29e1e45f33a9a697b53fdf8813371e0e7",
+        "original_report": "AF is not confirmed.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_20",
+            "finding": "atrial_fibrillation",
+            "polarity": "unknown",
+            "certainty": "uncertain",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF is not confirmed.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 20,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r025",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_586eb2bf2cf57f07e1fc50799be312445ce1fce8e70e4b3dc5343a9cb1258b56",
+        "original_report": "History of AF.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_14",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "History of AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 14,
+            "normalization_status": "normalized",
+            "temporal_context": "historical",
+            "mention_start": 11,
+            "mention_end": 13,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "History of",
+                "source_start": 0,
+                "source_end": 10
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r026",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_13ed367d0b6ae6ea8d33697eb3beb0dd2229a7370b172312084ef48f299f084f",
+        "original_report": "Previously sinus tachycardia.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_29",
+            "finding": "sinus_tachycardia",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Previously sinus tachycardia.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 29,
+            "normalization_status": "normalized",
+            "temporal_context": "historical",
+            "mention_start": 11,
+            "mention_end": 28,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "Previously",
+                "source_start": 0,
+                "source_end": 10
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r027",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_cf9495df61f2eaf5da1806e8b7bd3e874c6413c6aacad98246f069c9a4659382",
+        "original_report": "Currently sinus rhythm.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_23",
+            "finding": "sinus_rhythm",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Currently sinus rhythm.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 23,
+            "normalization_status": "normalized",
+            "temporal_context": "current",
+            "mention_start": 10,
+            "mention_end": 22,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "Currently",
+                "source_start": 0,
+                "source_end": 9
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r028",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_37023ebe333bdc0f02130df3f55a0595dc2b58c423a8cfe50a14fd01db253480",
+        "original_report": "Now AF.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_7",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Now AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 7,
+            "normalization_status": "normalized",
+            "temporal_context": "current",
+            "mention_start": 4,
+            "mention_end": 6,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "Now",
+                "source_start": 0,
+                "source_end": 3
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r029",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_7e97ab56ce599ee7566fc3c4d8da72b0545843add5c951a9fdffa8af54dd9d8c",
+        "original_report": "No history of AF.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_17",
+            "finding": "atrial_fibrillation",
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "No history of AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 17,
+            "normalization_status": "normalized",
+            "temporal_context": "historical",
+            "mention_start": 14,
+            "mention_end": 16,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "history of",
+                "source_start": 3,
+                "source_end": 13
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r030",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_a5d5f6b80c49a9800bbb33067940beeec2a9386c7bd9e4561a991882d1c0a5f0",
+        "original_report": "AF resolved.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_12",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF resolved.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 12,
+            "normalization_status": "normalized",
+            "temporal_context": "historical",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "resolved",
+                "source_start": 3,
+                "source_end": 11
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r031",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_a4f31a6b09e6e6723eae773d130de360521ae11568a3e3a00c0e5ba817db0fe8",
+        "original_report": "AF, timing unclear.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_19",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF, timing unclear.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 19,
+            "normalization_status": "normalized",
+            "temporal_context": "uncertain",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "timing unclear",
+                "source_start": 4,
+                "source_end": 18
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r032",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_6ba36e116bb8883f202ad625a1ad61c5044e072c49ae3d4204c867c606c4173e",
+        "original_report": "Previously AF, now sinus rhythm.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_13",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Previously AF",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 13,
+            "normalization_status": "normalized",
+            "temporal_context": "historical",
+            "mention_start": 11,
+            "mention_end": 13,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "Previously",
+                "source_start": 0,
+                "source_end": 10
+              }
+            ]
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_15_32",
+            "finding": "sinus_rhythm",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "now sinus rhythm.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 15,
+            "source_end": 32,
+            "normalization_status": "normalized",
+            "temporal_context": "current",
+            "mention_start": 19,
+            "mention_end": 31,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "now",
+                "source_start": 15,
+                "source_end": 18
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r033",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_2dfb55c41a0b087dd75ee2815ef35c46990e14f5f175ec9d97a63c08813f4557",
+        "original_report": "History:\nAF\nCurrent:\nSinus rhythm.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_9_11",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 9,
+            "source_end": 11,
+            "normalization_status": "normalized",
+            "temporal_context": "historical",
+            "mention_start": 9,
+            "mention_end": 11,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "History:",
+                "source_start": 0,
+                "source_end": 8
+              }
+            ]
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_21_34",
+            "finding": "sinus_rhythm",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Sinus rhythm.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 21,
+            "source_end": 34,
+            "normalization_status": "normalized",
+            "temporal_context": "current",
+            "mention_start": 21,
+            "mention_end": 33,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "Current:",
+                "source_start": 12,
+                "source_end": 20
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r034",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_ad64e2daae046523a59c75306eb3aa9d627bc98844f5193cfcc0961203a12a62",
+        "original_report": "Possible history of AF.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_23",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "possible",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Possible history of AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 23,
+            "normalization_status": "normalized",
+            "temporal_context": "historical",
+            "mention_start": 20,
+            "mention_end": 22,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "history of",
+                "source_start": 9,
+                "source_end": 19
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r035",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_876b7e71003d7c2da346b02f8d013b8c77caaa2b8846ddab02ddd00ba181543a",
+        "original_report": "Mild ST depression in V2\u2013V4.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_28",
+            "finding": null,
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": [
+              "V2",
+              "V4"
+            ],
+            "severity": "Mild",
+            "original_text": "Mild ST depression in V2\u2013V4.",
+            "location": "V2\u2013V4",
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 28,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 5,
+            "mention_end": 18,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r036",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_1497a8be1e542e719b6dd06b6f6eb7b86db294e76b3f399fdf43a3c25c1dbc44",
+        "original_report": "Severe sinus bradycardia.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_25",
+            "finding": "sinus_bradycardia",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": "Severe",
+            "original_text": "Severe sinus bradycardia.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 25,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 7,
+            "mention_end": 24,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r037",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_aa39d63b399043c85d458c694d746de71c0ba65859f954392b85d8a3b7c1989c",
+        "original_report": "AF, HR=110 bpm.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_15",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF, HR=110 bpm.",
+            "location": null,
+            "rate_or_qualifier": "HR=110 bpm",
+            "source_start": 0,
+            "source_end": 15,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r038",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_6dfecfee8eea5d193c59d0ec4731a7859fed4eccea72d3037d8b7db205722689",
+        "original_report": "AF with RVR.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_12",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF with RVR.",
+            "location": null,
+            "rate_or_qualifier": "RVR",
+            "source_start": 0,
+            "source_end": 12,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r039",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_d9a706a1092b761b8ce447eac50f7fa1d09e3c7afeafa129f5ef85ca56390a26",
+        "original_report": "Rate: 72 bpm.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_13",
+            "finding": null,
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Rate: 72 bpm.",
+            "location": null,
+            "rate_or_qualifier": "Rate: 72 bpm",
+            "source_start": 0,
+            "source_end": 13,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 12,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r040",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_931a7b3b6c2a52d5cbb20d50991b36167e1748133f46ccd2bf7a2c69bc8468f5",
+        "original_report": "Marked T-wave inversion in leads II, III and aVF.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_49",
+            "finding": null,
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": [
+              "II",
+              "III",
+              "aVF"
+            ],
+            "severity": "Marked",
+            "original_text": "Marked T-wave inversion in leads II, III and aVF.",
+            "location": "in leads II, III and aVF",
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 49,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 7,
+            "mention_end": 23,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r041",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_6311ade8f418d916f2928d03dcbb6a8d31b4d32a662700467c7b5a5b2021d494",
+        "original_report": "Possible AF, mild ST depression in V2.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_38",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "possible",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Possible AF, mild ST depression in V2.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 38,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 9,
+            "mention_end": 11,
+            "context_cues": []
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_0_38",
+            "finding": null,
+            "polarity": "positive",
+            "certainty": "possible",
+            "lead_localization": [
+              "V2"
+            ],
+            "severity": "mild",
+            "original_text": "Possible AF, mild ST depression in V2.",
+            "location": "V2",
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 38,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 18,
+            "mention_end": 31,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r042",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_496126a1b1f9d651961de798e2dd1dad5f8f7a6bf82460b492ebe5941ea49d40",
+        "original_report": "Sinus rhythm at 78.5 bpm.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_25",
+            "finding": "sinus_rhythm",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Sinus rhythm at 78.5 bpm.",
+            "location": null,
+            "rate_or_qualifier": "78.5 bpm",
+            "source_start": 0,
+            "source_end": 25,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 12,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r043",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_2b87f2b4e8fe557cdcbc784829300ee9f13588ec74739907fd572bcc5eb38212",
+        "original_report": "Prior AF at 90 bpm.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_19",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Prior AF at 90 bpm.",
+            "location": null,
+            "rate_or_qualifier": "90 bpm",
+            "source_start": 0,
+            "source_end": 19,
+            "normalization_status": "normalized",
+            "temporal_context": "historical",
+            "mention_start": 6,
+            "mention_end": 8,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "Prior",
+                "source_start": 0,
+                "source_end": 5
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r044",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_776abd3e83e9965317c1ef163885f90df3c8a9500bd185f1820b58eefb36e323",
+        "original_report": "No severe ST elevation in V1\u2013V3.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_32",
+            "finding": null,
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": [
+              "V1",
+              "V3"
+            ],
+            "severity": "severe",
+            "original_text": "No severe ST elevation in V1\u2013V3.",
+            "location": "V1\u2013V3",
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 32,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 10,
+            "mention_end": 22,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r045",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_799b3512f208c97be853ef27ece349d6c4064000949eddd45afc4b8842d7dcc9",
+        "original_report": "SR.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_3",
+            "finding": "sinus_rhythm",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "SR.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 3,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r046",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_00f46ae97207c61955ebb525d83457894480c95437fa6442e6ab075b418ffdf9",
+        "original_report": "STACH.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_6",
+            "finding": "sinus_tachycardia",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "STACH.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 6,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 5,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r047",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_f55d3f28c4100c2e90218573fd572dda56c8250b299cafaa7e98c75e590a1c63",
+        "original_report": "SBRAD.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_6",
+            "finding": "sinus_bradycardia",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "SBRAD.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 6,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 5,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r048",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_2b2cb905e37eaf5af056474d5e2e3401442f8cdba189884ec1f913dbb7f52e32",
+        "original_report": "Sinus tachy.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_12",
+            "finding": "sinus_tachycardia",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Sinus tachy.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 12,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 11,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r049",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_4b48f27c0cd5705141a9faf468f5154ea36db6e44777b4dec08369da881a49b5",
+        "original_report": "Sinus brady.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_12",
+            "finding": "sinus_bradycardia",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Sinus brady.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 12,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 11,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r050",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_62f25f6694ff2a91db91a78ccdeff25375e173a2939ef669f06e7d8755189f05",
+        "original_report": "A. fib.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_7",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "A. fib.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 7,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 6,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r051",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_2ef7f05752b97b4b445b0e128694b4fa6dcaf4247c2a28dcb5cd53053d18ca3c",
+        "original_report": "A\u2011fib.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_6",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "A\u2011fib.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 6,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 5,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r052",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_6f52d20fe6b803b96a895c342bf2dbb992a5485d71a7b41bb26338b5ab9f57a4",
+        "original_report": "ST; SB.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_3",
+            "finding": null,
+            "polarity": "unknown",
+            "certainty": "uncertain",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "ST;",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 3,
+            "normalization_status": "unrecognized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_4_7",
+            "finding": null,
+            "polarity": "unknown",
+            "certainty": "uncertain",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "SB.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 4,
+            "source_end": 7,
+            "normalization_status": "unrecognized",
+            "temporal_context": "unspecified",
+            "mention_start": 4,
+            "mention_end": 6,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r053",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_e69f2f6f98e86ffe6dbc1fe6649cb919751c98e4cb0d4695ff8dd78da86e9e4a",
+        "original_report": "Brugada pattern.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_16",
+            "finding": null,
+            "polarity": "unknown",
+            "certainty": "uncertain",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Brugada pattern.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 16,
+            "normalization_status": "unrecognized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 15,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r054",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_66a23d54f1af989aa3aa645e5426ac9351d8cdfebb837d5ac634d227a1234ede",
+        "original_report": "No atrial flutter.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_18",
+            "finding": null,
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "No atrial flutter.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 18,
+            "normalization_status": "unrecognized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 17,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r055",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_6fc88cdc6024526f7dcf54329f312f09f1dd7b6329d0f7c53b866572f4351193",
+        "original_report": "Possible epsilon wave.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_22",
+            "finding": null,
+            "polarity": "positive",
+            "certainty": "possible",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Possible epsilon wave.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 22,
+            "normalization_status": "unrecognized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 21,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r056",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_a348e2bc26b9efbdec0389145b5b67ba206e9b0b775276c4620da02430c08744",
+        "original_report": "Mild mysterious repolarization pattern in V5.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_45",
+            "finding": null,
+            "polarity": "unknown",
+            "certainty": "uncertain",
+            "lead_localization": [
+              "V5"
+            ],
+            "severity": "Mild",
+            "original_text": "Mild mysterious repolarization pattern in V5.",
+            "location": "V5",
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 45,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 44,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r057",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_b0f6b64f822c2b2c83c8bc1d2fa9104c9fccdb24ea1a2a8702bde535f9e78aa5",
+        "original_report": "AF. AF.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_3",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 3,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_4_7",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 4,
+            "source_end": 7,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 4,
+            "mention_end": 6,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r058",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_613e16da3ffe4c3bddd5c0ce3f6165060d4db728383f13f456ed0a2f19797904",
+        "original_report": "AF. No AF.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_3",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 3,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_4_10",
+            "finding": "atrial_fibrillation",
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "No AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 4,
+            "source_end": 10,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 7,
+            "mention_end": 9,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r059",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_a13c228a3ebe50b2e37cf122c0169287103aace007e2605e0de2c7757fd650b2",
+        "original_report": "Prior AF. Current AF.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_9",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Prior AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 9,
+            "normalization_status": "normalized",
+            "temporal_context": "historical",
+            "mention_start": 6,
+            "mention_end": 8,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "Prior",
+                "source_start": 0,
+                "source_end": 5
+              }
+            ]
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_10_21",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Current AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 10,
+            "source_end": 21,
+            "normalization_status": "normalized",
+            "temporal_context": "current",
+            "mention_start": 18,
+            "mention_end": 20,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "Current",
+                "source_start": 10,
+                "source_end": 17
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r060",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_d7e1bd654de582b6bc5ba4790c2f6f2578ef1bd429532d26fb061c5f1179da38",
+        "original_report": "Possible AF. Definite AF.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_12",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "possible",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Possible AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 12,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 9,
+            "mention_end": 11,
+            "context_cues": []
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_13_25",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Definite AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 13,
+            "source_end": 25,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 22,
+            "mention_end": 24,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r061",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_764affadfb2dd8261016e393039e71bcede1f56ba39d0ed2bc13c26d0b559315",
+        "original_report": "AF cannot.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_10",
+            "finding": "atrial_fibrillation",
+            "polarity": "unknown",
+            "certainty": "uncertain",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF cannot.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 10,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r062",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d",
+        "original_report": "No",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_2",
+            "finding": null,
+            "polarity": "unknown",
+            "certainty": "uncertain",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "No",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 2,
+            "normalization_status": "unrecognized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r063",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_abf09ae1da2d98f440fc0c5533668fb3f4c52342a5a1186a73935ece7cad2a04",
+        "original_report": "No definite AF.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_15",
+            "finding": "atrial_fibrillation",
+            "polarity": "unknown",
+            "certainty": "uncertain",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "No definite AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 15,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 12,
+            "mention_end": 14,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r064",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_79db1f922e37ebe54d200d84d26f4e2d0839e98b2a53f97832e8b06d1475a276",
+        "original_report": "Impression:\n\u2022 Sinus rhythm.\n\u2022 No AF.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_14_27",
+            "finding": "sinus_rhythm",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Sinus rhythm.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 14,
+            "source_end": 27,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 14,
+            "mention_end": 26,
+            "context_cues": [
+              {
+                "kind": "heading",
+                "original_text": "Impression:",
+                "source_start": 0,
+                "source_end": 11
+              }
+            ]
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_30_36",
+            "finding": "atrial_fibrillation",
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "No AF.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 30,
+            "source_end": 36,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 33,
+            "mention_end": 35,
+            "context_cues": [
+              {
+                "kind": "heading",
+                "original_text": "Impression:",
+                "source_start": 0,
+                "source_end": 11
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r065",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_da7d04b43ff1f798ceb7ce6e2883d23a04ed7dc63d525ec9c545af3b1173e629",
+        "original_report": "1. AF\n2) No sinus tachycardia.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_3_5",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 3,
+            "source_end": 5,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 3,
+            "mention_end": 5,
+            "context_cues": []
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_9_30",
+            "finding": "sinus_tachycardia",
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "No sinus tachycardia.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 9,
+            "source_end": 30,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 12,
+            "mention_end": 29,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r066",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_d30264f0d887a2406d86d51f26520fb7a47e20abaa08d2d6b3e4c9e2e62df6fd",
+        "original_report": "Past history:\r\n- AF\r\nCurrent ECG:\r\n- SR.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_17_19",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 17,
+            "source_end": 19,
+            "normalization_status": "normalized",
+            "temporal_context": "historical",
+            "mention_start": 17,
+            "mention_end": 19,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "Past history:",
+                "source_start": 0,
+                "source_end": 13
+              }
+            ]
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_37_40",
+            "finding": "sinus_rhythm",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "SR.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 37,
+            "source_end": 40,
+            "normalization_status": "normalized",
+            "temporal_context": "current",
+            "mention_start": 37,
+            "mention_end": 39,
+            "context_cues": [
+              {
+                "kind": "temporal",
+                "original_text": "Current ECG:",
+                "source_start": 21,
+                "source_end": 33
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r067",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_dbdcf0969156a2f7a397fa651b71d5af439f9be171eacf6fa67ceacca3f2811b",
+        "original_report": "Possible findings:\n- AF\n- Sinus bradycardia.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_21_23",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "possible",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 21,
+            "source_end": 23,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 21,
+            "mention_end": 23,
+            "context_cues": [
+              {
+                "kind": "uncertainty",
+                "original_text": "Possible findings:",
+                "source_start": 0,
+                "source_end": 18
+              }
+            ]
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_26_44",
+            "finding": "sinus_bradycardia",
+            "polarity": "positive",
+            "certainty": "possible",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "Sinus bradycardia.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 26,
+            "source_end": 44,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 26,
+            "mention_end": 43,
+            "context_cues": [
+              {
+                "kind": "uncertainty",
+                "original_text": "Possible findings:",
+                "source_start": 0,
+                "source_end": 18
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r068",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_e2b1e74ddf1d07f6034adcd861c8035da56a33c2977df07e76b9b5cfcb30a5f4",
+        "original_report": "No evidence of:\n\u2022 AF\n\u2022 ST elevation.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_18_20",
+            "finding": "atrial_fibrillation",
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 18,
+            "source_end": 20,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 18,
+            "mention_end": 20,
+            "context_cues": [
+              {
+                "kind": "negation",
+                "original_text": "No evidence of:",
+                "source_start": 0,
+                "source_end": 15
+              }
+            ]
+          },
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0002_23_36",
+            "finding": null,
+            "polarity": "negative",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "ST elevation.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 23,
+            "source_end": 36,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 23,
+            "mention_end": 35,
+            "context_cues": [
+              {
+                "kind": "negation",
+                "original_text": "No evidence of:",
+                "source_start": 0,
+                "source_end": 15
+              }
+            ]
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r069",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_4f00beea74c3a144b0998215fdb24b5b303420ec55e67d5ec2fc610b87f135ba",
+        "original_report": "  \ud83e\udec0 Sinus rhythm.  ",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_2_17",
+            "finding": "sinus_rhythm",
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "\ud83e\udec0 Sinus rhythm.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 2,
+            "source_end": 17,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 4,
+            "mention_end": 16,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r070",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_c6c62d884dd31e173bbed9f9418084aa98beb4b3679e544af309883dfb1b4669",
+        "original_report": "AF isn\u2019t excluded.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_18",
+            "finding": "atrial_fibrillation",
+            "polarity": "positive",
+            "certainty": "possible",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AF isn\u2019t excluded.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 18,
+            "normalization_status": "normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 2,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r071",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_3a093e6544b33213389962adc9444ae24913e24b4d18831f0a9dd8c92597ede4",
+        "original_report": "ST\u2013T changes in V2\u2013V3.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_22",
+            "finding": null,
+            "polarity": "positive",
+            "certainty": "definite",
+            "lead_localization": [
+              "V2",
+              "V3"
+            ],
+            "severity": null,
+            "original_text": "ST\u2013T changes in V2\u2013V3.",
+            "location": "V2\u2013V3",
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 22,
+            "normalization_status": "partially_normalized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 12,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r072",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_88c38b86f7b95aaca043752e54a788d4da67a57928f3321104a8417af8468406",
+        "original_report": "AFTER assessment.",
+        "claims": [
+          {
+            "schema_version": "1.2",
+            "claim_id": "claim_0001_0_17",
+            "finding": null,
+            "polarity": "unknown",
+            "certainty": "uncertain",
+            "lead_localization": null,
+            "severity": null,
+            "original_text": "AFTER assessment.",
+            "location": null,
+            "rate_or_qualifier": null,
+            "source_start": 0,
+            "source_end": 17,
+            "normalization_status": "unrecognized",
+            "temporal_context": "unspecified",
+            "mention_start": 0,
+            "mention_end": 16,
+            "context_cues": []
+          }
+        ],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r073",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "original_report": "",
+        "claims": [],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r074",
+      "report": {
+        "schema_version": "1.2",
+        "report_id": "report_6e1fc4ba122ef0a03d00de4e34a3b87b28f4aeadfbe3e51562fe6bc7dd23a4c6",
+        "original_report": " \n\t ",
+        "claims": [],
+        "parser_version": "rules-0.2.0",
+        "source_parser_version": null
+      }
+    },
+    {
+      "case_id": "r075",
+      "error": "TypeError",
+      "detail": "original_report must be a string; no coercion is performed"
+    },
+    {
+      "case_id": "r076",
+      "error": "TypeError",
+      "detail": "original_report must be a string; no coercion is performed"
+    },
+    {
+      "case_id": "r077",
+      "error": "TypeError",
+      "detail": "original_report must be a string; no coercion is performed"
+    },
+    {
+      "case_id": "r078",
+      "error": "TypeError",
+      "detail": "original_report must be a string; no coercion is performed"
+    },
+    {
+      "case_id": "r079",
+      "error": "ValueError",
+      "detail": "original_report contains an unsupported control character"
+    },
+    {
+      "case_id": "r080",
+      "error": "ValueError",
+      "detail": "original_report must contain valid Unicode"
+    }
+  ],
+  "dataset_sha256": "039428c3a4955f49a6812b0c47e7b9ec54d02a3f6f9aafd5334de14f31ed46a8",
+  "dataset_version": "synthetic-annotations-1.0",
+  "schema_version": "1.2",
+  "parser_version": "rules-0.2.0",
+  "results_sha256": "e113c5add551d041caa7116e8326ec08a06c5bf634a6cabcc6c4fd23962ca34f"
+}

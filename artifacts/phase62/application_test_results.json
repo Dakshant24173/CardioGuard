@@ -1,0 +1,103 @@
+{
+  "all_checks_passed": true,
+  "clinical_metrics": null,
+  "focused": {
+    "errors": 0,
+    "failures": 0,
+    "junit_suite_seconds": 24.439,
+    "sha256": "fd9a89fff1b228d41596381ad1c6a6281cad4df8479bc051fb386862b20900af",
+    "skipped": 0,
+    "tests": 57
+  },
+  "full_historical_suite_rerun": false,
+  "model_execution": false,
+  "phase": "6.2",
+  "relevant_backend_regression": {
+    "errors": 0,
+    "failures": 0,
+    "junit_suite_seconds": 78.7,
+    "sha256": "b890369cb4c5c0bea260a278316b108d4bc56a014dae234dbfc9ec50e1cb7c43",
+    "skipped": 0,
+    "tests": 648
+  },
+  "round_trips": [
+    {
+      "automatic_clinical_comparisons": 0,
+      "claim_count": 4,
+      "clinical_verdict": null,
+      "explanation_count": 4,
+      "kind": "saved",
+      "processing": "completed_abstaining",
+      "selection_id": "saved-ecg8",
+      "source_state": "validated",
+      "unsafe_generated_wording_hits": 0
+    },
+    {
+      "automatic_clinical_comparisons": 0,
+      "claim_count": 4,
+      "clinical_verdict": null,
+      "explanation_count": 4,
+      "kind": "fictional",
+      "processing": "completed_abstaining",
+      "selection_id": "demo-rhythm",
+      "source_state": "validated",
+      "unsafe_generated_wording_hits": 0
+    },
+    {
+      "automatic_clinical_comparisons": 0,
+      "claim_count": 1,
+      "clinical_verdict": null,
+      "explanation_count": 1,
+      "kind": "fictional",
+      "processing": "completed_abstaining",
+      "selection_id": "demo-history",
+      "source_state": "validated",
+      "unsafe_generated_wording_hits": 0
+    },
+    {
+      "automatic_clinical_comparisons": 0,
+      "claim_count": 1,
+      "clinical_verdict": null,
+      "explanation_count": 1,
+      "kind": "fictional",
+      "processing": "completed_abstaining",
+      "selection_id": "demo-unavailable",
+      "source_state": "validated",
+      "unsafe_generated_wording_hits": 0
+    },
+    {
+      "automatic_clinical_comparisons": 0,
+      "claim_count": 2,
+      "clinical_verdict": null,
+      "explanation_count": 2,
+      "kind": "fictional",
+      "processing": "completed_abstaining",
+      "selection_id": "demo-unsupported",
+      "source_state": "validated",
+      "unsafe_generated_wording_hits": 0
+    },
+    {
+      "automatic_clinical_comparisons": 0,
+      "claim_count": 1,
+      "clinical_verdict": null,
+      "explanation_count": 1,
+      "kind": "fictional",
+      "processing": "completed_abstaining",
+      "selection_id": "demo-unknown",
+      "source_state": "validated",
+      "unsafe_generated_wording_hits": 0
+    },
+    {
+      "automatic_clinical_comparisons": 0,
+      "claim_count": 2,
+      "clinical_verdict": null,
+      "explanation_count": 2,
+      "kind": "fictional",
+      "processing": "completed_abstaining",
+      "selection_id": "demo-repeated",
+      "source_state": "validated",
+      "unsafe_generated_wording_hits": 0
+    }
+  ],
+  "synthetic_engineering_only": true
+}

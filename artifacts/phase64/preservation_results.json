@@ -1,0 +1,346 @@
+{
+  "phase": "6.4",
+  "audit_date": "2026-11-09",
+  "status": "passed_with_documented_browser_limitation",
+  "baseline": {
+    "captured_pre_change": true,
+    "files": 516,
+    "git_tracked_baseline_available": false,
+    "unchanged_files": 514,
+    "changed_files": [
+      "PROJECT_STATUS.md",
+      "app/streamlit_app.py"
+    ],
+    "missing_files": [],
+    "new_files_before_final_reports": [
+      "artifacts/phase64/application_tests.xml",
+      "artifacts/phase64/backend_tests.xml",
+      "artifacts/phase64/browser_verification.json",
+      "artifacts/phase64/preservation_manifest.json",
+      "artifacts/phase64/release_checklist.json",
+      "artifacts/phase64/security_audit.json",
+      "docs/cardioguard_v1_0_release_notes.md",
+      "docs/phase6_4_final_stabilization.md",
+      "docs/phase6_4_release_and_run_instructions.md",
+      "tests/test_phase64_release_ui.py"
+    ],
+    "new_files": [
+      "artifacts/phase64/application_tests.xml",
+      "artifacts/phase64/backend_tests.xml",
+      "artifacts/phase64/browser_verification.json",
+      "artifacts/phase64/phase64_summary.json",
+      "artifacts/phase64/preservation_manifest.json",
+      "artifacts/phase64/preservation_results.json",
+      "artifacts/phase64/release_checklist.json",
+      "artifacts/phase64/security_audit.json",
+      "docs/cardioguard_v1_0_release_notes.md",
+      "docs/phase6_4_final_stabilization.md",
+      "docs/phase6_4_release_and_run_instructions.md",
+      "tests/test_phase64_release_ui.py"
+    ]
+  },
+  "protected_environment_metadata": {
+    "count": 42,
+    "all_hashes_match": true,
+    "files": {
+      ".venv/Lib/site-packages/aiohappyeyeballs-2.7.1.dist-info/METADATA": {
+        "expected_sha256": "e68d1bf48aec9dcc2767343dedec25e12860085cba180e10bc3d3bdd031602ba",
+        "actual_sha256": "e68d1bf48aec9dcc2767343dedec25e12860085cba180e10bc3d3bdd031602ba",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/aiohttp-3.14.5.dist-info/METADATA": {
+        "expected_sha256": "063c418f586e6e668be019ff7b8cc98ee08e7f836ef205686275c7bd1a6099d7",
+        "actual_sha256": "063c418f586e6e668be019ff7b8cc98ee08e7f836ef205686275c7bd1a6099d7",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/aiosignal-1.4.0.dist-info/METADATA": {
+        "expected_sha256": "09247ef1da8bc696728d47130e702e4307f6f7d101d6c485bff9f3a71ce7008d",
+        "actual_sha256": "09247ef1da8bc696728d47130e702e4307f6f7d101d6c485bff9f3a71ce7008d",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/annotated_types-0.8.0.dist-info/METADATA": {
+        "expected_sha256": "614985b278f601b8ef863f82783b991cc3ada4b89f592eb71c7c48c5f2ef2298",
+        "actual_sha256": "614985b278f601b8ef863f82783b991cc3ada4b89f592eb71c7c48c5f2ef2298",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/attrs-26.1.0.dist-info/METADATA": {
+        "expected_sha256": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc",
+        "actual_sha256": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/cardioguard-0.1.0.dist-info/METADATA": {
+        "expected_sha256": "3f5ddc99b41c195d506790f8dada72b9ae8bffc500a9ef3d01522c920c183731",
+        "actual_sha256": "3f5ddc99b41c195d506790f8dada72b9ae8bffc500a9ef3d01522c920c183731",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/certifi-2026.10.23.dist-info/METADATA": {
+        "expected_sha256": "e463e38f7fe7da36a11e6d3fecc5dfa5b97be8c8022620400750d79ae7d842bc",
+        "actual_sha256": "e463e38f7fe7da36a11e6d3fecc5dfa5b97be8c8022620400750d79ae7d842bc",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/cffi-2.1.1.dist-info/METADATA": {
+        "expected_sha256": "67b6a7595df7ede2195016a05d285faa7d362a8f57c238984edb8bb674b5770d",
+        "actual_sha256": "67b6a7595df7ede2195016a05d285faa7d362a8f57c238984edb8bb674b5770d",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/charset_normalizer-3.5.2.dist-info/METADATA": {
+        "expected_sha256": "49e955a09e1a159e0846872798006e8db7d518d8d70c637066fefdb08d3d9f7b",
+        "actual_sha256": "49e955a09e1a159e0846872798006e8db7d518d8d70c637066fefdb08d3d9f7b",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/colorama-0.4.6.dist-info/METADATA": {
+        "expected_sha256": "7baed29eb50c3b29bdb33ff84e3177bf1bc05784f7685ecdcaa4471c7dd810cc",
+        "actual_sha256": "7baed29eb50c3b29bdb33ff84e3177bf1bc05784f7685ecdcaa4471c7dd810cc",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/contourpy-1.4.0.dist-info/METADATA": {
+        "expected_sha256": "40450acd747b288a5db999c435e1e921ffee0a38c7884a80cd46934c8004568f",
+        "actual_sha256": "40450acd747b288a5db999c435e1e921ffee0a38c7884a80cd46934c8004568f",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/cycler-0.12.1.dist-info/METADATA": {
+        "expected_sha256": "23289e19b76f1e01394227696e6af2b6cd1ce79e89731209bf9195148b18ed36",
+        "actual_sha256": "23289e19b76f1e01394227696e6af2b6cd1ce79e89731209bf9195148b18ed36",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/fonttools-4.68.0.dist-info/METADATA": {
+        "expected_sha256": "7382b1e9edaa1a2766b381ca2bc6d07acd150c96ca2bacc00dafa8d2631dea91",
+        "actual_sha256": "7382b1e9edaa1a2766b381ca2bc6d07acd150c96ca2bacc00dafa8d2631dea91",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/frozenlist-1.8.0.dist-info/METADATA": {
+        "expected_sha256": "4278aeb3d18f1f8b7e6af5b6771ba9a8f327012a42d64509f9d4087b55f71a94",
+        "actual_sha256": "4278aeb3d18f1f8b7e6af5b6771ba9a8f327012a42d64509f9d4087b55f71a94",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/fsspec-2026.9.0.dist-info/METADATA": {
+        "expected_sha256": "68f5a262767510638e9b1933b1493f2baadc9616fe1e696f62aedd59c8c0a37c",
+        "actual_sha256": "68f5a262767510638e9b1933b1493f2baadc9616fe1e696f62aedd59c8c0a37c",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/idna-3.20.dist-info/METADATA": {
+        "expected_sha256": "dbd8c14c1e4ca1e0c9824a6dbc7cbbf78884f38eb52d91148cd3025f671e4b85",
+        "actual_sha256": "dbd8c14c1e4ca1e0c9824a6dbc7cbbf78884f38eb52d91148cd3025f671e4b85",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/iniconfig-2.3.1.dist-info/METADATA": {
+        "expected_sha256": "47c2c35d936f5c649d8074c6464719a42966a67b5cebad01e3e5784cf090cfb6",
+        "actual_sha256": "47c2c35d936f5c649d8074c6464719a42966a67b5cebad01e3e5784cf090cfb6",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/kiwisolver-1.5.1.dist-info/METADATA": {
+        "expected_sha256": "4e635948bf0b496e7e1bf6b8f7f577504670453459bd98e8dcfb0b919257d476",
+        "actual_sha256": "4e635948bf0b496e7e1bf6b8f7f577504670453459bd98e8dcfb0b919257d476",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/matplotlib-3.11.2.dist-info/METADATA": {
+        "expected_sha256": "e5f532226d1025af2dd15ff951df27391f66d46403b8244ea61e6b8eb3e4d806",
+        "actual_sha256": "e5f532226d1025af2dd15ff951df27391f66d46403b8244ea61e6b8eb3e4d806",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/multidict-7.2.1.dist-info/METADATA": {
+        "expected_sha256": "c72121750d4ac09c77356e3f96a0b43305d103441169c02dd29c2b222c727a97",
+        "actual_sha256": "c72121750d4ac09c77356e3f96a0b43305d103441169c02dd29c2b222c727a97",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/numpy-2.5.4.dist-info/METADATA": {
+        "expected_sha256": "e2b909d6a37d76c2bc130f528d7fed0c517322bce16dc7846b6a6df30e200403",
+        "actual_sha256": "e2b909d6a37d76c2bc130f528d7fed0c517322bce16dc7846b6a6df30e200403",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/packaging-26.3.dist-info/METADATA": {
+        "expected_sha256": "70fdb89fc4d4a9a043bf7372b8972bcc883fddff34ab55e9cf80d73875384763",
+        "actual_sha256": "70fdb89fc4d4a9a043bf7372b8972bcc883fddff34ab55e9cf80d73875384763",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/pandas-3.1.1.dist-info/METADATA": {
+        "expected_sha256": "cad8d83d2ccb92a42ae58c0164170ec0e21517bec2ffaad4d84f5fea4a2ad096",
+        "actual_sha256": "cad8d83d2ccb92a42ae58c0164170ec0e21517bec2ffaad4d84f5fea4a2ad096",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/pillow-13.0.0.dist-info/METADATA": {
+        "expected_sha256": "140f39cb31ec9b46109828a6286f034a4848621263d6aab38d2f142083dd06c5",
+        "actual_sha256": "140f39cb31ec9b46109828a6286f034a4848621263d6aab38d2f142083dd06c5",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/pluggy-1.7.0.dist-info/METADATA": {
+        "expected_sha256": "20ac8237e37f1d6e7e75500cd663015177ba80c1a1a595ff6bae18a539ff8a2c",
+        "actual_sha256": "20ac8237e37f1d6e7e75500cd663015177ba80c1a1a595ff6bae18a539ff8a2c",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/propcache-0.5.4.dist-info/METADATA": {
+        "expected_sha256": "30f8056d018d2771659b9389094ab2fbee28840e8ccf67ba2179effd2f588383",
+        "actual_sha256": "30f8056d018d2771659b9389094ab2fbee28840e8ccf67ba2179effd2f588383",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/pycparser-3.12.dist-info/METADATA": {
+        "expected_sha256": "ad8db5fe2b0e0a3b0e8419fe5041b80be92470a40b06bd9c1462a0a8bb637c92",
+        "actual_sha256": "ad8db5fe2b0e0a3b0e8419fe5041b80be92470a40b06bd9c1462a0a8bb637c92",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/pydantic-2.14.3.dist-info/METADATA": {
+        "expected_sha256": "c3eb8984172bedc8e056655e1419351f4497374a91b7b709dbc4a1340f50e1e9",
+        "actual_sha256": "c3eb8984172bedc8e056655e1419351f4497374a91b7b709dbc4a1340f50e1e9",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/pydantic_core-2.50.4.dist-info/METADATA": {
+        "expected_sha256": "4e2904dc51288ea9c59f89300bb9b8fbbe6f522d91a6544430c6252fab3eecbe",
+        "actual_sha256": "4e2904dc51288ea9c59f89300bb9b8fbbe6f522d91a6544430c6252fab3eecbe",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/pygments-2.21.0.dist-info/METADATA": {
+        "expected_sha256": "1dde075570136774c706bf0009183a793fe0ee262e4a5590cc6eff8453eedd43",
+        "actual_sha256": "1dde075570136774c706bf0009183a793fe0ee262e4a5590cc6eff8453eedd43",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/pyparsing-3.3.3.dist-info/METADATA": {
+        "expected_sha256": "f2ca34052d720622d300023472ef8ae94fe5b57d69acbb28a8667f6dd0e13497",
+        "actual_sha256": "f2ca34052d720622d300023472ef8ae94fe5b57d69acbb28a8667f6dd0e13497",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/pytest-9.2.0.dist-info/METADATA": {
+        "expected_sha256": "006823d1759e40b4546ff4296945eda3f0692e799f724bb235edd0512d42eead",
+        "actual_sha256": "006823d1759e40b4546ff4296945eda3f0692e799f724bb235edd0512d42eead",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/python_dateutil-4.0.0.dist-info/METADATA": {
+        "expected_sha256": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907",
+        "actual_sha256": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/requests-2.34.2.dist-info/METADATA": {
+        "expected_sha256": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27",
+        "actual_sha256": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/scipy-1.18.1.dist-info/METADATA": {
+        "expected_sha256": "c8313d18ca0168ff291fe0a3b50532f3a18b14547695e9aa7ca1c1ce6eca92dc",
+        "actual_sha256": "c8313d18ca0168ff291fe0a3b50532f3a18b14547695e9aa7ca1c1ce6eca92dc",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/soundfile-0.14.0.dist-info/METADATA": {
+        "expected_sha256": "266fbe4cb310c5222edd5216564149585c55395db7b29630f2e4b0ff8ac9cd47",
+        "actual_sha256": "266fbe4cb310c5222edd5216564149585c55395db7b29630f2e4b0ff8ac9cd47",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/typing_extensions-4.16.0.dist-info/METADATA": {
+        "expected_sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46",
+        "actual_sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/typing_inspection-0.4.5.dist-info/METADATA": {
+        "expected_sha256": "7306933907768b0098784e56dfd678242f52383ff3e35c10a4c150539393d6ec",
+        "actual_sha256": "7306933907768b0098784e56dfd678242f52383ff3e35c10a4c150539393d6ec",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/tzdata-2026.6.dist-info/METADATA": {
+        "expected_sha256": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8",
+        "actual_sha256": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/urllib3-2.8.0.dist-info/METADATA": {
+        "expected_sha256": "10898c620e8007c030e07fa5622b68358a43010025dfbd78a1cb797699de2bb4",
+        "actual_sha256": "10898c620e8007c030e07fa5622b68358a43010025dfbd78a1cb797699de2bb4",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/wfdb-4.3.1.dist-info/METADATA": {
+        "expected_sha256": "0be5050f1ebb18bd254f2e23c715b3fa02851fce39f9de06d6901c9eee53fb3b",
+        "actual_sha256": "0be5050f1ebb18bd254f2e23c715b3fa02851fce39f9de06d6901c9eee53fb3b",
+        "matches": true
+      },
+      ".venv/Lib/site-packages/yarl-1.25.1.dist-info/METADATA": {
+        "expected_sha256": "a6e8eb9810e93ee04f3159904ccec9d0780f4a9ed5181a59859b47d1b1e7afeb",
+        "actual_sha256": "a6e8eb9810e93ee04f3159904ccec9d0780f4a9ed5181a59859b47d1b1e7afeb",
+        "matches": true
+      }
+    }
+  },
+  "frozen_identities": {
+    "all_match": true,
+    "hashes": {
+      "artifacts/phase53/annotation_package.schema.json": "4bba843951e0db3e031eafe5d018fad3e68e3082289472f5db8a32a6562a962b",
+      "docs/phase5_1_evaluation_protocol.md": "8b8f1ac9aec8f3cf524a5a40f497338ecc1836d72ac2cfa62ace63a23d22c59d",
+      "docs/phase5_3_annotation_protocol.md": "55a3059c89813171614fe4032c13e31c068f2fec2381e817f7bcedce3aaf3059"
+    }
+  },
+  "selected_model_bundle": {
+    "all_match": true,
+    "artifacts": {
+      "basic_conv1d.py": {
+        "path": "artifacts/ptbxl_exp0_audit/original_source/code/models/basic_conv1d.py",
+        "bytes": 9812,
+        "sha256": "1d5ca4466be036bf97c593c7ce3c9db62dfe05b637ba59bd61d57c72f312cd7d",
+        "expected_sha256": "1d5ca4466be036bf97c593c7ce3c9db62dfe05b637ba59bd61d57c72f312cd7d",
+        "matches": true
+      },
+      "encoder": {
+        "path": "artifacts/ptbxl_exp0_audit/recovery_sources/original_mlb.pkl",
+        "bytes": 1414,
+        "sha256": "d7d209e072c4c09500a53f6d86b7671f73fc3a11a639153dec7bfefd3037a25b",
+        "expected_sha256": "d7d209e072c4c09500a53f6d86b7671f73fc3a11a639153dec7bfefd3037a25b",
+        "matches": true
+      },
+      "scaler": {
+        "path": "artifacts/ptbxl_exp0_audit/recovery_sources/original_standard_scaler.pkl",
+        "bytes": 540,
+        "sha256": "3c5273f9b2375fcb8605382219b9f8b823d2cbb22334dccc6d3bc870b7f9173d",
+        "expected_sha256": "3c5273f9b2375fcb8605382219b9f8b823d2cbb22334dccc6d3bc870b7f9173d",
+        "matches": true
+      },
+      "weights": {
+        "path": "artifacts/ptbxl_exp0_audit/output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth",
+        "bytes": 22998039,
+        "sha256": "ca52f8c81308d9fb07ccbfca2a0f53db9007e8fb5c5de3c28b382d05d6c087cb",
+        "expected_sha256": "ca52f8c81308d9fb07ccbfca2a0f53db9007e8fb5c5de3c28b382d05d6c087cb",
+        "matches": true
+      },
+      "xresnet1d.py": {
+        "path": "artifacts/ptbxl_exp0_audit/original_source/code/models/xresnet1d.py",
+        "bytes": 9349,
+        "sha256": "74d2969f51070deddb281d77f04a8c0ba5075faffbf89e77bbb385333594a2a1",
+        "expected_sha256": "74d2969f51070deddb281d77f04a8c0ba5075faffbf89e77bbb385333594a2a1",
+        "matches": true
+      }
+    }
+  },
+  "runtime_package_inventories": {
+    "application": {
+      "count": 44,
+      "matches_phase63_manifest": true
+    },
+    "legacy_model_runtime": {
+      "count": 27,
+      "matches_phase63_manifest": true
+    },
+    "packages_installed_or_changed": false
+  },
+  "test_reports": {
+    "application": {
+      "tests": 133,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "backend": {
+      "tests": 648,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "interpretation": "All 514 unchanged pre-existing files, 42 protected Phase 1 metadata hashes, three frozen Phase 5 identities, five selected model artifact hashes, and both saved runtime package inventories match. The only changed pre-existing files are app/streamlit_app.py and PROJECT_STATUS.md. Runtime binary trees were intentionally excluded and are represented by package inventories and selected artifact hashes.",
+  "new_file_count": 12,
+  "new_file_hashes_excluding_self": {
+    "artifacts/phase64/application_tests.xml": "c9a953421cb13345ee1b87fd512b7a00d19ec3a85eea03dee57548d94ce93abb",
+    "artifacts/phase64/backend_tests.xml": "77569c44f1a0673e87dd7575497316af0f91fe938ae41127d58b96432d147d11",
+    "artifacts/phase64/browser_verification.json": "1bea15e03d26ca174e8f654c15233c976abd816a605d707f8a2bde6563bcb8b3",
+    "artifacts/phase64/phase64_summary.json": "f1abdbb5c8a5f32258bd864044d3c5352fa7ed8d1b1a53e14eb0b9140ba0f5db",
+    "artifacts/phase64/preservation_manifest.json": "da0d66150d36ca2caac3c320b4fbaf1b39f58aadff6ffec9cc86110a8c469c0d",
+    "artifacts/phase64/release_checklist.json": "c08f7e10ce1b562ea74124d89977baaf23834e447e52050b3f9e8e2bc1941b3c",
+    "artifacts/phase64/security_audit.json": "50cf8b07ab39d43d5dc7371b95b99b5848a2d4e5a2b3fedbb64ca2064407515b",
+    "docs/cardioguard_v1_0_release_notes.md": "be02a1965337995d3bf7d976b9080d047a16b3e92d4582817feed8b244fe6334",
+    "docs/phase6_4_final_stabilization.md": "5dbe46e1e2a3ee092baa0dd6ef572d3228df51c53b9b257ad10f65957cc99ae0",
+    "docs/phase6_4_release_and_run_instructions.md": "df96c331fe4ebe77d9dfe0a9165fed813e4ab9139f7b10d44943d797eab61f8f",
+    "tests/test_phase64_release_ui.py": "b72c933cc9123ea065b9390596b3798fc1f0c4bca6eb19bbef71c8f9330acf2a"
+  }
+}

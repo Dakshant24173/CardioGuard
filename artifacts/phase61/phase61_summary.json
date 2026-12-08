@@ -1,0 +1,230 @@
+{
+  "architecture_consistency": {
+    "design_documents": 4,
+    "implementation_started": false,
+    "local_links_resolved": 13,
+    "proposed_adapters_not_claimed_implemented": true
+  },
+  "architecture_review_complete": true,
+  "audit_groups_passed": 6,
+  "client_date": "2026-11-09",
+  "client_timezone": "Asia/Calcutta",
+  "clinical_limitations": [
+    "Clinical validity/calibration remain unavailable",
+    "Caller pairing is not authenticated patient/acquisition association",
+    "Every current clinical comparison abstains; no diagnostic/urgency/treatment verdict",
+    "Synthetic engineering tests and parity establish no clinical performance"
+  ],
+  "commands": {
+    "audit": ".\\.venv\\Scripts\\python.exe scripts\\audit_application_architecture.py --output .tmp\\phase61-audit-NEW.json",
+    "backend_regression": ".\\.venv\\Scripts\\python.exe -m pytest -q tests\\test_ecg_evidence.py tests\\test_report_ecg_integration.py tests\\test_evidence_comparison.py tests\\test_pipeline.py tests\\test_review_explanations.py -p scripts.phase25_test_cache -p test_support.phase31 -p test_support.phase32 --basetemp=.tmp\\phase61-backend-tests --junitxml=.tmp\\phase61-backend-tests.xml",
+    "full_powershell_context": "docs/phase6_1_backend_integration_map.md"
+  },
+  "completed_at_utc": "2026-11-09T10:28:35.791618+00:00",
+  "completed_scope": "Architecture and backend integration design only",
+  "deliverables_created": [
+    "docs/phase6_1_application_architecture.md",
+    "docs/phase6_1_backend_integration_map.md",
+    "docs/phase6_1_ui_specification.md",
+    "docs/phase6_1_user_workflow.md",
+    "scripts/audit_application_architecture.py",
+    "artifacts/phase61/application_architecture.json",
+    "artifacts/phase61/backend_interface_inventory.json",
+    "artifacts/phase61/backend_tests.xml",
+    "artifacts/phase61/phase61_summary.json",
+    "artifacts/phase61/preservation_manifest.json",
+    "artifacts/phase61/verification_results.json"
+  ],
+  "dependency_runtime": {
+    "legacy_distribution_versions_checked": 27,
+    "legacy_python": "3.7.4",
+    "modern_packages": {
+      "fastai": null,
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "pydantic": "2.14.3",
+      "pytest": "9.2.0",
+      "scikit-learn": null,
+      "streamlit": null,
+      "torch": null,
+      "wfdb": "4.3.1"
+    },
+    "modern_python": "3.14.7",
+    "shared_runtime_compatible": false,
+    "streamlit_dependency_resolution_tested": false,
+    "streamlit_installed": false
+  },
+  "files_updated": [
+    "PROJECT_STATUS.md"
+  ],
+  "frozen_identities": {
+    "artifacts/phase53/annotation_package.schema.json": "4bba843951e0db3e031eafe5d018fad3e68e3082289472f5db8a32a6562a962b",
+    "docs/phase5_1_evaluation_protocol.md": "8b8f1ac9aec8f3cf524a5a40f497338ecc1836d72ac2cfa62ace63a23d22c59d",
+    "docs/phase5_3_annotation_protocol.md": "55a3059c89813171614fe4032c13e31c068f2fec2381e817f7bcedce3aaf3059"
+  },
+  "implementation_blockers": [
+    "Generic ECG upload bridge cannot use audited PTBXL metadata runner as-is",
+    "New-acquisition evidence provenance not supported by a verified adapter",
+    "Separate Streamlit app dependency resolution and smoke testing pending",
+    "Caller pairing, complete request retention and review rendering adapters pending",
+    "Session isolation, bounded content validation, cleanup and safe logging pending",
+    "Synchronous backend lacks live stage callbacks; external I/O failure replay is limited"
+  ],
+  "initial_audit_note": "First development audit identified a not-yet-created verification report link; report publication resolved it. All final checks pass. No upstream change was required.",
+  "interfaces": {
+    "definitions": 24,
+    "legacy_definitions_static_only": 3,
+    "modern_callables": 21
+  },
+  "lightweight_audit_replay": {
+    "all_six_check_groups_passed_again": true,
+    "identical_core_result": true,
+    "new_model_execution": false
+  },
+  "operations_not_performed": [
+    "UI/application implementation",
+    "New ECG inference or model loading",
+    "Waveform download or modification",
+    "Training, tuning, calibration or clinical evaluation",
+    "Dependency installation or environment replacement",
+    "Historical schema, protocol, source, test or results modification",
+    "Deployment",
+    "Phase6.2"
+  ],
+  "phase": "6.1",
+  "phase62_started": false,
+  "preservation": {
+    "authorized_current_documents_changed": [
+      "PROJECT_STATUS.md"
+    ],
+    "captured_files": 433,
+    "complete_environment_binary_tree_hashed": false,
+    "frozen_identities_verified": 3,
+    "phase1_distribution_metadata_files": 42,
+    "scope": "All regular project source, scripts, tests, docs, configs, artifacts and data; previous Phase54 captured paths; Phase1 distribution METADATA. Caches and complete runtime binary trees excluded.",
+    "unchanged": 432,
+    "unexpected_changes": []
+  },
+  "products_sha256": {
+    "PROJECT_STATUS.md": {
+      "bytes": 41942,
+      "sha256": "f6925ba9e5e65b246ec75342efedfd224841ae84bcb57c3bfbac814a146079e3"
+    },
+    "artifacts/phase61/application_architecture.json": {
+      "bytes": 5126,
+      "sha256": "92b5d79102b2457e8c3ecd20ed4a8e7351c8b709b54d56a0e144c141676caffc"
+    },
+    "artifacts/phase61/backend_interface_inventory.json": {
+      "bytes": 21443,
+      "sha256": "9f3fa83d57a380a6dcda6b389443e3849669fb8790b0a1f4dadf3a8e3f8dc53f"
+    },
+    "artifacts/phase61/backend_tests.xml": {
+      "bytes": 102892,
+      "sha256": "b3a048e6be27ea4faa003696fad09c019ea482fac2807d6b85cbb7f7dbadf733"
+    },
+    "artifacts/phase61/preservation_manifest.json": {
+      "bytes": 55572,
+      "sha256": "86531ff5b37280dd895b9f8c9e1d5d5d6fc3beff4d309618f94c904ed4428724"
+    },
+    "artifacts/phase61/verification_results.json": {
+      "bytes": 4701,
+      "sha256": "0cacafd41d751126b90709866dbbe00d332056ad3c681e0b6df81f50a60bf84e"
+    },
+    "docs/phase6_1_application_architecture.md": {
+      "bytes": 11226,
+      "sha256": "7af1255e18d38c482bb3fdafe8d56bb760d01dd3248f28c0746b5d11bd6d33a5"
+    },
+    "docs/phase6_1_backend_integration_map.md": {
+      "bytes": 9665,
+      "sha256": "c2c00d91bb935ef16c00cf8150dbbe9024f0f6f5f4d3a3dd28df8c91251cf55d"
+    },
+    "docs/phase6_1_ui_specification.md": {
+      "bytes": 7381,
+      "sha256": "7453188ee0bf419179eade48859919b308a574a7439c18b1074be9aef9cd5735"
+    },
+    "docs/phase6_1_user_workflow.md": {
+      "bytes": 6427,
+      "sha256": "ca31372d17624876ad6cfded16993a6a754cfe30a2ea8e8df8a98612ebcc1930"
+    },
+    "scripts/audit_application_architecture.py": {
+      "bytes": 12245,
+      "sha256": "0327362081731c827f942f1936bc5d096fe0f3a2af057c9eb26b5d06aee96f15"
+    }
+  },
+  "proposed_phase62_only": [
+    "Provision separately pinned app environment without changing preserved runtimes",
+    "Implement five-section local Streamlit shell with explicit saved-evidence/fictional-demo mode",
+    "Thin input/pairing/request/review adapters and source-bound audit gates",
+    "Test privacy/session isolation, failed/blocked/unavailable rendering and stale/duplicate submission prevention",
+    "Keep generic upload inference unavailable until separately justified"
+  ],
+  "schemas": {
+    "exact_pydantic_schema_snapshots": 8,
+    "external_json_schema_validator_executed": false,
+    "source_validation_also_required": true
+  },
+  "stack": "Future local Streamlit browser application; thin Python adapters; isolated legacy model only when separately justified",
+  "status": "complete",
+  "stop": "Stop after Phase6.1; no UI implementation or later phase",
+  "summary_self_hash_excluded": true,
+  "synthetic_engineering_smoke": {
+    "cases": [
+      {
+        "case_id": "v11_four_targets",
+        "explanation_state": "validated",
+        "explanations": 4,
+        "status": "completed_abstaining",
+        "unsafe_generated_wording_hits": 0
+      },
+      {
+        "case_id": "raw_v11_default",
+        "explanation_state": "validated",
+        "explanations": 4,
+        "status": "completed_abstaining",
+        "unsafe_generated_wording_hits": 0
+      },
+      {
+        "case_id": "mismatched_report",
+        "explanation_state": "pipeline_failed",
+        "explanations": 1,
+        "status": "rejected",
+        "unsafe_generated_wording_hits": 0
+      },
+      {
+        "case_id": "missing_evidence",
+        "explanation_state": "pipeline_failed",
+        "explanations": 1,
+        "status": "rejected",
+        "unsafe_generated_wording_hits": 0
+      },
+      {
+        "case_id": "unavailable",
+        "explanation_state": "validated",
+        "explanations": 1,
+        "status": "completed_abstaining",
+        "unsafe_generated_wording_hits": 0
+      }
+    ],
+    "clinical_metrics": null,
+    "new_ecg_inference": false,
+    "source_inputs_unchanged": true,
+    "synthetic_engineering_only": true
+  },
+  "tests": {
+    "console_elapsed_seconds": 43.55,
+    "errors": 0,
+    "evidence": "artifacts/phase61/backend_tests.xml",
+    "failures": 0,
+    "historical_tests_modified": false,
+    "junit_suite_elapsed_seconds": 43.376,
+    "kind": "Relevant existing backend regression subset; not a full historical suite",
+    "latest_full_suite": "Phase5.4: 1373 passed; historical evidence preserved, not rerun under Phase6.1",
+    "new_tests_added": false,
+    "skipped": 0,
+    "tests": 648,
+    "warnings": 0
+  },
+  "ui_built": false,
+  "ui_server_started": false
+}

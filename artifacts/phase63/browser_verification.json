@@ -1,0 +1,16 @@
+{
+  "controlled_upload_controls_verified": true,
+  "full_app_verification_method": "Streamlit AppTest widgets driving the actual app and actual legacy worker, no worker/model mocks",
+  "manual_browser_fresh_inference_executed": false,
+  "manual_browser_upload_completed": false,
+  "network_or_browser_transport_fault_not_assumed_to_be_model_failure": true,
+  "observation": "In-app browser file chooser stalled; WebSocket then closed with code1006 and the Streamlit session returned to Overview.",
+  "phase": "6.3",
+  "real_full_app_workflow_verified_separately": "artifacts/phase63/app_live_smoke/smoke_summary.json",
+  "remaining_verification": "Manual HTTP file transfer in a normal local browser remains unverified; no success claim from interrupted browser attempt.",
+  "source_restrictions_displayed": true,
+  "substitute_or_cached_result_published": false,
+  "tool_call_elapsed_seconds": 642.956,
+  "updated_local_page_verified": true,
+  "url": "http://127.0.0.1:8501"
+}

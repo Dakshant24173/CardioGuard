@@ -1,0 +1,2520 @@
+{
+  "dataset_version": "phase33-internal-adversarial-1.0",
+  "synthetic_only": true,
+  "provenance": "Internally authored, prediction-blinded; author familiar with prior parser design. Not independent human/clinical annotation.",
+  "reports": [
+    {
+      "categories": [
+        "nested_negation"
+      ],
+      "original_report": "It is not true that AF is absent.",
+      "expected_error": null,
+      "rationale": "Meta-negation is not flattened into confirmed presence or absence.",
+      "case_id": "e001",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 33,
+          "original_text": "It is not true that AF is absent.",
+          "mention_start": 20,
+          "mention_end": 22
+        }
+      ]
+    },
+    {
+      "categories": [
+        "nested_negation",
+        "uncertainty"
+      ],
+      "original_report": "Cannot rule out the absence of AF.",
+      "expected_error": null,
+      "rationale": "A hedge about absence has unresolved assertion direction.",
+      "case_id": "e002",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 34,
+          "original_text": "Cannot rule out the absence of AF.",
+          "mention_start": 31,
+          "mention_end": 33
+        }
+      ]
+    },
+    {
+      "categories": [
+        "nested_negation"
+      ],
+      "original_report": "There is no denial of AF.",
+      "expected_error": null,
+      "rationale": "Negated denial is not a direct ECG assertion.",
+      "case_id": "e003",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 25,
+          "original_text": "There is no denial of AF.",
+          "mention_start": 22,
+          "mention_end": 24
+        }
+      ]
+    },
+    {
+      "categories": [
+        "nested_negation"
+      ],
+      "original_report": "AF is not absent, according to the draft.",
+      "expected_error": null,
+      "rationale": "Nested/cited absence remains conservative, one qualified claim.",
+      "case_id": "e004",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 41,
+          "original_text": "AF is not absent, according to the draft.",
+          "mention_start": 0,
+          "mention_end": 2
+        }
+      ]
+    },
+    {
+      "categories": [
+        "nested_negation",
+        "coordination"
+      ],
+      "original_report": "Neither AF nor a lack of sinus rhythm is confirmed.",
+      "expected_error": null,
+      "rationale": "Negation of confirmation and a nested lack do not establish either direction.",
+      "case_id": "e005",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 51,
+          "original_text": "Neither AF nor a lack of sinus rhythm is confirmed.",
+          "mention_start": 8,
+          "mention_end": 10
+        },
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g002",
+          "source_start": 0,
+          "source_end": 51,
+          "original_text": "Neither AF nor a lack of sinus rhythm is confirmed.",
+          "mention_start": 25,
+          "mention_end": 37
+        }
+      ]
+    },
+    {
+      "categories": [
+        "nested_negation",
+        "control"
+      ],
+      "original_report": "No AF has been seen.",
+      "expected_error": null,
+      "rationale": "Direct negative control with an auxiliary verb.",
+      "case_id": "e006",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "negative",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 20,
+          "original_text": "No AF has been seen.",
+          "mention_start": 3,
+          "mention_end": 5
+        }
+      ]
+    },
+    {
+      "categories": [
+        "temporal_comparison"
+      ],
+      "original_report": "Current tracing unchanged from prior ECG: sinus rhythm.",
+      "expected_error": null,
+      "rationale": "Prior refers to the comparator; the assertion describes the current tracing.",
+      "case_id": "e007",
+      "claims": [
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "current",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 55,
+          "original_text": "Current tracing unchanged from prior ECG: sinus rhythm.",
+          "mention_start": 42,
+          "mention_end": 54
+        }
+      ]
+    },
+    {
+      "categories": [
+        "temporal_interval"
+      ],
+      "original_report": "AF occurred last winter.",
+      "expected_error": null,
+      "rationale": "Past tense and a past interval establish historical time.",
+      "case_id": "e008",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "historical",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 24,
+          "original_text": "AF occurred last winter.",
+          "mention_start": 0,
+          "mention_end": 2
+        }
+      ]
+    },
+    {
+      "categories": [
+        "temporal_interval"
+      ],
+      "original_report": "AF has been present for two days.",
+      "expected_error": null,
+      "rationale": "Present-perfect continuous presence is an ongoing textual assertion, not clinical truth.",
+      "case_id": "e009",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "current",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 33,
+          "original_text": "AF has been present for two days.",
+          "mention_start": 0,
+          "mention_end": 2
+        }
+      ]
+    },
+    {
+      "categories": [
+        "temporal_interval",
+        "negation"
+      ],
+      "original_report": "No AF over the previous 48 hours.",
+      "expected_error": null,
+      "rationale": "Explicit previous interval scopes a past negative assertion.",
+      "case_id": "e010",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "negative",
+          "certainty": "definite",
+          "temporal_context": "historical",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 33,
+          "original_text": "No AF over the previous 48 hours.",
+          "mention_start": 3,
+          "mention_end": 5
+        }
+      ]
+    },
+    {
+      "categories": [
+        "temporal_interval",
+        "mixed_time"
+      ],
+      "original_report": "AF between 2018 and 2020; currently sinus rhythm.",
+      "expected_error": null,
+      "rationale": "The word and connects years, not findings.",
+      "case_id": "e011",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "historical",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 25,
+          "original_text": "AF between 2018 and 2020;",
+          "mention_start": 0,
+          "mention_end": 2
+        },
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "current",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 26,
+          "source_end": 49,
+          "original_text": "currently sinus rhythm.",
+          "mention_start": 36,
+          "mention_end": 48
+        }
+      ]
+    },
+    {
+      "categories": [
+        "temporal_comparison"
+      ],
+      "original_report": "Compared with yesterday, AF persists today.",
+      "expected_error": null,
+      "rationale": "Comparator text is attached to an explicit current assertion.",
+      "case_id": "e012",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "current",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 43,
+          "original_text": "Compared with yesterday, AF persists today.",
+          "mention_start": 25,
+          "mention_end": 27
+        }
+      ]
+    },
+    {
+      "categories": [
+        "mixed_time",
+        "repeated"
+      ],
+      "original_report": "Yesterday AF; today no AF; current sinus rhythm.",
+      "expected_error": null,
+      "rationale": "Keep three independently timed assertions.",
+      "case_id": "e013",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "historical",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 13,
+          "original_text": "Yesterday AF;",
+          "mention_start": 10,
+          "mention_end": 12
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "negative",
+          "certainty": "definite",
+          "temporal_context": "current",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 14,
+          "source_end": 26,
+          "original_text": "today no AF;",
+          "mention_start": 23,
+          "mention_end": 25
+        },
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "current",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g003",
+          "source_start": 27,
+          "source_end": 48,
+          "original_text": "current sinus rhythm.",
+          "mention_start": 35,
+          "mention_end": 47
+        }
+      ]
+    },
+    {
+      "categories": [
+        "mixed_time"
+      ],
+      "original_report": "AF was present previously, but sinus rhythm is present now.",
+      "expected_error": null,
+      "rationale": "Explicit contrast resets temporal scope.",
+      "case_id": "e014",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "historical",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 25,
+          "original_text": "AF was present previously",
+          "mention_start": 0,
+          "mention_end": 2
+        },
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "current",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 31,
+          "source_end": 59,
+          "original_text": "sinus rhythm is present now.",
+          "mention_start": 31,
+          "mention_end": 43
+        }
+      ]
+    },
+    {
+      "categories": [
+        "mixed_time",
+        "repeated"
+      ],
+      "original_report": "Prior AF is documented; current AF is not confirmed.",
+      "expected_error": null,
+      "rationale": "Different polarity/certainty can concern the same finding at different times.",
+      "case_id": "e015",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "historical",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 23,
+          "original_text": "Prior AF is documented;",
+          "mention_start": 6,
+          "mention_end": 8
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "current",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g002",
+          "source_start": 24,
+          "source_end": 52,
+          "original_text": "current AF is not confirmed.",
+          "mention_start": 32,
+          "mention_end": 34
+        }
+      ]
+    },
+    {
+      "categories": [
+        "mixed_time",
+        "temporal_interval"
+      ],
+      "original_report": "Previously sinus bradycardia; sinus tachycardia began today.",
+      "expected_error": null,
+      "rationale": "Explicit onset today is current; no rate measurement is inferred.",
+      "case_id": "e016",
+      "claims": [
+        {
+          "finding": "sinus_bradycardia",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "historical",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 29,
+          "original_text": "Previously sinus bradycardia;",
+          "mention_start": 11,
+          "mention_end": 28
+        },
+        {
+          "finding": "sinus_tachycardia",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "current",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g002",
+          "source_start": 30,
+          "source_end": 60,
+          "original_text": "sinus tachycardia began today.",
+          "mention_start": 30,
+          "mention_end": 47
+        }
+      ]
+    },
+    {
+      "categories": [
+        "mixed_time",
+        "temporal_comparison"
+      ],
+      "original_report": "No change since prior AF: the current rhythm remains AF.",
+      "expected_error": null,
+      "rationale": "A past reference and a current assertion are distinct mentions; no change is not no AF.",
+      "case_id": "e017",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "historical",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 25,
+          "original_text": "No change since prior AF:",
+          "mention_start": 22,
+          "mention_end": 24
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "current",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g002",
+          "source_start": 26,
+          "source_end": 56,
+          "original_text": "the current rhythm remains AF.",
+          "mention_start": 53,
+          "mention_end": 55
+        }
+      ]
+    },
+    {
+      "categories": [
+        "mixed_time",
+        "formatting"
+      ],
+      "original_report": "Past rhythm \u2014 AF\nPresent rhythm \u2014 sinus rhythm",
+      "expected_error": null,
+      "rationale": "Human-readable non-colon temporal labels are structure.",
+      "case_id": "e018",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "historical",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 14,
+          "source_end": 16,
+          "original_text": "AF",
+          "mention_start": 14,
+          "mention_end": 16
+        },
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "current",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 34,
+          "source_end": 46,
+          "original_text": "sinus rhythm",
+          "mention_start": 34,
+          "mention_end": 46
+        }
+      ]
+    },
+    {
+      "categories": [
+        "long_range",
+        "attributes"
+      ],
+      "original_report": "AF, at 118 bpm, is described as persistent.",
+      "expected_error": null,
+      "rationale": "Both rate and persistence modify the same mention across commas.",
+      "case_id": "e019",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": "118 bpm, is described as persistent",
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 43,
+          "original_text": "AF, at 118 bpm, is described as persistent.",
+          "mention_start": 0,
+          "mention_end": 2
+        }
+      ]
+    },
+    {
+      "categories": [
+        "long_range",
+        "attributes",
+        "control"
+      ],
+      "original_report": "Sinus rhythm; the rate is 64 bpm.",
+      "expected_error": null,
+      "rationale": "Separate rate sentence remains separate; do not invent attachment to the first claim.",
+      "case_id": "e020",
+      "claims": [
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 13,
+          "original_text": "Sinus rhythm;",
+          "mention_start": 0,
+          "mention_end": 12
+        },
+        {
+          "finding": null,
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": "rate is 64 bpm",
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g002",
+          "source_start": 14,
+          "source_end": 33,
+          "original_text": "the rate is 64 bpm.",
+          "mention_start": 14,
+          "mention_end": 32
+        }
+      ]
+    },
+    {
+      "categories": [
+        "long_range",
+        "attributes",
+        "control"
+      ],
+      "original_report": "Mild ST depression and marked T-wave inversion in V4\u2013V6.",
+      "expected_error": null,
+      "rationale": "Only the second local item has a stated lead location.",
+      "case_id": "e021",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": "Mild",
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 18,
+          "original_text": "Mild ST depression",
+          "mention_start": 5,
+          "mention_end": 18
+        },
+        {
+          "finding": null,
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": "marked",
+          "rate_or_qualifier": null,
+          "location": "V4\u2013V6",
+          "normalization_status": "partially_normalized",
+          "gold_id": "g002",
+          "source_start": 23,
+          "source_end": 56,
+          "original_text": "marked T-wave inversion in V4\u2013V6.",
+          "mention_start": 30,
+          "mention_end": 46
+        }
+      ]
+    },
+    {
+      "categories": [
+        "attributes",
+        "negation"
+      ],
+      "original_report": "ST depression in V2 and V3, not V4.",
+      "expected_error": null,
+      "rationale": "Negated lead wording does not negate the ST finding.",
+      "case_id": "e022",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": "V2 and V3, not V4",
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 35,
+          "original_text": "ST depression in V2 and V3, not V4.",
+          "mention_start": 0,
+          "mention_end": 13
+        }
+      ]
+    },
+    {
+      "categories": [
+        "long_range",
+        "attributes"
+      ],
+      "original_report": "AF with a ventricular response that is rapid.",
+      "expected_error": null,
+      "rationale": "Nonadjacent response modifier is preserved without a rate cutoff.",
+      "case_id": "e023",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": "ventricular response that is rapid",
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 45,
+          "original_text": "AF with a ventricular response that is rapid.",
+          "mention_start": 0,
+          "mention_end": 2
+        }
+      ]
+    },
+    {
+      "categories": [
+        "attributes",
+        "coordination"
+      ],
+      "original_report": "Sinus bradycardia and AF, both mild.",
+      "expected_error": null,
+      "rationale": "Explicit both scopes the source adjective to both mentions, without grading clinical severity.",
+      "case_id": "e024",
+      "claims": [
+        {
+          "finding": "sinus_bradycardia",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": "mild",
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 36,
+          "original_text": "Sinus bradycardia and AF, both mild.",
+          "mention_start": 0,
+          "mention_end": 17
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": "mild",
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g002",
+          "source_start": 0,
+          "source_end": 36,
+          "original_text": "Sinus bradycardia and AF, both mild.",
+          "mention_start": 22,
+          "mention_end": 24
+        }
+      ]
+    },
+    {
+      "categories": [
+        "formatting",
+        "headings"
+      ],
+      "original_report": "RHYTHM INTERPRETATION \u00bb\n\u2192 AF\n\u2022 Probable sinus bradycardia",
+      "expected_error": null,
+      "rationale": "A novel heading/arrow layout is structural; it does not introduce another finding.",
+      "case_id": "e025",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 26,
+          "source_end": 28,
+          "original_text": "AF",
+          "mention_start": 26,
+          "mention_end": 28
+        },
+        {
+          "finding": "sinus_bradycardia",
+          "polarity": "positive",
+          "certainty": "possible",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 31,
+          "source_end": 57,
+          "original_text": "Probable sinus bradycardia",
+          "mention_start": 40,
+          "mention_end": 57
+        }
+      ]
+    },
+    {
+      "categories": [
+        "formatting",
+        "headings"
+      ],
+      "original_report": "READOUT \u2014 Sinus rhythm",
+      "expected_error": null,
+      "rationale": "Readout label is not a clinical assertion.",
+      "case_id": "e026",
+      "claims": [
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 10,
+          "source_end": 22,
+          "original_text": "Sinus rhythm",
+          "mention_start": 10,
+          "mention_end": 22
+        }
+      ]
+    },
+    {
+      "categories": [
+        "formatting",
+        "headings",
+        "uncertainty"
+      ],
+      "original_report": "Provisional rhythm findings:\nAF\nSinus tachycardia",
+      "expected_error": null,
+      "rationale": "Provisional heading scopes uncertainty to the list.",
+      "case_id": "e027",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "possible",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 29,
+          "source_end": 31,
+          "original_text": "AF",
+          "mention_start": 29,
+          "mention_end": 31
+        },
+        {
+          "finding": "sinus_tachycardia",
+          "polarity": "positive",
+          "certainty": "possible",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 32,
+          "source_end": 49,
+          "original_text": "Sinus tachycardia",
+          "mention_start": 32,
+          "mention_end": 49
+        }
+      ]
+    },
+    {
+      "categories": [
+        "formatting",
+        "headings",
+        "mixed_time"
+      ],
+      "original_report": "PAST_RHYTHM:\nAF\nNOW_RHYTHM:\nSR",
+      "expected_error": null,
+      "rationale": "Explicit novel temporal heading labels must not become diagnoses.",
+      "case_id": "e028",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "historical",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 13,
+          "source_end": 15,
+          "original_text": "AF",
+          "mention_start": 13,
+          "mention_end": 15
+        },
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "current",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 28,
+          "source_end": 30,
+          "original_text": "SR",
+          "mention_start": 28,
+          "mention_end": 30
+        }
+      ]
+    },
+    {
+      "categories": [
+        "formatting",
+        "headings",
+        "unknown"
+      ],
+      "original_report": "BRUGADA PATTERN",
+      "expected_error": null,
+      "rationale": "All-capital medical terminology is a claim, not automatically a heading.",
+      "case_id": "e029",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "unrecognized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 15,
+          "original_text": "BRUGADA PATTERN",
+          "mention_start": 0,
+          "mention_end": 15
+        }
+      ]
+    },
+    {
+      "categories": [
+        "formatting",
+        "unicode"
+      ],
+      "original_report": "\u200bAF",
+      "expected_error": null,
+      "rationale": "Leading zero-width layout character is not part of the medical phrase.",
+      "case_id": "e030",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 1,
+          "source_end": 3,
+          "original_text": "AF",
+          "mention_start": 1,
+          "mention_end": 3
+        }
+      ]
+    },
+    {
+      "categories": [
+        "abbreviations",
+        "unknown"
+      ],
+      "original_report": "A-fibrillation suspected.",
+      "expected_error": null,
+      "rationale": "Explicit fibrillation terminology variant; canonical vocabulary is unchanged.",
+      "case_id": "e031",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "possible",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 25,
+          "original_text": "A-fibrillation suspected.",
+          "mention_start": 0,
+          "mention_end": 14
+        }
+      ]
+    },
+    {
+      "categories": [
+        "abbreviations",
+        "unknown"
+      ],
+      "original_report": "S. tachycardia.",
+      "expected_error": null,
+      "rationale": "Ambiguous initial S does not license a sinus-subtype diagnosis.",
+      "case_id": "e032",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "unrecognized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 15,
+          "original_text": "S. tachycardia.",
+          "mention_start": 0,
+          "mention_end": 14
+        }
+      ]
+    },
+    {
+      "categories": [
+        "abbreviations",
+        "unknown"
+      ],
+      "original_report": "SVT versus ST.",
+      "expected_error": null,
+      "rationale": "Ambiguous abbreviations and alternatives remain unsupported.",
+      "case_id": "e033",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "unrecognized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 14,
+          "original_text": "SVT versus ST.",
+          "mention_start": 0,
+          "mention_end": 13
+        }
+      ]
+    },
+    {
+      "categories": [
+        "abbreviations",
+        "control"
+      ],
+      "original_report": "Possible A. fib; SBRAD is absent.",
+      "expected_error": null,
+      "rationale": "Supported dotted and project-code variants in a new compound context.",
+      "case_id": "e034",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "possible",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 16,
+          "original_text": "Possible A. fib;",
+          "mention_start": 9,
+          "mention_end": 15
+        },
+        {
+          "finding": "sinus_bradycardia",
+          "polarity": "negative",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 17,
+          "source_end": 33,
+          "original_text": "SBRAD is absent.",
+          "mention_start": 17,
+          "mention_end": 22
+        }
+      ]
+    },
+    {
+      "categories": [
+        "abbreviations",
+        "unknown"
+      ],
+      "original_report": "sr or AF?",
+      "expected_error": null,
+      "rationale": "Lowercase sr is not an approved code alias; preserve both questioned alternatives.",
+      "case_id": "e035",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "unrecognized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 9,
+          "original_text": "sr or AF?",
+          "mention_start": 0,
+          "mention_end": 2
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g002",
+          "source_start": 0,
+          "source_end": 9,
+          "original_text": "sr or AF?",
+          "mention_start": 6,
+          "mention_end": 8
+        }
+      ]
+    },
+    {
+      "categories": [
+        "abbreviations",
+        "unknown"
+      ],
+      "original_report": "A nonsinus tachycardia is described.",
+      "expected_error": null,
+      "rationale": "Generic nonsinus rate wording does not normalize to sinus tachycardia.",
+      "case_id": "e036",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": "tachycardia",
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 36,
+          "original_text": "A nonsinus tachycardia is described.",
+          "mention_start": 11,
+          "mention_end": 22
+        }
+      ]
+    },
+    {
+      "categories": [
+        "repeated"
+      ],
+      "original_report": "AF. AF. No AF. AF?",
+      "expected_error": null,
+      "rationale": "Four mentions survive; do not reconcile contradictions.",
+      "case_id": "e037",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 3,
+          "original_text": "AF.",
+          "mention_start": 0,
+          "mention_end": 2
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 4,
+          "source_end": 7,
+          "original_text": "AF.",
+          "mention_start": 4,
+          "mention_end": 6
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "negative",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g003",
+          "source_start": 8,
+          "source_end": 14,
+          "original_text": "No AF.",
+          "mention_start": 11,
+          "mention_end": 13
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g004",
+          "source_start": 15,
+          "source_end": 18,
+          "original_text": "AF?",
+          "mention_start": 15,
+          "mention_end": 17
+        }
+      ]
+    },
+    {
+      "categories": [
+        "repeated",
+        "correction"
+      ],
+      "original_report": "AF reported. Correction: no AF.",
+      "expected_error": null,
+      "rationale": "A correction is retained alongside its original assertion, without adjudication.",
+      "case_id": "e038",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 12,
+          "original_text": "AF reported.",
+          "mention_start": 0,
+          "mention_end": 2
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "negative",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g002",
+          "source_start": 13,
+          "source_end": 31,
+          "original_text": "Correction: no AF.",
+          "mention_start": 28,
+          "mention_end": 30
+        }
+      ]
+    },
+    {
+      "categories": [
+        "repeated",
+        "mixed_time"
+      ],
+      "original_report": "Historical AF; historical AF; current AF?",
+      "expected_error": null,
+      "rationale": "Repeated past mentions and questioned current mention remain separate.",
+      "case_id": "e039",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "historical",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 14,
+          "original_text": "Historical AF;",
+          "mention_start": 11,
+          "mention_end": 13
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "historical",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 15,
+          "source_end": 29,
+          "original_text": "historical AF;",
+          "mention_start": 26,
+          "mention_end": 28
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "current",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g003",
+          "source_start": 30,
+          "source_end": 41,
+          "original_text": "current AF?",
+          "mention_start": 38,
+          "mention_end": 40
+        }
+      ]
+    },
+    {
+      "categories": [
+        "repeated",
+        "certainty"
+      ],
+      "original_report": "AF is definite; AF is probable; AF is excluded.",
+      "expected_error": null,
+      "rationale": "Different certainty/direction must not be deduplicated.",
+      "case_id": "e040",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 15,
+          "original_text": "AF is definite;",
+          "mention_start": 0,
+          "mention_end": 2
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "possible",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 16,
+          "source_end": 31,
+          "original_text": "AF is probable;",
+          "mention_start": 16,
+          "mention_end": 18
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "negative",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g003",
+          "source_start": 32,
+          "source_end": 47,
+          "original_text": "AF is excluded.",
+          "mention_start": 32,
+          "mention_end": 34
+        }
+      ]
+    },
+    {
+      "categories": [
+        "repeated",
+        "control"
+      ],
+      "original_report": "Sinus rhythm. No sinus rhythm.",
+      "expected_error": null,
+      "rationale": "Simple contradictory control remains two textual assertions.",
+      "case_id": "e041",
+      "claims": [
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 13,
+          "original_text": "Sinus rhythm.",
+          "mention_start": 0,
+          "mention_end": 12
+        },
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "negative",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 14,
+          "source_end": 30,
+          "original_text": "No sinus rhythm.",
+          "mention_start": 17,
+          "mention_end": 29
+        }
+      ]
+    },
+    {
+      "categories": [
+        "repeated",
+        "unknown"
+      ],
+      "original_report": "Irregular rhythm; irregular rhythm; no AF mentioned.",
+      "expected_error": null,
+      "rationale": "Not mentioned is not evidence of absent AF.",
+      "case_id": "e042",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 17,
+          "original_text": "Irregular rhythm;",
+          "mention_start": 0,
+          "mention_end": 16
+        },
+        {
+          "finding": null,
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g002",
+          "source_start": 18,
+          "source_end": 35,
+          "original_text": "irregular rhythm;",
+          "mention_start": 18,
+          "mention_end": 34
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g003",
+          "source_start": 36,
+          "source_end": 52,
+          "original_text": "no AF mentioned.",
+          "mention_start": 39,
+          "mention_end": 41
+        }
+      ]
+    },
+    {
+      "categories": [
+        "certainty",
+        "coordination"
+      ],
+      "original_report": "Possible AF, definite sinus bradycardia, and no sinus tachycardia.",
+      "expected_error": null,
+      "rationale": "Explicit new definite cue resets uncertainty before an explicit negation.",
+      "case_id": "e043",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "possible",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 11,
+          "original_text": "Possible AF",
+          "mention_start": 9,
+          "mention_end": 11
+        },
+        {
+          "finding": "sinus_bradycardia",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 13,
+          "source_end": 39,
+          "original_text": "definite sinus bradycardia",
+          "mention_start": 22,
+          "mention_end": 39
+        },
+        {
+          "finding": "sinus_tachycardia",
+          "polarity": "negative",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g003",
+          "source_start": 45,
+          "source_end": 66,
+          "original_text": "no sinus tachycardia.",
+          "mention_start": 48,
+          "mention_end": 65
+        }
+      ]
+    },
+    {
+      "categories": [
+        "certainty",
+        "coordination"
+      ],
+      "original_report": "AF is unlikely, but sinus rhythm is definite.",
+      "expected_error": null,
+      "rationale": "Contrast separates uncertainty from a definite statement.",
+      "case_id": "e044",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 14,
+          "original_text": "AF is unlikely",
+          "mention_start": 0,
+          "mention_end": 2
+        },
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 20,
+          "source_end": 45,
+          "original_text": "sinus rhythm is definite.",
+          "mention_start": 20,
+          "mention_end": 32
+        }
+      ]
+    },
+    {
+      "categories": [
+        "certainty",
+        "coordination"
+      ],
+      "original_report": "Suspected AF; sinus bradycardia cannot be excluded.",
+      "expected_error": null,
+      "rationale": "Two separate hedges remain possible.",
+      "case_id": "e045",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "possible",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 13,
+          "original_text": "Suspected AF;",
+          "mention_start": 10,
+          "mention_end": 12
+        },
+        {
+          "finding": "sinus_bradycardia",
+          "polarity": "positive",
+          "certainty": "possible",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 14,
+          "source_end": 51,
+          "original_text": "sinus bradycardia cannot be excluded.",
+          "mention_start": 14,
+          "mention_end": 31
+        }
+      ]
+    },
+    {
+      "categories": [
+        "certainty",
+        "nested_negation"
+      ],
+      "original_report": "AF is not necessarily absent.",
+      "expected_error": null,
+      "rationale": "Qualified meta-negation is not a definite negative.",
+      "case_id": "e046",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 29,
+          "original_text": "AF is not necessarily absent.",
+          "mention_start": 0,
+          "mention_end": 2
+        }
+      ]
+    },
+    {
+      "categories": [
+        "certainty",
+        "nested_negation"
+      ],
+      "original_report": "No strong evidence against AF.",
+      "expected_error": null,
+      "rationale": "Lack of contrary evidence is not proof for or against the finding.",
+      "case_id": "e047",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 30,
+          "original_text": "No strong evidence against AF.",
+          "mention_start": 27,
+          "mention_end": 29
+        }
+      ]
+    },
+    {
+      "categories": [
+        "certainty",
+        "unknown"
+      ],
+      "original_report": "AF status unknown.",
+      "expected_error": null,
+      "rationale": "Unknown status does not assert definite AF.",
+      "case_id": "e048",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 18,
+          "original_text": "AF status unknown.",
+          "mention_start": 0,
+          "mention_end": 2
+        }
+      ]
+    },
+    {
+      "categories": [
+        "unicode",
+        "certainty",
+        "control"
+      ],
+      "original_report": "AF\u2014probable; sinus rhythm\u2014definite.",
+      "expected_error": null,
+      "rationale": "Unicode dash attaches explicit certainty wording.",
+      "case_id": "e049",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "possible",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 12,
+          "original_text": "AF\u2014probable;",
+          "mention_start": 0,
+          "mention_end": 2
+        },
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 13,
+          "source_end": 35,
+          "original_text": "sinus rhythm\u2014definite.",
+          "mention_start": 13,
+          "mention_end": 25
+        }
+      ]
+    },
+    {
+      "categories": [
+        "unicode",
+        "unknown"
+      ],
+      "original_report": "AF \u2215 atrial flutter?",
+      "expected_error": null,
+      "rationale": "Unsupported alternative is still a separate traceable mention.",
+      "case_id": "e050",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 20,
+          "original_text": "AF \u2215 atrial flutter?",
+          "mention_start": 0,
+          "mention_end": 2
+        },
+        {
+          "finding": null,
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "unrecognized",
+          "gold_id": "g002",
+          "source_start": 0,
+          "source_end": 20,
+          "original_text": "AF \u2215 atrial flutter?",
+          "mention_start": 5,
+          "mention_end": 19
+        }
+      ]
+    },
+    {
+      "categories": [
+        "unicode",
+        "formatting",
+        "attributes"
+      ],
+      "original_report": "\t\u2013 Mild ST depression in leads V1, V2, and V3.\r\n\u2013 No AF.",
+      "expected_error": null,
+      "rationale": "CRLF, indentation and Unicode bullets are layout, not claims.",
+      "case_id": "e051",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": "Mild",
+          "rate_or_qualifier": null,
+          "location": "in leads V1, V2, and V3",
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 3,
+          "source_end": 46,
+          "original_text": "Mild ST depression in leads V1, V2, and V3.",
+          "mention_start": 8,
+          "mention_end": 21
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "negative",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 50,
+          "source_end": 56,
+          "original_text": "No AF.",
+          "mention_start": 53,
+          "mention_end": 55
+        }
+      ]
+    },
+    {
+      "categories": [
+        "unicode",
+        "attributes"
+      ],
+      "original_report": "Sinus rhythm at 70\u201380 beats/min.",
+      "expected_error": null,
+      "rationale": "Retain the reported range/unit, without a normal-rate inference.",
+      "case_id": "e052",
+      "claims": [
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": "70\u201380 beats/min",
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 32,
+          "original_text": "Sinus rhythm at 70\u201380 beats/min.",
+          "mention_start": 0,
+          "mention_end": 12
+        }
+      ]
+    },
+    {
+      "categories": [
+        "unicode",
+        "formatting"
+      ],
+      "original_report": "\ud83e\udec0 ECG summary \u2192\nSinus rhythm",
+      "expected_error": null,
+      "rationale": "Explicit emoji/arrow summary heading is structure.",
+      "case_id": "e053",
+      "claims": [
+        {
+          "finding": "sinus_rhythm",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 16,
+          "source_end": 28,
+          "original_text": "Sinus rhythm",
+          "mention_start": 16,
+          "mention_end": 28
+        }
+      ]
+    },
+    {
+      "categories": [
+        "unicode",
+        "formatting",
+        "attributes"
+      ],
+      "original_report": "AF\u00a0with\u00a0rapid\u00a0ventricular\u00a0response.",
+      "expected_error": null,
+      "rationale": "Nonbreaking spaces preserve original attribute text.",
+      "case_id": "e054",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": "rapid\u00a0ventricular\u00a0response",
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 35,
+          "original_text": "AF\u00a0with\u00a0rapid\u00a0ventricular\u00a0response.",
+          "mention_start": 0,
+          "mention_end": 2
+        }
+      ]
+    },
+    {
+      "categories": [
+        "attributes",
+        "unknown"
+      ],
+      "original_report": "Subtle ST depression, maximal in V5.",
+      "expected_error": null,
+      "rationale": "Long-range maximum location belongs to the ST finding.",
+      "case_id": "e055",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": "Subtle",
+          "rate_or_qualifier": null,
+          "location": "in V5",
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 36,
+          "original_text": "Subtle ST depression, maximal in V5.",
+          "mention_start": 7,
+          "mention_end": 20
+        }
+      ]
+    },
+    {
+      "categories": [
+        "attributes",
+        "unknown"
+      ],
+      "original_report": "T-wave inversion of uncertain severity in V2.",
+      "expected_error": null,
+      "rationale": "Finding direction is positive; uncertain severity wording is retained in the source, not assigned a numeric grade.",
+      "case_id": "e056",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "positive",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": "in V2",
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 45,
+          "original_text": "T-wave inversion of uncertain severity in V2.",
+          "mention_start": 0,
+          "mention_end": 16
+        }
+      ]
+    },
+    {
+      "categories": [
+        "attributes",
+        "unknown"
+      ],
+      "original_report": "A mysterious pattern in V6 at 96 bpm.",
+      "expected_error": null,
+      "rationale": "Unknown meaning remains unknown even when attributes are readable.",
+      "case_id": "e057",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": "96 bpm",
+          "location": "in V6",
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 37,
+          "original_text": "A mysterious pattern in V6 at 96 bpm.",
+          "mention_start": 0,
+          "mention_end": 36
+        }
+      ]
+    },
+    {
+      "categories": [
+        "attributes",
+        "unknown"
+      ],
+      "original_report": "AF without marked ST depression.",
+      "expected_error": null,
+      "rationale": "Explicit without negates only the following ST finding.",
+      "case_id": "e058",
+      "claims": [
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 2,
+          "original_text": "AF",
+          "mention_start": 0,
+          "mention_end": 2
+        },
+        {
+          "finding": null,
+          "polarity": "negative",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": "marked",
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g002",
+          "source_start": 3,
+          "source_end": 32,
+          "original_text": "without marked ST depression.",
+          "mention_start": 18,
+          "mention_end": 31
+        }
+      ]
+    },
+    {
+      "categories": [
+        "attributes",
+        "unknown"
+      ],
+      "original_report": "Rapid rhythm at 130 bpm, mechanism unknown.",
+      "expected_error": null,
+      "rationale": "A generic rate statement does not identify a rhythm mechanism.",
+      "case_id": "e059",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": "130 bpm",
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 43,
+          "original_text": "Rapid rhythm at 130 bpm, mechanism unknown.",
+          "mention_start": 0,
+          "mention_end": 42
+        }
+      ]
+    },
+    {
+      "categories": [
+        "attributes",
+        "control"
+      ],
+      "original_report": "No ST depression in V1; severe sinus bradycardia at 42 bpm.",
+      "expected_error": null,
+      "rationale": "Separate polarity, local lead wording, severity and raw rate.",
+      "case_id": "e060",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "negative",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": "in V1",
+          "normalization_status": "partially_normalized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 23,
+          "original_text": "No ST depression in V1;",
+          "mention_start": 3,
+          "mention_end": 16
+        },
+        {
+          "finding": "sinus_bradycardia",
+          "polarity": "positive",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": "severe",
+          "rate_or_qualifier": "42 bpm",
+          "location": null,
+          "normalization_status": "partially_normalized",
+          "gold_id": "g002",
+          "source_start": 24,
+          "source_end": 59,
+          "original_text": "severe sinus bradycardia at 42 bpm.",
+          "mention_start": 31,
+          "mention_end": 48
+        }
+      ]
+    },
+    {
+      "categories": [
+        "unknown"
+      ],
+      "original_report": "No epsilon-wave pattern or AF.",
+      "expected_error": null,
+      "rationale": "Unsupported negated terminology must not disappear when a canonical anchor follows.",
+      "case_id": "e061",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "negative",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "unrecognized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 30,
+          "original_text": "No epsilon-wave pattern or AF.",
+          "mention_start": 0,
+          "mention_end": 23
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "negative",
+          "certainty": "definite",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 0,
+          "source_end": 30,
+          "original_text": "No epsilon-wave pattern or AF.",
+          "mention_start": 27,
+          "mention_end": 29
+        }
+      ]
+    },
+    {
+      "categories": [
+        "unknown",
+        "formatting"
+      ],
+      "original_report": "Assessment:\nBrugada-like pattern; possible AF.",
+      "expected_error": null,
+      "rationale": "Assessment is a heading; the unknown medical pattern remains a claim.",
+      "case_id": "e062",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "unrecognized",
+          "gold_id": "g001",
+          "source_start": 12,
+          "source_end": 33,
+          "original_text": "Brugada-like pattern;",
+          "mention_start": 12,
+          "mention_end": 32
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "possible",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 34,
+          "source_end": 46,
+          "original_text": "possible AF.",
+          "mention_start": 43,
+          "mention_end": 45
+        }
+      ]
+    },
+    {
+      "categories": [
+        "unknown"
+      ],
+      "original_report": "Sinus arrhythmia is described.",
+      "expected_error": null,
+      "rationale": "A different sinus diagnosis is outside the four approved names.",
+      "case_id": "e063",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "unrecognized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 30,
+          "original_text": "Sinus arrhythmia is described.",
+          "mention_start": 0,
+          "mention_end": 29
+        }
+      ]
+    },
+    {
+      "categories": [
+        "unknown"
+      ],
+      "original_report": "Ventricular bigeminy and possible AF.",
+      "expected_error": null,
+      "rationale": "Do not discard a noncanonical preceding finding.",
+      "case_id": "e064",
+      "claims": [
+        {
+          "finding": null,
+          "polarity": "unknown",
+          "certainty": "uncertain",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "unrecognized",
+          "gold_id": "g001",
+          "source_start": 0,
+          "source_end": 20,
+          "original_text": "Ventricular bigeminy",
+          "mention_start": 0,
+          "mention_end": 20
+        },
+        {
+          "finding": "atrial_fibrillation",
+          "polarity": "positive",
+          "certainty": "possible",
+          "temporal_context": "unspecified",
+          "severity": null,
+          "rate_or_qualifier": null,
+          "location": null,
+          "normalization_status": "normalized",
+          "gold_id": "g002",
+          "source_start": 25,
+          "source_end": 37,
+          "original_text": "possible AF.",
+          "mention_start": 34,
+          "mention_end": 36
+        }
+      ]
+    },
+    {
+      "categories": [
+        "input_validation"
+      ],
+      "original_report": "",
+      "expected_error": null,
+      "rationale": "Valid empty structural control.",
+      "case_id": "e065",
+      "claims": []
+    },
+    {
+      "categories": [
+        "input_validation"
+      ],
+      "original_report": "\r\n \t\n",
+      "expected_error": null,
+      "rationale": "Valid whitespace-only structural control.",
+      "case_id": "e066",
+      "claims": []
+    },
+    {
+      "categories": [
+        "input_validation"
+      ],
+      "original_report": null,
+      "expected_error": "TypeError",
+      "rationale": "Missing report is not empty text.",
+      "case_id": "e067",
+      "claims": []
+    },
+    {
+      "categories": [
+        "input_validation"
+      ],
+      "original_report": false,
+      "expected_error": "TypeError",
+      "rationale": "Boolean report is malformed.",
+      "case_id": "e068",
+      "claims": []
+    },
+    {
+      "categories": [
+        "input_validation"
+      ],
+      "original_report": {
+        "text": "AF"
+      },
+      "expected_error": "TypeError",
+      "rationale": "Do not coerce a report wrapper into text.",
+      "case_id": "e069",
+      "claims": []
+    },
+    {
+      "categories": [
+        "input_validation"
+      ],
+      "original_report": [
+        "AF",
+        null
+      ],
+      "expected_error": "TypeError",
+      "rationale": "Do not concatenate malformed arrays.",
+      "case_id": "e070",
+      "claims": []
+    },
+    {
+      "categories": [
+        "input_validation"
+      ],
+      "original_report": "AF\u0007",
+      "expected_error": "ValueError",
+      "rationale": "Unsupported control character.",
+      "case_id": "e071",
+      "claims": []
+    },
+    {
+      "categories": [
+        "input_validation"
+      ],
+      "original_report": "\udfff",
+      "expected_error": "ValueError",
+      "rationale": "Invalid Unicode scalar.",
+      "case_id": "e072",
+      "claims": []
+    }
+  ]
+}

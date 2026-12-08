@@ -1,0 +1,1834 @@
+{
+  "$comment": "Structural schema plus validate_pipeline_run internal stage/hash/output invariants. validate_pipeline_sources reconstructs against exact original API inputs. No clinical verdict or source authentication is established.",
+  "$defs": {
+    "ClaimComparison": {
+      "additionalProperties": false,
+      "properties": {
+        "automatic_comparison_allowed": {
+          "const": false,
+          "title": "Automatic Comparison Allowed",
+          "type": "boolean"
+        },
+        "candidate_evidence_observation": {
+          "enum": [
+            "candidate_evidence_observed",
+            "candidate_evidence_unavailable",
+            "unsupported_claim"
+          ],
+          "title": "Candidate Evidence Observation",
+          "type": "string"
+        },
+        "clinical_verdict": {
+          "const": null,
+          "title": "Clinical Verdict",
+          "type": "null"
+        },
+        "comparison_eligibility": {
+          "const": "comparison_ineligible",
+          "title": "Comparison Eligibility",
+          "type": "string"
+        },
+        "explanation": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Explanation",
+          "type": "string"
+        },
+        "not_a_clinical_verdict": {
+          "const": true,
+          "title": "Not A Clinical Verdict",
+          "type": "boolean"
+        },
+        "outcomes": {
+          "items": {
+            "enum": [
+              "candidate_evidence_observed",
+              "candidate_evidence_unavailable",
+              "unsupported_claim",
+              "comparison_ineligible",
+              "review_required",
+              "indeterminate"
+            ],
+            "type": "string"
+          },
+          "title": "Outcomes",
+          "type": "array"
+        },
+        "restrictions": {
+          "items": {
+            "$ref": "#/$defs/ReasonExplanation"
+          },
+          "minItems": 1,
+          "title": "Restrictions",
+          "type": "array"
+        },
+        "review_observations": {
+          "items": {
+            "$ref": "#/$defs/ReasonExplanation"
+          },
+          "minItems": 1,
+          "title": "Review Observations",
+          "type": "array"
+        },
+        "review_required": {
+          "const": true,
+          "title": "Review Required",
+          "type": "boolean"
+        },
+        "source_claim": {
+          "$ref": "#/$defs/ClaimIntegration"
+        },
+        "source_claim_pointer": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Source Claim Pointer",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_claim_pointer",
+        "source_claim",
+        "candidate_evidence_observation",
+        "outcomes",
+        "comparison_eligibility",
+        "review_required",
+        "automatic_comparison_allowed",
+        "restrictions",
+        "review_observations",
+        "explanation",
+        "clinical_verdict",
+        "not_a_clinical_verdict"
+      ],
+      "title": "ClaimComparison",
+      "type": "object"
+    },
+    "ClaimIntegration": {
+      "additionalProperties": false,
+      "properties": {
+        "abstention_reasons": {
+          "items": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Abstention Reasons",
+          "type": "array"
+        },
+        "automatic_comparison_allowed": {
+          "const": false,
+          "title": "Automatic Comparison Allowed",
+          "type": "boolean"
+        },
+        "candidate": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VocabularyCandidate"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "certainty": {
+          "enum": [
+            "definite",
+            "possible",
+            "uncertain"
+          ],
+          "title": "Certainty",
+          "type": "string"
+        },
+        "claim_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "context_cues": {
+          "items": {
+            "$ref": "#/$defs/ContextCue"
+          },
+          "title": "Context Cues",
+          "type": "array"
+        },
+        "eligibility": {
+          "enum": [
+            "ineligible",
+            "unsupported",
+            "unavailable"
+          ],
+          "title": "Eligibility",
+          "type": "string"
+        },
+        "finding": {
+          "anyOf": [
+            {
+              "enum": [
+                "sinus_rhythm",
+                "atrial_fibrillation",
+                "sinus_tachycardia",
+                "sinus_bradycardia"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Finding"
+        },
+        "lead_localization": {
+          "anyOf": [
+            {
+              "items": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Lead Localization"
+        },
+        "location": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Location"
+        },
+        "mention_end": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Mention End"
+        },
+        "mention_start": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Mention Start"
+        },
+        "normalization_status": {
+          "enum": [
+            "normalized",
+            "partially_normalized",
+            "unrecognized"
+          ],
+          "title": "Normalization Status",
+          "type": "string"
+        },
+        "original_text": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Original Text",
+          "type": "string"
+        },
+        "polarity": {
+          "enum": [
+            "positive",
+            "negative",
+            "unknown"
+          ],
+          "title": "Polarity",
+          "type": "string"
+        },
+        "rate_or_qualifier": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rate Or Qualifier"
+        },
+        "review_reasons": {
+          "items": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Review Reasons",
+          "type": "array"
+        },
+        "review_required": {
+          "const": true,
+          "title": "Review Required",
+          "type": "boolean"
+        },
+        "severity": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Severity"
+        },
+        "source_end": {
+          "exclusiveMinimum": 0,
+          "title": "Source End",
+          "type": "integer"
+        },
+        "source_start": {
+          "minimum": 0,
+          "title": "Source Start",
+          "type": "integer"
+        },
+        "temporal_compatibility": {
+          "const": "unassessed",
+          "title": "Temporal Compatibility",
+          "type": "string"
+        },
+        "temporal_context": {
+          "anyOf": [
+            {
+              "enum": [
+                "historical",
+                "current",
+                "unspecified",
+                "uncertain"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Temporal Context"
+        },
+        "temporal_metadata": {
+          "enum": [
+            "not_represented_v11",
+            "reported_v12",
+            "unassessed_migration"
+          ],
+          "title": "Temporal Metadata",
+          "type": "string"
+        }
+      },
+      "required": [
+        "claim_id",
+        "original_text",
+        "source_start",
+        "source_end",
+        "mention_start",
+        "mention_end",
+        "context_cues",
+        "finding",
+        "normalization_status",
+        "polarity",
+        "certainty",
+        "temporal_context",
+        "temporal_metadata",
+        "severity",
+        "location",
+        "rate_or_qualifier",
+        "lead_localization",
+        "candidate",
+        "eligibility",
+        "automatic_comparison_allowed",
+        "review_required",
+        "review_reasons",
+        "abstention_reasons",
+        "temporal_compatibility"
+      ],
+      "title": "ClaimIntegration",
+      "type": "object"
+    },
+    "ContextCue": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "temporal",
+            "negation",
+            "uncertainty",
+            "heading"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "original_text": {
+          "minLength": 1,
+          "title": "Original Text",
+          "type": "string"
+        },
+        "source_end": {
+          "exclusiveMinimum": 0,
+          "title": "Source End",
+          "type": "integer"
+        },
+        "source_start": {
+          "minimum": 0,
+          "title": "Source Start",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "kind",
+        "original_text",
+        "source_start",
+        "source_end"
+      ],
+      "title": "ContextCue",
+      "type": "object"
+    },
+    "DatasetReferenceObservation": {
+      "additionalProperties": false,
+      "properties": {
+        "annotation_observation": {
+          "const": null,
+          "title": "Annotation Observation",
+          "type": "null"
+        },
+        "reason": {
+          "const": "independently_established_report_acquisition_association_unavailable",
+          "title": "Reason",
+          "type": "string"
+        },
+        "status": {
+          "const": "unavailable",
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "reason",
+        "annotation_observation"
+      ],
+      "title": "DatasetReferenceObservation",
+      "type": "object"
+    },
+    "EvidenceComparison": {
+      "additionalProperties": false,
+      "properties": {
+        "acquisition_identity": {
+          "$ref": "#/$defs/IdentityAssertion"
+        },
+        "association_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Association Sha256",
+          "type": "string"
+        },
+        "automatic_clinical_comparisons": {
+          "const": 0,
+          "title": "Automatic Clinical Comparisons",
+          "type": "integer"
+        },
+        "claims": {
+          "items": {
+            "$ref": "#/$defs/ClaimComparison"
+          },
+          "title": "Claims",
+          "type": "array"
+        },
+        "clinical_verdict": {
+          "const": null,
+          "title": "Clinical Verdict",
+          "type": "null"
+        },
+        "comparison_eligibility": {
+          "const": "comparison_ineligible",
+          "title": "Comparison Eligibility",
+          "type": "string"
+        },
+        "comparison_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Comparison Id",
+          "type": "string"
+        },
+        "contract_type": {
+          "const": "cardioguard.evidence_comparison",
+          "title": "Contract Type",
+          "type": "string"
+        },
+        "dataset_reference": {
+          "$ref": "#/$defs/DatasetReferenceObservation"
+        },
+        "evidence": {
+          "$ref": "#/$defs/EvidenceDescriptor"
+        },
+        "evidence_payload": {
+          "$ref": "#/$defs/PayloadReference"
+        },
+        "inherited_root_blockers": {
+          "items": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Inherited Root Blockers",
+          "type": "array"
+        },
+        "is_synthetic": {
+          "title": "Is Synthetic",
+          "type": "boolean"
+        },
+        "not_a_clinical_verdict": {
+          "const": true,
+          "title": "Not A Clinical Verdict",
+          "type": "boolean"
+        },
+        "outcome_counts": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "propertyNames": {
+            "enum": [
+              "candidate_evidence_observed",
+              "candidate_evidence_unavailable",
+              "unsupported_claim",
+              "comparison_ineligible",
+              "review_required",
+              "indeterminate"
+            ]
+          },
+          "title": "Outcome Counts",
+          "type": "object"
+        },
+        "overall_outcomes": {
+          "items": {
+            "enum": [
+              "candidate_evidence_observed",
+              "candidate_evidence_unavailable",
+              "unsupported_claim",
+              "comparison_ineligible",
+              "review_required",
+              "indeterminate"
+            ],
+            "type": "string"
+          },
+          "title": "Overall Outcomes",
+          "type": "array"
+        },
+        "patient_identity": {
+          "$ref": "#/$defs/IdentityAssertion"
+        },
+        "policy_version": {
+          "const": "phase43-engineering-1.0",
+          "title": "Policy Version",
+          "type": "string"
+        },
+        "record_relationship": {
+          "const": "caller_asserted_unverified",
+          "title": "Record Relationship",
+          "type": "string"
+        },
+        "report": {
+          "$ref": "#/$defs/ReportDescriptor"
+        },
+        "report_coverage": {
+          "$ref": "#/$defs/ReportCoverage"
+        },
+        "report_payload": {
+          "$ref": "#/$defs/PayloadReference"
+        },
+        "review_required": {
+          "const": true,
+          "title": "Review Required",
+          "type": "boolean"
+        },
+        "root_restrictions": {
+          "items": {
+            "$ref": "#/$defs/ReasonExplanation"
+          },
+          "minItems": 1,
+          "title": "Root Restrictions",
+          "type": "array"
+        },
+        "schema_version": {
+          "const": "1.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "source_integration": {
+          "$ref": "#/$defs/IntegrationReference"
+        },
+        "temporal_compatibility": {
+          "const": "unassessed",
+          "title": "Temporal Compatibility",
+          "type": "string"
+        }
+      },
+      "required": [
+        "contract_type",
+        "schema_version",
+        "policy_version",
+        "comparison_id",
+        "source_integration",
+        "report_payload",
+        "evidence_payload",
+        "association_sha256",
+        "report",
+        "evidence",
+        "patient_identity",
+        "acquisition_identity",
+        "record_relationship",
+        "temporal_compatibility",
+        "is_synthetic",
+        "inherited_root_blockers",
+        "root_restrictions",
+        "claims",
+        "report_coverage",
+        "dataset_reference",
+        "overall_outcomes",
+        "outcome_counts",
+        "comparison_eligibility",
+        "review_required",
+        "automatic_clinical_comparisons",
+        "clinical_verdict",
+        "not_a_clinical_verdict"
+      ],
+      "title": "EvidenceComparison",
+      "type": "object"
+    },
+    "EvidenceDescriptor": {
+      "additionalProperties": false,
+      "properties": {
+        "calibration": {
+          "const": "unassessed",
+          "title": "Calibration",
+          "type": "string"
+        },
+        "clinical_diagnostic_validity": {
+          "const": "unassessed",
+          "title": "Clinical Diagnostic Validity",
+          "type": "string"
+        },
+        "ecg_record_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Ecg Record Id",
+          "type": "string"
+        },
+        "evidence_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "evidence_origin": {
+          "enum": [
+            "saved_inference",
+            "synthetic_example",
+            "input_state"
+          ],
+          "title": "Evidence Origin",
+          "type": "string"
+        },
+        "evidence_temporal_applicability": {
+          "const": "unassessed",
+          "title": "Evidence Temporal Applicability",
+          "type": "string"
+        },
+        "inference_source_report": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FileReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "input_validation": {
+          "enum": [
+            "valid",
+            "invalid",
+            "unsupported",
+            "unavailable"
+          ],
+          "title": "Input Validation",
+          "type": "string"
+        },
+        "model_pointer": {
+          "const": "/model",
+          "title": "Model Pointer",
+          "type": "string"
+        },
+        "model_weights": {
+          "$ref": "#/$defs/FileReference"
+        },
+        "original_encoder": {
+          "$ref": "#/$defs/FileReference"
+        },
+        "original_scaler": {
+          "$ref": "#/$defs/FileReference"
+        },
+        "output_status": {
+          "enum": [
+            "available",
+            "unavailable"
+          ],
+          "title": "Output Status",
+          "type": "string"
+        },
+        "preprocessing_pointer": {
+          "const": "/preprocessing",
+          "title": "Preprocessing Pointer",
+          "type": "string"
+        },
+        "preprocessing_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Preprocessing Sha256"
+        },
+        "recording_time": {
+          "$ref": "#/$defs/RecordingTime"
+        },
+        "schema_version": {
+          "const": "1.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "signal_quality": {
+          "const": "unassessed",
+          "title": "Signal Quality",
+          "type": "string"
+        }
+      },
+      "required": [
+        "evidence_id",
+        "ecg_record_id",
+        "schema_version",
+        "evidence_origin",
+        "model_weights",
+        "original_scaler",
+        "original_encoder",
+        "model_pointer",
+        "preprocessing_pointer",
+        "preprocessing_sha256",
+        "inference_source_report",
+        "input_validation",
+        "output_status",
+        "signal_quality",
+        "calibration",
+        "clinical_diagnostic_validity",
+        "evidence_temporal_applicability",
+        "recording_time"
+      ],
+      "title": "EvidenceDescriptor",
+      "type": "object"
+    },
+    "ExplanationReference": {
+      "additionalProperties": false,
+      "properties": {
+        "claim_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "pointer": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Pointer",
+          "type": "string"
+        },
+        "text_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Text Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "claim_id",
+        "pointer",
+        "text_sha256"
+      ],
+      "title": "ExplanationReference",
+      "type": "object"
+    },
+    "ExplicitAssociation": {
+      "additionalProperties": false,
+      "properties": {
+        "acquisition_identity": {
+          "$ref": "#/$defs/IdentityAssertion"
+        },
+        "association_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Association Id",
+          "type": "string"
+        },
+        "association_source": {
+          "$ref": "#/$defs/FileReference"
+        },
+        "ecg_record_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Ecg Record Id",
+          "type": "string"
+        },
+        "evidence_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "evidence_payload": {
+          "$ref": "#/$defs/PayloadReference"
+        },
+        "origin": {
+          "enum": [
+            "caller_asserted",
+            "synthetic_example"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "patient_identity": {
+          "$ref": "#/$defs/IdentityAssertion"
+        },
+        "report_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Report Id",
+          "type": "string"
+        },
+        "report_payload": {
+          "$ref": "#/$defs/PayloadReference"
+        }
+      },
+      "required": [
+        "association_id",
+        "origin",
+        "report_id",
+        "evidence_id",
+        "ecg_record_id",
+        "report_payload",
+        "evidence_payload",
+        "association_source",
+        "patient_identity",
+        "acquisition_identity"
+      ],
+      "title": "ExplicitAssociation",
+      "type": "object"
+    },
+    "FileReference": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "FileReference",
+      "type": "object"
+    },
+    "IdentityAssertion": {
+      "additionalProperties": false,
+      "properties": {
+        "ecg_identity": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Ecg Identity"
+        },
+        "namespace": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Namespace"
+        },
+        "reason": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Reason",
+          "type": "string"
+        },
+        "report_identity": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Report Identity"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FileReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "unavailable",
+            "unverified",
+            "source_attested"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "namespace",
+        "report_identity",
+        "ecg_identity",
+        "source",
+        "reason"
+      ],
+      "title": "IdentityAssertion",
+      "type": "object"
+    },
+    "InputTrace": {
+      "additionalProperties": false,
+      "properties": {
+        "hash_kind": {
+          "enum": [
+            "canonical_json",
+            "utf8_text",
+            "file_bytes",
+            "unavailable"
+          ],
+          "title": "Hash Kind",
+          "type": "string"
+        },
+        "name": {
+          "enum": [
+            "report",
+            "evidence",
+            "association"
+          ],
+          "title": "Name",
+          "type": "string"
+        },
+        "note": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Note",
+          "type": "string"
+        },
+        "reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reference"
+        },
+        "sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sha256"
+        },
+        "status": {
+          "enum": [
+            "available",
+            "unavailable"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "reference",
+        "status",
+        "hash_kind",
+        "sha256",
+        "note"
+      ],
+      "title": "InputTrace",
+      "type": "object"
+    },
+    "IntegrationReference": {
+      "additionalProperties": false,
+      "properties": {
+        "canonical_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Canonical Sha256",
+          "type": "string"
+        },
+        "integration_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Integration Id",
+          "type": "string"
+        },
+        "policy_version": {
+          "const": "phase42-conservative-1.0",
+          "title": "Policy Version",
+          "type": "string"
+        },
+        "reference": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Reference",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": "1.0",
+          "title": "Schema Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "reference",
+        "canonical_sha256",
+        "integration_id",
+        "schema_version",
+        "policy_version"
+      ],
+      "title": "IntegrationReference",
+      "type": "object"
+    },
+    "JsonValue": {},
+    "PayloadReference": {
+      "additionalProperties": false,
+      "properties": {
+        "canonical_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Canonical Sha256",
+          "type": "string"
+        },
+        "reference": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Reference",
+          "type": "string"
+        }
+      },
+      "required": [
+        "reference",
+        "canonical_sha256"
+      ],
+      "title": "PayloadReference",
+      "type": "object"
+    },
+    "ReasonExplanation": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Code",
+          "type": "string"
+        },
+        "explanation": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Explanation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "explanation"
+      ],
+      "title": "ReasonExplanation",
+      "type": "object"
+    },
+    "RecordingTime": {
+      "additionalProperties": false,
+      "properties": {
+        "assurance": {
+          "enum": [
+            "unassessed",
+            "source_attested"
+          ],
+          "title": "Assurance",
+          "type": "string"
+        },
+        "interval_end": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Interval End"
+        },
+        "interval_start": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Interval Start"
+        },
+        "raw_value": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Raw Value"
+        },
+        "reason": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Reason",
+          "type": "string"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FileReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_field": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source Field"
+        },
+        "status": {
+          "enum": [
+            "unknown",
+            "unreliable",
+            "available"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "timestamp": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Timestamp"
+        }
+      },
+      "required": [
+        "status",
+        "raw_value",
+        "timestamp",
+        "source",
+        "source_field",
+        "assurance",
+        "interval_start",
+        "interval_end",
+        "reason"
+      ],
+      "title": "RecordingTime",
+      "type": "object"
+    },
+    "ReportCoverage": {
+      "additionalProperties": false,
+      "properties": {
+        "explanation": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Explanation",
+          "type": "string"
+        },
+        "omitted_clinical_findings_assessed": {
+          "const": false,
+          "title": "Omitted Clinical Findings Assessed",
+          "type": "boolean"
+        },
+        "status": {
+          "enum": [
+            "claims_present",
+            "no_claims_provided"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "omitted_clinical_findings_assessed",
+        "explanation"
+      ],
+      "title": "ReportCoverage",
+      "type": "object"
+    },
+    "ReportDescriptor": {
+      "additionalProperties": false,
+      "properties": {
+        "effective_parser_version": {
+          "enum": [
+            "rules-0.1.0",
+            "rules-0.2.0",
+            "v1.1-upgrade"
+          ],
+          "title": "Effective Parser Version",
+          "type": "string"
+        },
+        "effective_payload_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Effective Payload Sha256",
+          "type": "string"
+        },
+        "effective_schema_version": {
+          "enum": [
+            "1.1",
+            "1.2"
+          ],
+          "title": "Effective Schema Version",
+          "type": "string"
+        },
+        "explicit_migration_performed": {
+          "title": "Explicit Migration Performed",
+          "type": "boolean"
+        },
+        "original_migration_parser": {
+          "anyOf": [
+            {
+              "const": "rules-0.1.0",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Original Migration Parser"
+        },
+        "report_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Report Id",
+          "type": "string"
+        },
+        "source_parser_version": {
+          "enum": [
+            "rules-0.1.0",
+            "rules-0.2.0",
+            "v1.1-upgrade"
+          ],
+          "title": "Source Parser Version",
+          "type": "string"
+        },
+        "source_schema_version": {
+          "enum": [
+            "1.1",
+            "1.2"
+          ],
+          "title": "Source Schema Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "report_id",
+        "source_schema_version",
+        "source_parser_version",
+        "effective_schema_version",
+        "effective_parser_version",
+        "original_migration_parser",
+        "explicit_migration_performed",
+        "effective_payload_sha256"
+      ],
+      "title": "ReportDescriptor",
+      "type": "object"
+    },
+    "ReportECGIntegration": {
+      "additionalProperties": false,
+      "properties": {
+        "abstention_reasons": {
+          "items": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Abstention Reasons",
+          "type": "array"
+        },
+        "association": {
+          "$ref": "#/$defs/ExplicitAssociation"
+        },
+        "association_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Association Sha256",
+          "type": "string"
+        },
+        "automatic_comparison_allowed": {
+          "const": false,
+          "title": "Automatic Comparison Allowed",
+          "type": "boolean"
+        },
+        "claims": {
+          "items": {
+            "$ref": "#/$defs/ClaimIntegration"
+          },
+          "title": "Claims",
+          "type": "array"
+        },
+        "contract_type": {
+          "const": "cardioguard.report_ecg_integration",
+          "title": "Contract Type",
+          "type": "string"
+        },
+        "evidence": {
+          "$ref": "#/$defs/EvidenceDescriptor"
+        },
+        "integration_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Integration Id",
+          "type": "string"
+        },
+        "is_synthetic": {
+          "title": "Is Synthetic",
+          "type": "boolean"
+        },
+        "overall_status": {
+          "enum": [
+            "integrated_abstaining",
+            "no_claims_abstaining"
+          ],
+          "title": "Overall Status",
+          "type": "string"
+        },
+        "payload_identity": {
+          "const": "matched_explicit_hashes_and_ids",
+          "title": "Payload Identity",
+          "type": "string"
+        },
+        "policy_version": {
+          "const": "phase42-conservative-1.0",
+          "title": "Policy Version",
+          "type": "string"
+        },
+        "record_relationship": {
+          "const": "caller_asserted_unverified",
+          "title": "Record Relationship",
+          "type": "string"
+        },
+        "report": {
+          "$ref": "#/$defs/ReportDescriptor"
+        },
+        "review_required": {
+          "const": true,
+          "title": "Review Required",
+          "type": "boolean"
+        },
+        "schema_version": {
+          "const": "1.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "temporal_compatibility": {
+          "const": "unassessed",
+          "title": "Temporal Compatibility",
+          "type": "string"
+        }
+      },
+      "required": [
+        "contract_type",
+        "schema_version",
+        "policy_version",
+        "integration_id",
+        "association",
+        "association_sha256",
+        "report",
+        "evidence",
+        "is_synthetic",
+        "payload_identity",
+        "record_relationship",
+        "temporal_compatibility",
+        "claims",
+        "overall_status",
+        "automatic_comparison_allowed",
+        "review_required",
+        "abstention_reasons"
+      ],
+      "title": "ReportECGIntegration",
+      "type": "object"
+    },
+    "StageError": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "enum": [
+            "input_rejected",
+            "input_unavailable",
+            "execution_error"
+          ],
+          "title": "Code",
+          "type": "string"
+        },
+        "error_type": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Error Type",
+          "type": "string"
+        },
+        "message": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Message",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "error_type",
+        "message"
+      ],
+      "title": "StageError",
+      "type": "object"
+    },
+    "StageResult": {
+      "additionalProperties": false,
+      "properties": {
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/StageError"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "output_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Output Sha256"
+        },
+        "reason": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Reason",
+          "type": "string"
+        },
+        "stage": {
+          "enum": [
+            "input_loading",
+            "input_selection",
+            "report_parsing",
+            "report_validation",
+            "evidence_validation",
+            "integration",
+            "integration_validation",
+            "comparison",
+            "comparison_validation",
+            "finalization"
+          ],
+          "title": "Stage",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "completed",
+            "rejected",
+            "unavailable",
+            "abstained",
+            "not_executed"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "stage",
+        "status",
+        "reason",
+        "error",
+        "output_sha256"
+      ],
+      "title": "StageResult",
+      "type": "object"
+    },
+    "VocabularyCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "canonical_finding": {
+          "enum": [
+            "sinus_rhythm",
+            "atrial_fibrillation",
+            "sinus_tachycardia",
+            "sinus_bradycardia"
+          ],
+          "title": "Canonical Finding",
+          "type": "string"
+        },
+        "class_index": {
+          "title": "Class Index",
+          "type": "integer"
+        },
+        "model_class": {
+          "enum": [
+            "AFIB",
+            "SBRAD",
+            "SR",
+            "STACH"
+          ],
+          "title": "Model Class",
+          "type": "string"
+        },
+        "raw_probability": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Raw Probability"
+        },
+        "score_semantics": {
+          "const": "uncalibrated_model_score",
+          "title": "Score Semantics",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "vocabulary_match_score_available",
+            "vocabulary_match_score_unavailable"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "target_pointer": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Target Pointer",
+          "type": "string"
+        }
+      },
+      "required": [
+        "model_class",
+        "class_index",
+        "canonical_finding",
+        "target_pointer",
+        "raw_probability",
+        "status",
+        "score_semantics"
+      ],
+      "title": "VocabularyCandidate",
+      "type": "object"
+    }
+  },
+  "$id": "urn:cardioguard:pipeline-run:1.0",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "abstention_reasons": {
+      "items": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "title": "Abstention Reasons",
+      "type": "array"
+    },
+    "automatic_clinical_comparisons": {
+      "const": 0,
+      "title": "Automatic Clinical Comparisons",
+      "type": "integer"
+    },
+    "claim_count": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Claim Count"
+    },
+    "clinical_verdict": {
+      "const": null,
+      "title": "Clinical Verdict",
+      "type": "null"
+    },
+    "comparison": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/EvidenceComparison"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "contract_type": {
+      "const": "cardioguard.pipeline_run",
+      "title": "Contract Type",
+      "type": "string"
+    },
+    "execution_summary": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Execution Summary",
+      "type": "string"
+    },
+    "explanation_references": {
+      "items": {
+        "$ref": "#/$defs/ExplanationReference"
+      },
+      "title": "Explanation References",
+      "type": "array"
+    },
+    "inputs": {
+      "items": {
+        "$ref": "#/$defs/InputTrace"
+      },
+      "title": "Inputs",
+      "type": "array"
+    },
+    "integration": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ReportECGIntegration"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "is_synthetic": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Is Synthetic"
+    },
+    "not_a_clinical_verdict": {
+      "const": true,
+      "title": "Not A Clinical Verdict",
+      "type": "boolean"
+    },
+    "outcome_counts": {
+      "anyOf": [
+        {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Outcome Counts"
+    },
+    "policy_version": {
+      "const": "phase44-orchestration-1.0",
+      "title": "Policy Version",
+      "type": "string"
+    },
+    "report_claims": {
+      "anyOf": [
+        {
+          "additionalProperties": {
+            "$ref": "#/$defs/JsonValue"
+          },
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Report Claims"
+    },
+    "report_claims_sha256": {
+      "anyOf": [
+        {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Report Claims Sha256"
+    },
+    "report_mode": {
+      "enum": [
+        "structured",
+        "raw_text",
+        "invalid"
+      ],
+      "title": "Report Mode",
+      "type": "string"
+    },
+    "request": {
+      "additionalProperties": {
+        "$ref": "#/$defs/JsonValue"
+      },
+      "title": "Request",
+      "type": "object"
+    },
+    "run_id": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Run Id",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "stages": {
+      "items": {
+        "$ref": "#/$defs/StageResult"
+      },
+      "title": "Stages",
+      "type": "array"
+    },
+    "status": {
+      "enum": [
+        "completed_abstaining",
+        "rejected",
+        "execution_error"
+      ],
+      "title": "Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "contract_type",
+    "schema_version",
+    "policy_version",
+    "run_id",
+    "request",
+    "inputs",
+    "report_mode",
+    "status",
+    "stages",
+    "report_claims",
+    "report_claims_sha256",
+    "integration",
+    "comparison",
+    "claim_count",
+    "outcome_counts",
+    "explanation_references",
+    "abstention_reasons",
+    "is_synthetic",
+    "execution_summary",
+    "automatic_clinical_comparisons",
+    "clinical_verdict",
+    "not_a_clinical_verdict"
+  ],
+  "title": "PipelineRun",
+  "type": "object"
+}

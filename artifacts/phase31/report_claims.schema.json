@@ -1,0 +1,180 @@
+{
+  "$defs": {
+    "ReportClaim": {
+      "additionalProperties": false,
+      "description": "One textual assertion; attributes never mean waveform verification.",
+      "properties": {
+        "schema_version": {
+          "const": "1.1",
+          "default": "1.1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "claim_id": {
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "finding": {
+          "anyOf": [
+            {
+              "enum": [
+                "sinus_rhythm",
+                "atrial_fibrillation",
+                "sinus_tachycardia",
+                "sinus_bradycardia"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Finding"
+        },
+        "polarity": {
+          "default": "unknown",
+          "enum": [
+            "positive",
+            "negative",
+            "unknown"
+          ],
+          "title": "Polarity",
+          "type": "string"
+        },
+        "certainty": {
+          "default": "uncertain",
+          "enum": [
+            "definite",
+            "possible",
+            "uncertain"
+          ],
+          "title": "Certainty",
+          "type": "string"
+        },
+        "lead_localization": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lead Localization"
+        },
+        "severity": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Severity"
+        },
+        "original_text": {
+          "minLength": 1,
+          "title": "Original Text",
+          "type": "string"
+        },
+        "location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Location"
+        },
+        "rate_or_qualifier": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rate Or Qualifier"
+        },
+        "source_start": {
+          "minimum": 0,
+          "title": "Source Start",
+          "type": "integer"
+        },
+        "source_end": {
+          "exclusiveMinimum": 0,
+          "title": "Source End",
+          "type": "integer"
+        },
+        "normalization_status": {
+          "enum": [
+            "normalized",
+            "partially_normalized",
+            "unrecognized"
+          ],
+          "title": "Normalization Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "claim_id",
+        "original_text",
+        "source_start",
+        "source_end",
+        "normalization_status"
+      ],
+      "title": "ReportClaim",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Versioned extension; v1 remains available from cardioguard.schemas.",
+  "properties": {
+    "schema_version": {
+      "const": "1.1",
+      "default": "1.1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "report_id": {
+      "title": "Report Id",
+      "type": "string"
+    },
+    "original_report": {
+      "title": "Original Report",
+      "type": "string"
+    },
+    "claims": {
+      "items": {
+        "$ref": "#/$defs/ReportClaim"
+      },
+      "title": "Claims",
+      "type": "array"
+    },
+    "parser_version": {
+      "const": "rules-0.1.0",
+      "default": "rules-0.1.0",
+      "title": "Parser Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "report_id",
+    "original_report",
+    "claims"
+  ],
+  "title": "ReportClaims",
+  "type": "object"
+}

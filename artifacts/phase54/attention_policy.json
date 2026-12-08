@@ -1,0 +1,41 @@
+{
+  "all_applicable_categories_retained": true,
+  "clinical_comparisons_enabled": false,
+  "concept": "verification_attention",
+  "definitions": {
+    "blocked": "Source validation rejected or a required pipeline stage failed",
+    "evidence_incomplete": "A source-derived required field/candidate is unavailable or unsupported; not a negative",
+    "informational": "A source-bound observation or explicit validation event is present",
+    "manual_review_required": "Inherited review/abstention/interpretation prerequisites remain unresolved"
+  },
+  "finding_identity_used_to_rank": false,
+  "incomplete_reason_codes": [
+    "acquisition_identity_unavailable",
+    "input_invalid",
+    "input_unavailable",
+    "input_unsupported",
+    "mention_metadata_unavailable",
+    "model_output_unavailable",
+    "patient_identity_unavailable",
+    "recording_time_unknown",
+    "recording_time_unreliable",
+    "temporal_metadata_not_represented_v11"
+  ],
+  "legacy_ambiguous_polarity": "Never coerce to unknown/negative; incompatible legacy input remains blocked and hash-referenced",
+  "policy_version": "phase54-verification-attention-1.0",
+  "precedence": [
+    "blocked",
+    "manual_review_required",
+    "evidence_incomplete",
+    "informational"
+  ],
+  "precedence_meaning": "Engineering workflow only; not medical severity, urgency or patient risk",
+  "schema_version": "1.0",
+  "score_magnitude_used": false,
+  "supported_sources": [
+    "Phase 4.2 integration",
+    "Phase 4.3 comparison",
+    "Phase 4.4 pipeline"
+  ],
+  "trusted_intermediate_review_reasons_contribute_secondary_attention": true
+}

@@ -1,0 +1,23 @@
+{
+  "all_frozen_identities_verified": {
+    "artifacts/phase53/annotation_package.schema.json": "4bba843951e0db3e031eafe5d018fad3e68e3082289472f5db8a32a6562a962b",
+    "docs/phase5_1_evaluation_protocol.md": "8b8f1ac9aec8f3cf524a5a40f497338ecc1836d72ac2cfa62ace63a23d22c59d",
+    "docs/phase5_3_annotation_protocol.md": "55a3059c89813171614fe4032c13e31c068f2fec2381e817f7bcedce3aaf3059"
+  },
+  "app_distribution_versions_unchanged": 44,
+  "authorized_changes": [
+    ".streamlit/config.toml",
+    "PROJECT_STATUS.md",
+    "app/streamlit_app.py",
+    "src/cardioguard_app/review_adapter.py",
+    "src/cardioguard_app/session_controller.py"
+  ],
+  "captured_files": 471,
+  "legacy_distribution_versions_unchanged": 27,
+  "no_complete_environment_binary_tree_hash_claim": true,
+  "no_package_installation": true,
+  "protected_phase1_metadata_files": 42,
+  "scope": "All regular project source, scripts, tests, docs, configs, artifacts and data; previous Phase54 captured paths; Phase1 distribution METADATA. Caches and complete runtime binary trees excluded.",
+  "unchanged": 466,
+  "unexpected_changes": []
+}

@@ -1,0 +1,82 @@
+{
+  "actual_executions": [
+    {
+      "actual_fresh_model_execution": true,
+      "audit": "validated",
+      "claims": 4,
+      "evidence_sha256": "f60be44c6602d53cd4083a7616109c4a20e372a540ce7b55886b3ec464abe783",
+      "original_runner_forward_batches": 3,
+      "original_scores_preserved": 71,
+      "pipeline": "completed_abstaining",
+      "report_sha256": "6fc0f1d7321a1e3a77e89601c6c42d98ec4a651d9f98f3d7dffd7964f2e7518e",
+      "request_projection_hash_matches": true,
+      "source": "live_smoke",
+      "worker_mocked": false
+    },
+    {
+      "actual_fresh_model_execution": true,
+      "audit": "validated",
+      "claims": 4,
+      "evidence_sha256": "779124770a10344d1275f24fcb36c9ee56263d3c5d70763a20b52ca2ff8b41a4",
+      "original_runner_forward_batches": 3,
+      "original_scores_preserved": 71,
+      "pipeline": "completed_abstaining",
+      "report_sha256": "6fc0f1d7321a1e3a77e89601c6c42d98ec4a651d9f98f3d7dffd7964f2e7518e",
+      "request_projection_hash_matches": true,
+      "source": "app_live_smoke",
+      "worker_mocked": false
+    }
+  ],
+  "actual_fresh_jobs": 2,
+  "clinical_validation": false,
+  "ecg_ids": [
+    "8"
+  ],
+  "final_implementation_sha256": {
+    "scripts/run_single_record_inference.py": "6628a10256fed9cfa0cf7cc962f8743404b143400b5353fecc1eefa1449884af",
+    "scripts/run_uploaded_ecg_worker.py": "86c759792197d892b1ee0ec65639c09195caa42818cd22f5d02d6bf121ab1d1e",
+    "src/cardioguard/ecg_inference.py": "d78c4ada084235969c367ad225f2fc16e36c09d5b64169481265f2137190c54b",
+    "src/cardioguard/preprocessing.py": "d78819be0213cea490396071331e0fd495d9ae10da6e2a11ae86e6fd0dc11cdc",
+    "src/cardioguard_app/ecg_upload.py": "e615bf89b2fba49f326e22498cb0fbacadf8cba8425c84bb5e082ffc73798493",
+    "src/cardioguard_app/upload_protocol.py": "4305650f8887d2deafb55019f74c3cfa74a30c3d31f41164d557db1e6eefe539"
+  },
+  "final_upload_scope_sha256": "4c21afde73049b0c982296f9bb6f0193f148c1bc51344f755eb82a4c2634d20a",
+  "original_runner_total_forward_batches": 6,
+  "output_probabilities_preserved": 142,
+  "phase": "6.3",
+  "selected_bundle_artifacts": {
+    "basic_conv1d.py": {
+      "bytes": 9812,
+      "matches_selected_bundle": true,
+      "path": "artifacts/ptbxl_exp0_audit/original_source/code/models/basic_conv1d.py",
+      "sha256": "1d5ca4466be036bf97c593c7ce3c9db62dfe05b637ba59bd61d57c72f312cd7d"
+    },
+    "encoder": {
+      "bytes": 1414,
+      "matches_selected_bundle": true,
+      "path": "artifacts/ptbxl_exp0_audit/recovery_sources/original_mlb.pkl",
+      "sha256": "d7d209e072c4c09500a53f6d86b7671f73fc3a11a639153dec7bfefd3037a25b"
+    },
+    "scaler": {
+      "bytes": 540,
+      "matches_selected_bundle": true,
+      "path": "artifacts/ptbxl_exp0_audit/recovery_sources/original_standard_scaler.pkl",
+      "sha256": "3c5273f9b2375fcb8605382219b9f8b823d2cbb22334dccc6d3bc870b7f9173d"
+    },
+    "weights": {
+      "bytes": 22998039,
+      "matches_selected_bundle": true,
+      "path": "artifacts/ptbxl_exp0_audit/output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth",
+      "sha256": "ca52f8c81308d9fb07ccbfca2a0f53db9007e8fb5c5de3c28b382d05d6c087cb"
+    },
+    "xresnet1d.py": {
+      "bytes": 9349,
+      "matches_selected_bundle": true,
+      "path": "artifacts/ptbxl_exp0_audit/original_source/code/models/xresnet1d.py",
+      "sha256": "74d2969f51070deddb281d77f04a8c0ba5075faffbf89e77bbb385333594a2a1"
+    }
+  },
+  "temporary_job_directory_empty": true,
+  "trained_or_finetuned": false,
+  "unique_real_ecgs": 1
+}

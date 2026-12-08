@@ -1,0 +1,272 @@
+{
+  "audit_date": "2026-11-07",
+  "dataset_version": "1.0.3",
+  "records": 21799,
+  "patients": 18869,
+  "distinct_scp_codes": 71,
+  "patient_fold_conflicts": 0,
+  "sr_without_norm": 8544,
+  "all_counts_match_existing_report": true,
+  "source_sha256": {
+    "ptbxl_database.csv": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+    "scp_statements.csv": "ad05b0b1fcae83bb1230755ad9cfc7c96f303feddc08a4a9ad5bdc9ca63bac8f"
+  },
+  "waveforms": [
+    {
+      "path": "records100/00000/00001_lr",
+      "shape": [
+        1000,
+        12
+      ],
+      "sampling_frequency": 100,
+      "duration": 10.0,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "missing": 0,
+      "infinite": 0,
+      "minimum": -1.377,
+      "maximum": 0.706
+    },
+    {
+      "path": "records100/00000/00002_lr",
+      "shape": [
+        1000,
+        12
+      ],
+      "sampling_frequency": 100,
+      "duration": 10.0,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "missing": 0,
+      "infinite": 0,
+      "minimum": -3.228,
+      "maximum": 2.188
+    },
+    {
+      "path": "records100/00000/00003_lr",
+      "shape": [
+        1000,
+        12
+      ],
+      "sampling_frequency": 100,
+      "duration": 10.0,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "missing": 0,
+      "infinite": 0,
+      "minimum": -1.121,
+      "maximum": 1.082
+    },
+    {
+      "path": "records500/00000/00001_hr",
+      "shape": [
+        5000,
+        12
+      ],
+      "sampling_frequency": 500,
+      "duration": 10.0,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "missing": 0,
+      "infinite": 0,
+      "minimum": -1.444,
+      "maximum": 0.69
+    },
+    {
+      "path": "records500/00000/00002_hr",
+      "shape": [
+        5000,
+        12
+      ],
+      "sampling_frequency": 500,
+      "duration": 10.0,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "missing": 0,
+      "infinite": 0,
+      "minimum": -3.335,
+      "maximum": 2.356
+    },
+    {
+      "path": "records500/00000/00003_hr",
+      "shape": [
+        5000,
+        12
+      ],
+      "sampling_frequency": 500,
+      "duration": 10.0,
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "missing": 0,
+      "infinite": 0,
+      "minimum": -1.14,
+      "maximum": 1.204
+    }
+  ],
+  "preservation_check": {
+    "source_script_test_raw_files_checked": 26,
+    "changed_files": 0
+  },
+  "existing_test_suite": {
+    "passed": 7,
+    "warnings": 5,
+    "seconds": 4.46,
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest -q --basetemp=.tmp\\closure-audit-tests"
+  }
+}

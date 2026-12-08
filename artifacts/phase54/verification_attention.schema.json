@@ -1,0 +1,111 @@
+{
+  "$comment": "Structural/internal invariants plus content IDs; audit_review_sources additionally binds exact original objects and deterministic templates. Not source authentication or clinical validation.",
+  "$id": "urn:cardioguard:verification-attention:1.0",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "categories": {
+      "items": {
+        "enum": [
+          "blocked",
+          "manual_review_required",
+          "evidence_incomplete",
+          "informational"
+        ],
+        "type": "string"
+      },
+      "title": "Categories",
+      "type": "array"
+    },
+    "contract_type": {
+      "const": "cardioguard.verification_attention",
+      "title": "Contract Type",
+      "type": "string"
+    },
+    "engineering_workflow_only": {
+      "const": true,
+      "title": "Engineering Workflow Only",
+      "type": "boolean"
+    },
+    "evidence_state": {
+      "enum": [
+        "candidate_score_available",
+        "candidate_score_unavailable",
+        "unsupported_vocabulary",
+        "not_applicable_no_claim",
+        "source_unavailable"
+      ],
+      "title": "Evidence State",
+      "type": "string"
+    },
+    "inherited_blockers": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Inherited Blockers",
+      "type": "array"
+    },
+    "policy_version": {
+      "const": "phase54-verification-attention-1.0",
+      "title": "Policy Version",
+      "type": "string"
+    },
+    "primary": {
+      "enum": [
+        "blocked",
+        "manual_review_required",
+        "evidence_incomplete",
+        "informational"
+      ],
+      "title": "Primary",
+      "type": "string"
+    },
+    "review_reasons": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Review Reasons",
+      "type": "array"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "source_review_required": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Source Review Required"
+    },
+    "source_state": {
+      "enum": [
+        "validated",
+        "source_rejected",
+        "pipeline_failed"
+      ],
+      "title": "Source State",
+      "type": "string"
+    }
+  },
+  "required": [
+    "contract_type",
+    "schema_version",
+    "policy_version",
+    "source_state",
+    "source_review_required",
+    "evidence_state",
+    "review_reasons",
+    "inherited_blockers",
+    "categories",
+    "primary",
+    "engineering_workflow_only"
+  ],
+  "title": "VerificationAttention",
+  "type": "object"
+}

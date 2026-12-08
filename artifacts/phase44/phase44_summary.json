@@ -1,0 +1,527 @@
+{
+  "phase": "4.4",
+  "status": "complete_engineering_pipeline_and_phase4_closure",
+  "phase4_closed": true,
+  "closure_scope": "Research-engineering backend only; no clinical readiness or verification verdict.",
+  "date_local": "2026-11-08",
+  "timezone": "Asia/Kolkata",
+  "recorded_at_utc": "2026-11-08T09:58:15.559697+00:00",
+  "stop_before": [
+    "Phase 5 benchmarking",
+    "harm prioritization",
+    "Phase 6 application development",
+    "any later phase"
+  ],
+  "contract": {
+    "family": "cardioguard.pipeline_run",
+    "schema_version": "1.0",
+    "policy_version": "phase44-orchestration-1.0",
+    "orchestrator": "cardioguard.pipeline.run_pipeline",
+    "internal_validator": "validate_pipeline_run",
+    "source_validator": "validate_pipeline_sources",
+    "existing_components_coordinated": [
+      "parse_report (explicit raw mode only)",
+      "validate_report_claims",
+      "validate_ecg_evidence",
+      "integrate_report_ecg",
+      "validate_integration_sources",
+      "compare_evidence",
+      "validate_comparison_sources"
+    ],
+    "source_contracts_unchanged": true,
+    "required_input_modes": {
+      "structured_ReportClaims": true,
+      "explicit_raw_UTF8_report": true,
+      "existing_ECG_Evidence_JSON": true,
+      "explicit_caller_association": true
+    },
+    "saved_inference_input": "Not a pipeline input format; existing Phase 4.1 trusted-hash adapter remains an explicit upstream operation. No automatic fallback.",
+    "raw_default_schema": "1.1, matching existing parser default; explicit 1.2 supported. Explicit report ID and matching predeclared association required.",
+    "clinical_verdict": null,
+    "automatic_clinical_comparisons": 0,
+    "content_id_semantics": "Project canonical complete JSON excluding run_id; no clock/randomness/output destination. Not authenticated identity.",
+    "json_schema_plus_python_stage_hash_source_invariants": true,
+    "external_json_schema_engine_executed": false
+  },
+  "synthetic_evaluation": {
+    "automatic_clinical_comparisons": 0,
+    "cases": 60,
+    "claims": 49,
+    "clinical_validation": false,
+    "completed_abstaining": 36,
+    "deterministic": true,
+    "execution_errors": 1,
+    "indeterminate_claims": 49,
+    "model_execution": false,
+    "outcome_counts": {
+      "candidate_evidence_observed": 40,
+      "candidate_evidence_unavailable": 3,
+      "comparison_ineligible": 49,
+      "indeterminate": 49,
+      "review_required": 49,
+      "unsupported_claim": 6
+    },
+    "rejected": 23,
+    "review_required_claims": 49,
+    "source_inputs_unchanged": true,
+    "stage_status_counts": {
+      "comparison": {
+        "abstained": 36,
+        "completed": 3,
+        "not_executed": 21
+      },
+      "comparison_validation": {
+        "completed": 36,
+        "not_executed": 21,
+        "rejected": 3
+      },
+      "evidence_validation": {
+        "completed": 52,
+        "not_executed": 3,
+        "rejected": 4,
+        "unavailable": 1
+      },
+      "finalization": {
+        "completed": 36,
+        "not_executed": 24
+      },
+      "input_loading": {
+        "completed": 60
+      },
+      "input_selection": {
+        "completed": 57,
+        "rejected": 3
+      },
+      "integration": {
+        "completed": 41,
+        "not_executed": 13,
+        "rejected": 6
+      },
+      "integration_validation": {
+        "completed": 39,
+        "not_executed": 19,
+        "rejected": 2
+      },
+      "report_parsing": {
+        "completed": 4,
+        "not_executed": 54,
+        "rejected": 1,
+        "unavailable": 1
+      },
+      "report_validation": {
+        "completed": 51,
+        "not_executed": 5,
+        "rejected": 3,
+        "unavailable": 1
+      }
+    }
+  },
+  "actual_cli_demos": [
+    {
+      "report_mode": "structured",
+      "executed": true,
+      "exit_code": 0,
+      "output_directory": ".tmp/phase44-cli-structured",
+      "status": "completed_abstaining",
+      "run_id": "pipeline1:731e16d9841338900068cabbf7a71463bdcc44a642c1a43756acce0183dbee4c",
+      "claim_count": 4,
+      "files": {
+        "pipeline_result.json": {
+          "bytes": 48044,
+          "sha256": "dd8082d157800b7aa0fc09d01646483d66b6f8a5addd63a8fad54750eb7d23a8"
+        },
+        "summary.txt": {
+          "bytes": 439,
+          "sha256": "8add08d458424cb442b512e9ae8d639768b0f37ba92d9c3a19095ba0a93f2ce8"
+        }
+      }
+    },
+    {
+      "report_mode": "raw_text",
+      "executed": true,
+      "exit_code": 0,
+      "output_directory": ".tmp/phase44-cli-raw",
+      "status": "completed_abstaining",
+      "run_id": "pipeline1:849449176804d19e21bed55d18e98f41f88b598b0811c256c82d5814840bd921",
+      "claim_count": 4,
+      "files": {
+        "pipeline_result.json": {
+          "bytes": 50366,
+          "sha256": "f3e5f02c4ca0dd9f6a51bed0d75cbab24e091b3a281ebe5110d1f5560e7f8544"
+        },
+        "summary.txt": {
+          "bytes": 439,
+          "sha256": "8add08d458424cb442b512e9ae8d639768b0f37ba92d9c3a19095ba0a93f2ce8"
+        }
+      }
+    }
+  ],
+  "cli_boundary": {
+    "files": [
+      "pipeline_result.json",
+      "summary.txt"
+    ],
+    "completed_abstaining_exit_code": 0,
+    "rejected_exit_code": 1,
+    "execution_usage_or_unsafe_output_exit_code": 2,
+    "output_new_or_empty_only": true,
+    "historical_tree_output_blocked": true,
+    "exclusive_file_creation": true,
+    "raw_CRLF_Unicode_preserved": true,
+    "JSON_null_rejected_not_empty_report": true,
+    "actual_cli_tests_executed": true
+  },
+  "verification": {
+    "independent_report_evidence_checks": true,
+    "integration_source_reconstruction_executed": true,
+    "comparison_source_reconstruction_executed": true,
+    "test_only_tampered_outputs_rejected": true,
+    "coherently_recomputed_malicious_digests_rejected": true,
+    "missing_mandatory_blocker_rejected": true,
+    "failed_runs_publish_no_final_comparison_or_counts": true,
+    "source_input_immutability_checks_pass": true,
+    "all_eight_repeat_files_byte_identical": true,
+    "CLI_bundles_repeat_identically_across_destinations_in_tests": true,
+    "fresh_model_execution": false
+  },
+  "tests": {
+    "final_focused_passed": 111,
+    "focused_failed": 0,
+    "focused_skipped": 0,
+    "focused_seconds": 21.34,
+    "final_full_passed": 895,
+    "full_failed": 0,
+    "full_skipped": 0,
+    "full_warnings": 5,
+    "full_seconds": 48.67,
+    "unchanged_existing_tests": 784,
+    "new_tests_cases": 111,
+    "initial_validation_before_added_partial_score_case": {
+      "focused_passed": 110,
+      "focused_seconds": 21.36,
+      "full_passed": 894,
+      "full_seconds": 51.22,
+      "warnings": 5
+    },
+    "warning_type": "Existing upstream WFDB Pandas4Warning messages about deprecated pandas inplace arguments.",
+    "focused_command": ".\\.venv\\Scripts\\python.exe -m pytest -q tests/test_pipeline.py --basetemp=.tmp\\phase44-final-focused-tests",
+    "full_command": ".\\.venv\\Scripts\\python.exe -m pytest -q -p scripts.phase25_test_cache -p test_support.phase31 -p test_support.phase32 --basetemp=.tmp\\phase44-final-full-tests",
+    "legacy_execution": "Unchanged hash-verified loader/ECG1/ECG8 saved-evidence replay guards; no renewed model runtime validation.",
+    "legacy_replay_usage": {
+      "model_weights_loaded": false,
+      "model_forward_executed": false,
+      "replayed": [
+        "loading",
+        "ecg8_by_unchanged_phase25_guard",
+        "ecg1"
+      ]
+    }
+  },
+  "preservation": {
+    "before_manifest": {
+      "path": "artifacts/phase44/preservation_manifest.json",
+      "sha256": "3be1d534edbfd5841244a10785c3e7c57ba9c08701cd99aa5a99c19b9200e4ce",
+      "captured_at_utc": "2026-11-08T09:32:31.509321+00:00",
+      "captured_before_implementation": true
+    },
+    "existing_file_count": 348,
+    "byte_identical_preexisting_files": 346,
+    "missing_files": [],
+    "authorized_current_document_updates": {
+      "docs/phase4_handover.md": {
+        "before_sha256": "a93d8aba5640b8837378b3ded2e0f16970025d31a5f413bdfe230c19ac436634",
+        "after_sha256": "d9d5a194e78a51b3cee018c10451b819dafa5cdb2c72ca2f1b8e89358272de43"
+      },
+      "PROJECT_STATUS.md": {
+        "before_sha256": "96bf0875b3e3aa8ce6c528e0d15c3bb416fcab28ac9920ce0e4d758c39a29027",
+        "after_sha256": "35838b551ae7b55e1be900030fd235ed35ace4865b2ab38da9cf753c95caae3a"
+      }
+    },
+    "phase1_through_phase43_source_tests_contracts_schemas_gold_results_reports_raw_model_assets_preserved": true,
+    "dependency_configuration_and_historical_cache_guards_preserved": true,
+    "phase1_distribution_metadata_files_unchanged": 42,
+    "legacy_package_inventory_unchanged": true,
+    "legacy_distribution_count": 27,
+    "legacy_packages": [
+      {
+        "name": "certifi",
+        "version": "2019.9.11"
+      },
+      {
+        "name": "chardet",
+        "version": "3.0.4"
+      },
+      {
+        "name": "cycler",
+        "version": "0.10.0"
+      },
+      {
+        "name": "fastai",
+        "version": "1.0.59"
+      },
+      {
+        "name": "fastprogress",
+        "version": "0.1.21"
+      },
+      {
+        "name": "idna",
+        "version": "2.8"
+      },
+      {
+        "name": "joblib",
+        "version": "0.13.2"
+      },
+      {
+        "name": "kiwisolver",
+        "version": "1.1.0"
+      },
+      {
+        "name": "matplotlib",
+        "version": "3.1.1"
+      },
+      {
+        "name": "numpy",
+        "version": "1.17.2"
+      },
+      {
+        "name": "packaging",
+        "version": "19.2"
+      },
+      {
+        "name": "pandas",
+        "version": "0.25.2"
+      },
+      {
+        "name": "pip",
+        "version": "24.0"
+      },
+      {
+        "name": "pyparsing",
+        "version": "2.4.2"
+      },
+      {
+        "name": "pytest-runner",
+        "version": "5.1"
+      },
+      {
+        "name": "python-dateutil",
+        "version": "2.8.0"
+      },
+      {
+        "name": "pytz",
+        "version": "2019.3"
+      },
+      {
+        "name": "PyYAML",
+        "version": "5.1.2"
+      },
+      {
+        "name": "requests",
+        "version": "2.22.0"
+      },
+      {
+        "name": "scikit-learn",
+        "version": "0.21.3"
+      },
+      {
+        "name": "scipy",
+        "version": "1.3.1"
+      },
+      {
+        "name": "setuptools",
+        "version": "41.4.0"
+      },
+      {
+        "name": "six",
+        "version": "1.12.0"
+      },
+      {
+        "name": "torch",
+        "version": "1.2.0+cpu"
+      },
+      {
+        "name": "urllib3",
+        "version": "1.24.2"
+      },
+      {
+        "name": "wfdb",
+        "version": "2.2.1"
+      },
+      {
+        "name": "wheel",
+        "version": "0.33.6"
+      }
+    ],
+    "scope": "All existing project source/tests/docs/configs/data/artifacts and root dependency files, 42 Phase 1 distribution METADATA files and legacy isolation config; not every runtime binary."
+  },
+  "gates": {
+    "existing_components_connected_without_reimplementation": true,
+    "structured_and_supported_raw_modes_work": true,
+    "independent_source_validation_explicit_association_enforced": true,
+    "existing_integration_and_comparison_interfaces_used": true,
+    "stage_errors_abstention_transparent": true,
+    "explanations_source_traceable": true,
+    "synthetic_end_to_end_tests_pass": true,
+    "full_historical_suite_pass": true,
+    "repeat_outputs_deterministic": true,
+    "historical_files_preserved": true,
+    "limitations_documented": true
+  },
+  "phase4_closure": {
+    "4.1": "ECG evidence contract and explicit trusted saved-output adapter",
+    "4.2": "Independent source validation, explicit association, four-target candidates and review/abstention",
+    "4.3": "Source-bound engineering observations/discrepancy review and deterministic explanations",
+    "4.4": "One API/CLI with stage validation/error trace, final engineering output and readable export",
+    "backend_ready_for": "Reproducible research replay, contract-driven failure analysis and separately authorized future evaluation design.",
+    "unassessed_or_unavailable": [
+      "Authenticated report/patient/acquisition identity",
+      "General parser correctness and omission coverage",
+      "Waveform interpretability/quality",
+      "Score calibration and classwise clinical diagnostic validity",
+      "Trustworthy recording/report temporal applicability",
+      "Independent appropriate clinical/reference evaluation and safe annotation association"
+    ],
+    "clinical_eligibility_justified": false
+  },
+  "scope": {
+    "clinical_verdicts_enabled": false,
+    "arbitrary_thresholds_or_clinical_confidence_added": false,
+    "harm_recommendations_or_application_added": false,
+    "model_inference_training_or_finetuning": false,
+    "preprocessing_model_assets_or_source_contracts_changed": false,
+    "parser_rules_or_phase33_results_changed": false,
+    "vocabulary_expanded": false,
+    "new_dataset_report_downloads": false,
+    "new_dependencies_installed": false,
+    "quality_classifier_added": false,
+    "phase5_or_other_future_phase_started": false
+  },
+  "incomplete_required_engineering_tasks": [],
+  "repeat_commands": [
+    "Set-Location 'C:\\Users\\dakshant\\Desktop\\CardioGuard'",
+    ".\\.venv\\Scripts\\python.exe scripts/evaluate_pipeline.py --output-dir .tmp/phase44-repeat-evaluation",
+    "$env:TEMP = (Join-Path $PWD '.tmp')",
+    "$env:TMP = $env:TEMP",
+    "$env:MPLCONFIGDIR = (Join-Path $PWD '.runtime\\exp0\\matplotlib')",
+    ".\\.venv\\Scripts\\python.exe -m pytest -q tests/test_pipeline.py --basetemp=.tmp\\phase44-repeat-focused-tests",
+    ".\\.venv\\Scripts\\python.exe -m pytest -q -p scripts.phase25_test_cache -p test_support.phase31 -p test_support.phase32 --basetemp=.tmp\\phase44-repeat-tests"
+  ],
+  "products": {
+    "cli_inputs/ecg_evidence.json": {
+      "bytes": 16744,
+      "sha256": "82ac4fccdf5e8fe78cb8121267de13201c42a396644033d25adb937de4dc9d8b"
+    },
+    "cli_inputs/raw_association.json": {
+      "bytes": 1329,
+      "sha256": "e2978f1236829575f20d2d10c9d48632f004182514905cb167a8aa71febf9852"
+    },
+    "cli_inputs/report.txt": {
+      "bytes": 55,
+      "sha256": "cbbfa737ac6c820c9d8e25bdd4d13d9dbd9aeb185447c5390f2919a3a36e6ccd"
+    },
+    "cli_inputs/report_claims.json": {
+      "bytes": 2513,
+      "sha256": "6144f7fa0287adde7806b10748f2fd04053f575cf711d930f3d9a7eebd95097a"
+    },
+    "cli_inputs/structured_association.json": {
+      "bytes": 1329,
+      "sha256": "f62a3decd2172a4fc8c33978959e77e03b6bc1310e25d2eafeaef85c3a49a3c0"
+    },
+    "pipeline.schema.json": {
+      "bytes": 46277,
+      "sha256": "c752ca07ad0f2c5e96e49844567b371cb0adfc56716f85859ec5ac96fa06f369"
+    },
+    "pipeline_results.json": {
+      "bytes": 1408125,
+      "sha256": "66f2f1346ec8a0eacc8be689c4d5874d1f48339b1374a4909e485bbf03411bb0"
+    },
+    "synthetic_pipeline_examples.json": {
+      "bytes": 365711,
+      "sha256": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79"
+    }
+  },
+  "created_files_excluding_this_summary": [
+    {
+      "path": "artifacts/phase44/cli_inputs/ecg_evidence.json",
+      "bytes": 16744,
+      "sha256": "82ac4fccdf5e8fe78cb8121267de13201c42a396644033d25adb937de4dc9d8b"
+    },
+    {
+      "path": "artifacts/phase44/cli_inputs/raw_association.json",
+      "bytes": 1329,
+      "sha256": "e2978f1236829575f20d2d10c9d48632f004182514905cb167a8aa71febf9852"
+    },
+    {
+      "path": "artifacts/phase44/cli_inputs/report.txt",
+      "bytes": 55,
+      "sha256": "cbbfa737ac6c820c9d8e25bdd4d13d9dbd9aeb185447c5390f2919a3a36e6ccd"
+    },
+    {
+      "path": "artifacts/phase44/cli_inputs/report_claims.json",
+      "bytes": 2513,
+      "sha256": "6144f7fa0287adde7806b10748f2fd04053f575cf711d930f3d9a7eebd95097a"
+    },
+    {
+      "path": "artifacts/phase44/cli_inputs/structured_association.json",
+      "bytes": 1329,
+      "sha256": "f62a3decd2172a4fc8c33978959e77e03b6bc1310e25d2eafeaef85c3a49a3c0"
+    },
+    {
+      "path": "artifacts/phase44/pipeline.schema.json",
+      "bytes": 46277,
+      "sha256": "c752ca07ad0f2c5e96e49844567b371cb0adfc56716f85859ec5ac96fa06f369"
+    },
+    {
+      "path": "artifacts/phase44/pipeline_results.json",
+      "bytes": 1408125,
+      "sha256": "66f2f1346ec8a0eacc8be689c4d5874d1f48339b1374a4909e485bbf03411bb0"
+    },
+    {
+      "path": "artifacts/phase44/preservation_manifest.json",
+      "bytes": 45875,
+      "sha256": "3be1d534edbfd5841244a10785c3e7c57ba9c08701cd99aa5a99c19b9200e4ce"
+    },
+    {
+      "path": "artifacts/phase44/synthetic_pipeline_examples.json",
+      "bytes": 365711,
+      "sha256": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79"
+    },
+    {
+      "path": "docs/phase4_4_pipeline_contract.md",
+      "bytes": 13949,
+      "sha256": "0a979e397d3d271e865d32805e8b8144c4861a8dede5fbb331b06f5ff0f8db24"
+    },
+    {
+      "path": "docs/phase4_4_pipeline_report.md",
+      "bytes": 16105,
+      "sha256": "3976020fcbea3253b5bdbef00601740ac2c2126a625f065cd9ea081525453230"
+    },
+    {
+      "path": "scripts/evaluate_pipeline.py",
+      "bytes": 14503,
+      "sha256": "fc28a4cc951c1eeb96694bbb92bc3737dcec4278e45b33cbdc6b056d48f1a014"
+    },
+    {
+      "path": "scripts/run_pipeline.py",
+      "bytes": 5806,
+      "sha256": "34274ad9bbfc4915dcb531b8f8486a4e2d81cdc4379ac4411328f01772f8a815"
+    },
+    {
+      "path": "src/cardioguard/pipeline.py",
+      "bytes": 14162,
+      "sha256": "3cb95a1d980d2fe8f735a9d4f8453f2c8dca2c1f7378921011e881ad2a34aa16"
+    },
+    {
+      "path": "src/cardioguard/pipeline_contract.py",
+      "bytes": 12603,
+      "sha256": "2e0e800a265fafa6568fd0abf9d338272325f03a4afe2bbb2de33e648eb420c4"
+    },
+    {
+      "path": "tests/test_pipeline.py",
+      "bytes": 18231,
+      "sha256": "0953311cd780887dc21e68b445b6ea6e5f3339daaf858f426cb38229b8ac70fb"
+    }
+  ],
+  "summary_self_hash_omitted_to_avoid_recursion": true,
+  "handover": "docs/phase4_handover.md"
+}

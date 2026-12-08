@@ -1,0 +1,28 @@
+{
+  "app_test_distinction": "AppTest passed but does not exercise ordinary-browser file transfer or prove WebSocket stability.",
+  "browser_controls_available": false,
+  "manual_browser_upload_verified": false,
+  "manual_user_steps": "See docs/phase6_4_release_and_run_instructions.md. Use only the exact ECG 8 pair, validate and inspect preview/session continuity, and stop before fresh inference.",
+  "phase": "6.4",
+  "previous_failure": {
+    "file_chooser_stalled": true,
+    "inference_started": false,
+    "recorded_duration_seconds": 642.956,
+    "session_reset_to_overview": true,
+    "websocket_close_code": 1006
+  },
+  "private_content_captured": false,
+  "restriction": "Local browser use is disabled in Work settings; the browser tool reports an explicit settings error.",
+  "server_check": {
+    "bind": "127.0.0.1:8501",
+    "health_endpoint": "/_stcore/health",
+    "health_response": "ok",
+    "root_http_status": 200,
+    "root_response_bytes": 7863,
+    "temporary_server_stopped": true,
+    "temporary_streamlit_server_started": true,
+    "upload_or_inference_performed": false
+  },
+  "websocket_file_transfer_verified": false,
+  "websocket_status": "Unverified; no browser console or compatible browser protocol trace was available. HTTP health and HTTP 200 are not treated as upload verification."
+}

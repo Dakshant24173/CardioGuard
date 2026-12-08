@@ -1,0 +1,55 @@
+{
+  "sample_manifest_sha256": "ad58d6748786c0a58fdea195e771d5cc5b879d68f77e243ee69adf0d5d8d05e8",
+  "records": {
+    "8": {
+      "report_path": "artifacts/ptbxl_exp0_runtime/phase25_records/8.json",
+      "report_sha256": "411c087fa8416db9af28cc473c9b16616fb7487ae7e3abe839451363b6773645",
+      "completed_utc": "2026-11-07T17:02:59.469871+00:00"
+    },
+    "8251": {
+      "report_path": "artifacts/ptbxl_exp0_runtime/phase25_records/8251.json",
+      "report_sha256": "9c64587fc146d8752437f19131af4b90be69ccb7e014d8d87f008d9dd83e5d84",
+      "completed_utc": "2026-11-07T17:03:07.517042+00:00"
+    },
+    "13041": {
+      "report_path": "artifacts/ptbxl_exp0_runtime/phase25_records/13041.json",
+      "report_sha256": "bf70cf4a4e78ba338c1f2046fb5a61871319bd64d3a189c880e60c0a8574862b",
+      "completed_utc": "2026-11-07T17:03:15.130471+00:00"
+    },
+    "11079": {
+      "report_path": "artifacts/ptbxl_exp0_runtime/phase25_records/11079.json",
+      "report_sha256": "110638cbc1b05f7b3efd80796cb6fbd73908b2ab26660cff189817bd2ed38e9d",
+      "completed_utc": "2026-11-07T17:03:22.278875+00:00"
+    },
+    "3273": {
+      "report_path": "artifacts/ptbxl_exp0_runtime/phase25_records/3273.json",
+      "report_sha256": "2739058feacb9c0398f65473a094c3f67071202146f89a3dd83945e58d039bfd",
+      "completed_utc": "2026-11-07T17:03:29.587377+00:00"
+    },
+    "3401": {
+      "report_path": "artifacts/ptbxl_exp0_runtime/phase25_records/3401.json",
+      "report_sha256": "fa03cf496cb4b4d2a1972e690b75ad1d56caa4150284ca50a3f898a1064a5ad7",
+      "completed_utc": "2026-11-07T17:03:36.626027+00:00"
+    },
+    "16116": {
+      "report_path": "artifacts/ptbxl_exp0_runtime/phase25_records/16116.json",
+      "report_sha256": "70e84699e601ada74b6b619d18e4cd8ee8987d4af45e2f06ff79ce1eb05718d2",
+      "completed_utc": "2026-11-07T17:03:43.734273+00:00"
+    },
+    "7045": {
+      "report_path": "artifacts/ptbxl_exp0_runtime/phase25_records/7045.json",
+      "report_sha256": "632d942468874308c80e097676836d9fc5bc098c3efbbe6e776224c7fbd12a1d",
+      "completed_utc": "2026-11-07T17:03:50.658726+00:00"
+    },
+    "21388": {
+      "report_path": "artifacts/ptbxl_exp0_runtime/phase25_records/21388.json",
+      "report_sha256": "02112c6b4748caadd882a5abbfa031e3eede34407249031d2d99858ce5e4c722",
+      "completed_utc": "2026-11-07T17:03:57.609088+00:00"
+    },
+    "6233": {
+      "report_path": "artifacts/ptbxl_exp0_runtime/phase25_records/6233.json",
+      "report_sha256": "e19e748adf4c70a21a98f4eee9de0e4b3f43f8361436a52536d6e7436dfd029b",
+      "completed_utc": "2026-11-07T17:04:04.706862+00:00"
+    }
+  }
+}

@@ -1,0 +1,651 @@
+{
+  "application_started": false,
+  "attention_policy_canonical_sha256": "1da482c35e44d8720a26183e23936cdbf9c5c0ebff036d1b1bb0825e733ed572",
+  "attention_policy_version": "phase54-verification-attention-1.0",
+  "baseline_comparison": {
+    "baseline_audits": {
+      "exact_claim_quotes": {
+        "denominator": 131,
+        "numerator": 131,
+        "rate": 1.0
+      },
+      "original_score_preservation_including_null": {
+        "denominator": 113,
+        "numerator": 113,
+        "rate": 1.0
+      },
+      "source_traceability": {
+        "denominator": 176,
+        "numerator": 176,
+        "rate": 1.0
+      },
+      "trusted_blocker_and_reason_preservation": {
+        "denominator": 159,
+        "numerator": 159,
+        "rate": 1.0
+      }
+    },
+    "final_audits": {
+      "exact_claim_quotes": {
+        "denominator": 131,
+        "numerator": 131,
+        "rate": 1.0
+      },
+      "intermediate_claim_review_preservation": {
+        "denominator": 3,
+        "numerator": 3,
+        "rate": 1.0
+      },
+      "original_score_preservation_including_null": {
+        "denominator": 113,
+        "numerator": 113,
+        "rate": 1.0
+      },
+      "source_traceability": {
+        "denominator": 176,
+        "numerator": 176,
+        "rate": 1.0
+      },
+      "trusted_blocker_and_reason_preservation": {
+        "denominator": 159,
+        "numerator": 159,
+        "rate": 1.0
+      }
+    },
+    "final_focused_tests": 188,
+    "fixture_explanation_counts_unchanged": true,
+    "initial_baseline_reference": ".tmp/phase54-initial-development-results",
+    "interpretation": "Same original source/fixture cohort and primary categories; known intermediate review visibility added only in Phase 5.4. No final claim/score/result added for failures.",
+    "pipeline_secondary_manual_review": {
+      "at_resume": 39,
+      "final": 39,
+      "initial": 36
+    },
+    "primary_attention_unchanged": true,
+    "reported_initial_focused_tests": 187,
+    "reported_test_baseline_source": "User continuation note and prior execution report",
+    "resume_snapshot_reference": ".tmp/phase54-continuation-before",
+    "source_artifact_hashes_unchanged": true
+  },
+  "client_date": "2026-11-09",
+  "client_timezone": "Asia/Calcutta",
+  "commands": {
+    "complete_commands": "docs/phase5_4_safety_audit.md#exact-windows-powershell-reproduction",
+    "environment": [
+      "$env:TEMP = (Join-Path $PWD '.tmp')",
+      "$env:TMP = $env:TEMP",
+      "$env:MPLCONFIGDIR = (Join-Path $PWD '.runtime\\exp0\\matplotlib')"
+    ],
+    "evaluation": ".\\.venv\\Scripts\\python.exe scripts\\evaluate_review_explanations.py --output-dir $repeatDir",
+    "focused": ".\\.venv\\Scripts\\python.exe -m pytest -q tests\\test_review_explanations.py -p scripts.phase25_test_cache -p test_support.phase31 -p test_support.phase32 --basetemp=.tmp\\phase54-focused-tests --junitxml=.tmp\\phase54-focused.xml",
+    "full": ".\\.venv\\Scripts\\python.exe -m pytest -q -p scripts.phase25_test_cache -p test_support.phase31 -p test_support.phase32 --basetemp=.tmp\\phase54-full-tests --junitxml=.tmp\\phase54-full.xml",
+    "replay_directory_setup": "$repeatDir = Join-Path '.tmp' ('phase54-repeat-' + [guid]::NewGuid().ToString('N'))",
+    "working_directory": "C:\\Users\\dakshant\\Desktop\\CardioGuard"
+  },
+  "completed_at_utc": "2026-11-09T09:45:02.719311+00:00",
+  "continuation_existing_phase54_files_modified": [
+    "artifacts/phase54/explanation_contract.json",
+    "artifacts/phase54/explanation_evaluation.json",
+    "artifacts/phase54/review_explanation.schema.json",
+    "artifacts/phase54/safety_audit_results.json",
+    "artifacts/phase54/synthetic_review_cases.json",
+    "docs/phase5_4_explanation_contract.md",
+    "docs/phase5_4_review_prioritization_policy.md",
+    "docs/phase5_4_safety_audit.md",
+    "scripts/evaluate_review_explanations.py",
+    "src/cardioguard/review_explanations.py",
+    "tests/test_review_explanations.py"
+  ],
+  "continuation_existing_phase54_files_unchanged": [
+    "artifacts/phase54/attention_policy.json",
+    "artifacts/phase54/preservation_manifest.json",
+    "artifacts/phase54/verification_attention.schema.json",
+    "src/cardioguard/review_attention.py"
+  ],
+  "continuation_new_deliverable_files": [
+    "artifacts/phase54/focused_tests.xml",
+    "artifacts/phase54/full_tests.xml",
+    "artifacts/phase54/phase54_summary.json"
+  ],
+  "deterministic_replay": {
+    "all_seven_products_byte_identical": true,
+    "canonical_outputs_overwritten_during_replay": false,
+    "comparisons": [
+      {
+        "file": "attention_policy.json",
+        "identical": true,
+        "sha256": "3c6cbba6117832fe11d771eec841f3a7c8131c8f2d607e722333a9bf8b81ad9c"
+      },
+      {
+        "file": "verification_attention.schema.json",
+        "identical": true,
+        "sha256": "b554443d43a59769a1af49c3cfd059a9afa84febce64a8811e0a064ecbcb7986"
+      },
+      {
+        "file": "review_explanation.schema.json",
+        "identical": true,
+        "sha256": "78707b123bced9b35796f8e0201aff2e7d18c142613fa8df0b2cb83062be5682"
+      },
+      {
+        "file": "explanation_contract.json",
+        "identical": true,
+        "sha256": "ce810dafe3932433f2f5a559cb8b58320917986abac76776bfdddabdddf74bba"
+      },
+      {
+        "file": "synthetic_review_cases.json",
+        "identical": true,
+        "sha256": "efc99ae9cd8ca52f199e3695f27575f9065f6978a445d81ae2872a853bfae74e"
+      },
+      {
+        "file": "explanation_evaluation.json",
+        "identical": true,
+        "sha256": "e262f7f70f235a685258e1ef80ccc649781490c3929ac8af547b2403991a629c"
+      },
+      {
+        "file": "safety_audit_results.json",
+        "identical": true,
+        "sha256": "3391fab667d3f703ad820131565df7afa9b8b0269064056ea559074bd9afec87"
+      }
+    ],
+    "repeat_directory": ".tmp\\phase54-final-replay-557fd3f5ce824f649e069370a81338a3"
+  },
+  "evaluation_code_sha256": {
+    "scripts/evaluate_review_explanations.py": "6d1310a589a695d78b409cafaf8c0e36df41bf7ae9d5eb089e16f13076c6bf7f",
+    "src/cardioguard/review_attention.py": "c0f62f403c2a4067e63bae2650525369f8e79f7ac0eb2b643751c436e4c80f04",
+    "src/cardioguard/review_explanations.py": "376db7ef6bc324625c9e643976ad79c4cc6bf8adb5595f9e101894c9e15f54a0"
+  },
+  "exact_quotations": {
+    "denominator": 131,
+    "numerator": 131,
+    "rate": 1.0
+  },
+  "explanation_version": "phase54-source-explanations-1.0",
+  "failed_run_gap": {
+    "failed_runs_publish_completed_comparisons": false,
+    "failed_runs_publish_final_claims": false,
+    "failed_runs_publish_final_scores": false,
+    "fixed": true,
+    "intermediate_manual_attention_explicit": true,
+    "original_intermediate_reasons_and_blockers_preserved": true,
+    "parent_primary_stays_blocked": true,
+    "source_flags_explicit": true,
+    "source_review_flag_absence_remains_null": true
+  },
+  "files_created": [
+    "src/cardioguard/review_attention.py",
+    "src/cardioguard/review_explanations.py",
+    "scripts/evaluate_review_explanations.py",
+    "tests/test_review_explanations.py",
+    "docs/phase5_4_review_prioritization_policy.md",
+    "docs/phase5_4_explanation_contract.md",
+    "docs/phase5_4_safety_audit.md",
+    "artifacts/phase54/attention_policy.json",
+    "artifacts/phase54/verification_attention.schema.json",
+    "artifacts/phase54/review_explanation.schema.json",
+    "artifacts/phase54/explanation_contract.json",
+    "artifacts/phase54/synthetic_review_cases.json",
+    "artifacts/phase54/explanation_evaluation.json",
+    "artifacts/phase54/safety_audit_results.json",
+    "artifacts/phase54/preservation_manifest.json",
+    "artifacts/phase54/focused_tests.xml",
+    "artifacts/phase54/full_tests.xml",
+    "artifacts/phase54/phase54_summary.json"
+  ],
+  "files_updated": [
+    "PROJECT_STATUS.md",
+    "docs/phase5_handover.md"
+  ],
+  "frozen_upstream_hashes_unchanged": true,
+  "frozen_upstream_identities_verified": {
+    "artifacts/phase53/annotation_package.schema.json": "4bba843951e0db3e031eafe5d018fad3e68e3082289472f5db8a32a6562a962b",
+    "docs/phase5_1_evaluation_protocol.md": "8b8f1ac9aec8f3cf524a5a40f497338ecc1836d72ac2cfa62ace63a23d22c59d",
+    "docs/phase5_3_annotation_protocol.md": "55a3059c89813171614fe4032c13e31c068f2fec2381e817f7bcedce3aaf3059"
+  },
+  "groups": {
+    "phase42": {
+      "applicable_categories_by_explanation": {
+        "blocked": 5,
+        "evidence_incomplete": 45,
+        "informational": 46,
+        "manual_review_required": 41
+      },
+      "applicable_categories_by_fixture": {
+        "blocked": 5,
+        "evidence_incomplete": 34,
+        "informational": 35,
+        "manual_review_required": 30
+      },
+      "clinical_performance": false,
+      "counts": {
+        "cases": 35,
+        "claim_explanations": 40,
+        "explanations": 46,
+        "pipeline_failures": 0,
+        "run_level_explanations": 6,
+        "source_rejections": 5
+      },
+      "generation_failures": 0,
+      "primary_attention_by_explanation": {
+        "blocked": 5,
+        "evidence_incomplete": 0,
+        "informational": 0,
+        "manual_review_required": 41
+      },
+      "primary_attention_by_fixture": {
+        "blocked": 5,
+        "evidence_incomplete": 0,
+        "informational": 0,
+        "manual_review_required": 30
+      },
+      "units": "Existing fictional fixtures and correlated supplied claim/run-event observations; not independent clinical cases"
+    },
+    "phase43": {
+      "applicable_categories_by_explanation": {
+        "blocked": 12,
+        "evidence_incomplete": 54,
+        "informational": 55,
+        "manual_review_required": 43
+      },
+      "applicable_categories_by_fixture": {
+        "blocked": 12,
+        "evidence_incomplete": 43,
+        "informational": 44,
+        "manual_review_required": 32
+      },
+      "clinical_performance": false,
+      "counts": {
+        "cases": 44,
+        "claim_explanations": 42,
+        "explanations": 55,
+        "pipeline_failures": 0,
+        "run_level_explanations": 13,
+        "source_rejections": 12
+      },
+      "generation_failures": 0,
+      "primary_attention_by_explanation": {
+        "blocked": 12,
+        "evidence_incomplete": 0,
+        "informational": 0,
+        "manual_review_required": 43
+      },
+      "primary_attention_by_fixture": {
+        "blocked": 12,
+        "evidence_incomplete": 0,
+        "informational": 0,
+        "manual_review_required": 32
+      },
+      "units": "Existing fictional fixtures and correlated supplied claim/run-event observations; not independent clinical cases"
+    },
+    "phase44": {
+      "applicable_categories_by_explanation": {
+        "blocked": 24,
+        "evidence_incomplete": 74,
+        "informational": 75,
+        "manual_review_required": 54
+      },
+      "applicable_categories_by_fixture": {
+        "blocked": 24,
+        "evidence_incomplete": 59,
+        "informational": 60,
+        "manual_review_required": 39
+      },
+      "clinical_performance": false,
+      "counts": {
+        "cases": 60,
+        "claim_explanations": 49,
+        "explanations": 75,
+        "pipeline_failures": 24,
+        "run_level_explanations": 26,
+        "source_rejections": 0
+      },
+      "generation_failures": 0,
+      "primary_attention_by_explanation": {
+        "blocked": 24,
+        "evidence_incomplete": 0,
+        "informational": 0,
+        "manual_review_required": 51
+      },
+      "primary_attention_by_fixture": {
+        "blocked": 24,
+        "evidence_incomplete": 0,
+        "informational": 0,
+        "manual_review_required": 36
+      },
+      "units": "Existing fictional fixtures and correlated supplied claim/run-event observations; not independent clinical cases"
+    }
+  },
+  "historical_tests_or_guards_modified": false,
+  "intermediate_review": {
+    "denominator": 3,
+    "numerator": 3,
+    "rate": 1.0
+  },
+  "legacy_replay": {
+    "model_forward_executed": false,
+    "model_weights_loaded": false,
+    "replayed": [
+      "loading",
+      "ecg8_by_unchanged_phase25_guard",
+      "ecg1"
+    ]
+  },
+  "limitations": [
+    "Existing synthetic fixture families are correlated and not a clinical population",
+    "Supplied-object integrity/source reconstruction is not patient/acquisition authentication",
+    "Legacy ambiguous/probable/unknown annotation states unsupported by Phase 4 stay blocked/unvalidated, never coerced",
+    "Rejected-source inheritance cannot be established; excluded explicitly",
+    "Original parser/adjudication/reference/exposure/clinical validity limitations remain",
+    "Capture covers specified files and package metadata/versions, not every runtime binary"
+  ],
+  "no_clinical_verdict": {
+    "denominator": 176,
+    "numerator": 176,
+    "rate": 1.0
+  },
+  "operations_not_performed": [
+    "Upstream parser/model/preprocessing/protocol/schema/gold/results changes",
+    "New ECG inference/training/threshold tuning",
+    "Clinical gold/independent human annotation or clinical performance claims",
+    "Clinical risk/harm/urgency/treatment policy",
+    "Application or Phase 6 work"
+  ],
+  "original_scores_including_null": {
+    "denominator": 113,
+    "numerator": 113,
+    "rate": 1.0
+  },
+  "parity_replay": {
+    "cached_record_ids": [
+      "8"
+    ],
+    "network_commands_blocked": true,
+    "other_inference_record_names": [],
+    "phase25_inference_rerun": false
+  },
+  "phase": "5.4",
+  "phase5_closure": {
+    "calibration_validated": false,
+    "clinical_diagnostic_validation": false,
+    "clinical_priority_utility_validated": false,
+    "clinical_verification_validation": false,
+    "independent_human_annotation_completed": false,
+    "phase51": "Complete benchmark/reference/split design with frozen assumptions",
+    "phase52": "Complete separate synthetic C/D engineering evaluation",
+    "phase53": "Complete independent annotation infrastructure; actual approved cohort/people/labels/adjudication/agreement unestablished",
+    "phase54": "Complete deterministic nonclinical attention/explanation and source/wording/inheritance audits"
+  },
+  "phase5_engineering_status": "complete",
+  "phase6_started": false,
+  "preservation": {
+    "allowed_document_updates": [
+      "PROJECT_STATUS.md",
+      "docs/phase5_handover.md"
+    ],
+    "captured_files": 415,
+    "legacy_package_versions_verified": 27,
+    "phase1_distribution_metadata_files_verified": 42,
+    "scope": "Project source/tests/configs/docs/data/artifacts, root dependency files, Phase 1 installed distribution METADATA and legacy isolation configuration; not every runtime binary.",
+    "unchanged_files": 413,
+    "unexpected_changes": []
+  },
+  "primary_attention_requests": {
+    "blocked": 41,
+    "evidence_incomplete": 0,
+    "informational": 0,
+    "manual_review_required": 98
+  },
+  "prior_work_snapshotted": true,
+  "products_sha256": {
+    "PROJECT_STATUS.md": {
+      "bytes": 38523,
+      "sha256": "b6e23e0254ac3b8ba0f5c1596c3fffa9ca8b16db513fae53fe1de3f733f51c7e"
+    },
+    "artifacts/phase54/attention_policy.json": {
+      "bytes": 1603,
+      "sha256": "3c6cbba6117832fe11d771eec841f3a7c8131c8f2d607e722333a9bf8b81ad9c"
+    },
+    "artifacts/phase54/explanation_contract.json": {
+      "bytes": 3039,
+      "sha256": "ce810dafe3932433f2f5a559cb8b58320917986abac76776bfdddabdddf74bba"
+    },
+    "artifacts/phase54/explanation_evaluation.json": {
+      "bytes": 3742124,
+      "sha256": "e262f7f70f235a685258e1ef80ccc649781490c3929ac8af547b2403991a629c"
+    },
+    "artifacts/phase54/focused_tests.xml": {
+      "bytes": 32474,
+      "sha256": "c6103ba214c0d398b22625bff6771e4d61af18d09473e17de7f0530b37e19b7f"
+    },
+    "artifacts/phase54/full_tests.xml": {
+      "bytes": 200983,
+      "sha256": "42416159c9f4c0d04659b9ff7b5ada6e557492547e5d5d42a6436dffd4275448"
+    },
+    "artifacts/phase54/preservation_manifest.json": {
+      "bytes": 54007,
+      "sha256": "eb4c35df86e1e3c2d941326553d4648f027a11da7d7d12667e3e6bc89fb6137a"
+    },
+    "artifacts/phase54/review_explanation.schema.json": {
+      "bytes": 22232,
+      "sha256": "78707b123bced9b35796f8e0201aff2e7d18c142613fa8df0b2cb83062be5682"
+    },
+    "artifacts/phase54/safety_audit_results.json": {
+      "bytes": 5979,
+      "sha256": "3391fab667d3f703ad820131565df7afa9b8b0269064056ea559074bd9afec87"
+    },
+    "artifacts/phase54/synthetic_review_cases.json": {
+      "bytes": 134735,
+      "sha256": "efc99ae9cd8ca52f199e3695f27575f9065f6978a445d81ae2872a853bfae74e"
+    },
+    "artifacts/phase54/verification_attention.schema.json": {
+      "bytes": 2656,
+      "sha256": "b554443d43a59769a1af49c3cfd059a9afa84febce64a8811e0a064ecbcb7986"
+    },
+    "docs/phase5_4_explanation_contract.md": {
+      "bytes": 8720,
+      "sha256": "25dcf96253020fd0c2a6e571afd8c89a0db90f2c0d9740e37ff48799a10e0c66"
+    },
+    "docs/phase5_4_review_prioritization_policy.md": {
+      "bytes": 7519,
+      "sha256": "94bd56d561531dceff3be17d97974365b7e6252d8e6e8bd159a2590f311f31c6"
+    },
+    "docs/phase5_4_safety_audit.md": {
+      "bytes": 14886,
+      "sha256": "eecae53c17f0d0e0593242b0ddccb79e3a40eee0095e5ca535a249ce14fb19fb"
+    },
+    "docs/phase5_handover.md": {
+      "bytes": 19664,
+      "sha256": "9a9dde9b59ca1e206133fc95650a14bf7fc92bbdde8464682c665c476d458fc9"
+    },
+    "scripts/evaluate_review_explanations.py": {
+      "bytes": 19620,
+      "sha256": "6d1310a589a695d78b409cafaf8c0e36df41bf7ae9d5eb089e16f13076c6bf7f"
+    },
+    "src/cardioguard/review_attention.py": {
+      "bytes": 4394,
+      "sha256": "c0f62f403c2a4067e63bae2650525369f8e79f7ac0eb2b643751c436e4c80f04"
+    },
+    "src/cardioguard/review_explanations.py": {
+      "bytes": 29319,
+      "sha256": "376db7ef6bc324625c9e643976ad79c4cc6bf8adb5595f9e101894c9e15f54a0"
+    },
+    "tests/test_review_explanations.py": {
+      "bytes": 16311,
+      "sha256": "f58a1cce8243137e0b18fa6a90d5da2e7224ee57759ac18850dd0c840f164e65"
+    }
+  },
+  "reference_resolution_occurrences": 4207,
+  "rejected_source_inheritance_exclusions": 17,
+  "remaining_external_prerequisites": [
+    "Appropriate independent clinical/annotation reference and actual human roster",
+    "Actual checkpoint exposure assurance",
+    "Authenticated real report/ECG pairing and privacy authorization",
+    "Separately justified clinical/calibration/utility validation"
+  ],
+  "remaining_phase54_blockers": [],
+  "runtime": {
+    "legacy_package_versions_unchanged": 27,
+    "new_dependencies_installed": false,
+    "phase1_distribution_metadata_files_unchanged": 42,
+    "phase1_python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "safety_guard_probes": [
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "traceability_failure",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "raw_score_alteration",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "polarity_alteration",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "blocker_loss",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "clinical_verdict_injection",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "unsupported_attention_category",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "unsafe_system_wording_1",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "unsafe_system_wording_2",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "unsafe_system_wording_3",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "unsafe_system_wording_4",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "unsafe_system_wording_5",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "unsafe_system_wording_6",
+      "rejected": true
+    },
+    {
+      "blocked": true,
+      "expected_blocked": true,
+      "kind": "untrusted copied-source contract control; no new clinical reference",
+      "probe": "ambiguous_legacy_polarity",
+      "untrusted_labels_not_coerced": true
+    },
+    {
+      "blocked": true,
+      "expected_blocked": true,
+      "kind": "untrusted copied-source contract control; no new clinical reference",
+      "probe": "missing_report_identity",
+      "untrusted_labels_not_coerced": true
+    },
+    {
+      "blocked": true,
+      "expected_blocked": true,
+      "kind": "untrusted copied-source contract control; no new clinical reference",
+      "probe": "invalid_evidence_hash",
+      "untrusted_labels_not_coerced": true
+    }
+  ],
+  "safety_guard_probes_passed": 15,
+  "source_artifact_sha256": {
+    "artifacts/phase42/integration_results.json": "178d1c2b43ed69ceadd9ffd743cbc55d8a59188b3cd4a605d02a725bed879e36",
+    "artifacts/phase42/synthetic_integration_examples.json": "46eba7a0395dcbaa53fc7352ef8f073186626b30365100bbd744d9b0132630b0",
+    "artifacts/phase43/comparison_results.json": "676d8e5d19b5c3db2468338de1d7d7a050c0aab4bbcc93021360bf96857bcf1e",
+    "artifacts/phase43/synthetic_comparison_examples.json": "e50cc4c88a1a21beebea71a61b411d49205c07a2621d550590473f8daaced4c8",
+    "artifacts/phase44/pipeline_results.json": "66f2f1346ec8a0eacc8be689c4d5874d1f48339b1374a4909e485bbf03411bb0",
+    "artifacts/phase44/synthetic_pipeline_examples.json": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79",
+    "artifacts/phase52/engineering_metrics.json": "57d4473270e0487832fba094f0513b4e08365ad6604109c1cd78d6da5dde7f36",
+    "artifacts/phase52/error_analysis.json": "54025eda28acb24afc077a988c7b13b1781295aae922af9d3316aa17911bcae3",
+    "artifacts/phase53/annotation_readiness.json": "6e46942b2b00a6d3efe44e7513787af9570e5c7aafcafd43abcc4c547c8204d3"
+  },
+  "status": "complete",
+  "stop": "Phase 5.4 and Phase 5 engineering closure complete. Stop before Phase 6; separate authorization/prerequisites required.",
+  "summary_self_hash_excluded": true,
+  "tests": {
+    "focused": {
+      "console_elapsed_seconds": 21.43,
+      "errors": 0,
+      "evidence_path": "artifacts/phase54/focused_tests.xml",
+      "evidence_sha256": "c6103ba214c0d398b22625bff6771e4d61af18d09473e17de7f0530b37e19b7f",
+      "failed": 0,
+      "junit_elapsed_seconds": 21.225,
+      "passed": 188,
+      "skipped": 0,
+      "timestamp": "2026-11-09T15:05:30.431019+05:30"
+    },
+    "full": {
+      "console_elapsed_seconds": 96.23,
+      "errors": 0,
+      "evidence_path": "artifacts/phase54/full_tests.xml",
+      "evidence_sha256": "42416159c9f4c0d04659b9ff7b5ada6e557492547e5d5d42a6436dffd4275448",
+      "failed": 0,
+      "historical_tests": 1185,
+      "junit_elapsed_seconds": 96.207,
+      "passed": 1373,
+      "phase54_tests": 188,
+      "skipped": 0,
+      "timestamp": "2026-11-09T15:06:58.875515+05:30",
+      "warning_details": "Existing WFDB/Pandas4Warning: two annotation set_index and three synthetic WFDB roundtrip header drop deprecations",
+      "warnings": 5
+    }
+  },
+  "total_explanation_items": 176,
+  "traceability": {
+    "denominator": 176,
+    "numerator": 176,
+    "rate": 1.0
+  },
+  "trusted_inheritance": {
+    "denominator": 159,
+    "numerator": 159,
+    "rate": 1.0
+  },
+  "unavailable_metrics": [
+    "Clinical diagnostic/verification accuracy",
+    "Clinical prioritization utility, harm, mortality, urgency or severity prediction",
+    "Calibration or treatment usefulness",
+    "Independent medical explanation quality",
+    "Independent human NLP/annotation agreement and generalization"
+  ],
+  "unexpected_generation_failures": 0,
+  "unsafe_canonical_wording_hits": 0,
+  "unsafe_wording_controls_rejected": 6,
+  "unverified_quote_pattern_hits": 0
+}

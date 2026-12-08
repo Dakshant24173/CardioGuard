@@ -1,0 +1,35 @@
+{
+  "acquisition_identity": {
+    "ecg_identity": null,
+    "namespace": null,
+    "reason": "Synthetic fixture supplies no independently established relationship identity",
+    "report_identity": null,
+    "source": null,
+    "status": "unavailable"
+  },
+  "association_id": "synthetic-association:v12_four_targets",
+  "association_source": {
+    "path": "synthetic://phase42/v12_four_targets/caller-declaration.json",
+    "sha256": "073cac110855ac989ff4a20c202191f716951edf8426173fa9923209b848f7ee"
+  },
+  "ecg_record_id": "synthetic-001",
+  "evidence_id": "synthetic:available",
+  "evidence_payload": {
+    "canonical_sha256": "fb6f0feeddd633cd87462a082f70d08ea1e4cbcaa1c919619047ce5f34ade9d2",
+    "reference": "synthetic://phase42/v12_four_targets/evidence.json"
+  },
+  "origin": "synthetic_example",
+  "patient_identity": {
+    "ecg_identity": null,
+    "namespace": null,
+    "reason": "Synthetic fixture supplies no independently established relationship identity",
+    "report_identity": null,
+    "source": null,
+    "status": "unavailable"
+  },
+  "report_id": "synthetic-report:v12_four_targets",
+  "report_payload": {
+    "canonical_sha256": "72cdfae908b930b91c3d185d7649cb36445b62c7e7878dd09ab653d7aa8db053",
+    "reference": "synthetic://phase42/v12_four_targets/report.json"
+  }
+}

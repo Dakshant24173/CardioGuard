@@ -1,0 +1,25 @@
+# Native Windows CPython 3.7 loading subset; core versions match the original model.
+numpy==1.17.2
+scipy==1.3.1
+scikit-learn==0.21.3
+pandas==0.25.2
+matplotlib==3.1.1
+fastprogress==0.1.21
+# wfdb 2.2.1 and fastai 1.0.59 are installed from official source distributions.
+joblib==0.13.2
+PyYAML==5.1.2
+requests==2.22.0
+urllib3==1.24.2
+idna==2.8
+chardet==3.0.4
+certifi==2019.9.11
+six==1.12.0
+python-dateutil==2.8.0
+pytz==2019.3
+cycler==0.10.0
+kiwisolver==1.1.0
+pyparsing==2.4.2
+packaging==19.2
+setuptools==41.4.0
+wheel==0.33.6
+pytest-runner==5.1

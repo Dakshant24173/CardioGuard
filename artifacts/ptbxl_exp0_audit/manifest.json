@@ -1,0 +1,307 @@
+{
+  "repository_commit": "cdbf4e66d7e57d9b6a2657b6024716212b8d0afa",
+  "audit_date": "2026-11-07",
+  "files": [
+    {
+      "path": "class_mapping.csv",
+      "source_url": null,
+      "kind": "derived_audit_evidence",
+      "size_bytes": 677,
+      "sha256": "3279d144f4405ccab1aea67b8b861b6c75668a21921c17970032056a63873abf"
+    },
+    {
+      "path": "inspect_artifacts.py",
+      "size_bytes": 9272,
+      "sha256": "6a09b654e15b664bab4e023b86722d2828b549bb5a43e5b1055e8df3d76d511c",
+      "source_url": null,
+      "kind": "derived_audit_evidence"
+    },
+    {
+      "path": "inspection.json",
+      "size_bytes": 527548,
+      "sha256": "baebb245b8b313107258653062dd934cfa7b69e8eca0d030a85888f3afa86a35",
+      "source_url": null,
+      "kind": "derived_audit_evidence"
+    },
+    {
+      "path": "original_source/code/configs/fastai_configs.py",
+      "size_bytes": 5999,
+      "sha256": "d85026c7c7f8a7be7faa3dd967d06bc11e37cce49495297716b003cb219cf8ac",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/code/configs/fastai_configs.py",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "612d97cf8e87843bc6410071e238e3284f918154"
+    },
+    {
+      "path": "original_source/code/experiments/scp_experiment.py",
+      "size_bytes": 11229,
+      "sha256": "dcf4bf2a16b2721d959639dff9f3184f54c56b8493b62bdca5b6d513ba7c03f9",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/code/experiments/scp_experiment.py",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "6d93eec1de54ac0a663ab505f159b85b736728ff"
+    },
+    {
+      "path": "original_source/code/models/basic_conv1d.py",
+      "size_bytes": 9812,
+      "sha256": "1d5ca4466be036bf97c593c7ce3c9db62dfe05b637ba59bd61d57c72f312cd7d",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/code/models/basic_conv1d.py",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "6d0848debd17eaa36a548f64574c835d0caa526f"
+    },
+    {
+      "path": "original_source/code/models/fastai_model.py",
+      "size_bytes": 23142,
+      "sha256": "848d8ace1fd86077b3c2f8819792be62cb0d5ef289f9f0afd0cb213173ff30ae",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/code/models/fastai_model.py",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "aa6ee783590316acbe305c5ab2071d28e8a39a8c"
+    },
+    {
+      "path": "original_source/code/models/xresnet1d.py",
+      "size_bytes": 9349,
+      "sha256": "74d2969f51070deddb281d77f04a8c0ba5075faffbf89e77bbb385333594a2a1",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/code/models/xresnet1d.py",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "5b41427668076363ece1787cb24465de9c1c208c"
+    },
+    {
+      "path": "original_source/code/reproduce_results.py",
+      "size_bytes": 1508,
+      "sha256": "87a6cb8abf9998d0ac7174487f6d6bdcf421f753c2081331abc35c3a0d3d4abe",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/code/reproduce_results.py",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "44fcb68646623d7adb8e0267aca4a75253a9d467"
+    },
+    {
+      "path": "original_source/code/utils/utils.py",
+      "size_bytes": 19452,
+      "sha256": "4da70f26d52a41d55ad25c713429f4b8e58f090d7f9f8b8780219dffeb71c914",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/code/utils/utils.py",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "bb335a202ffeecc19cda9fb92b99bb638527c1d9"
+    },
+    {
+      "path": "original_source/ecg_env.yml",
+      "size_bytes": 4536,
+      "sha256": "75c12de8e22792127396ac687f25eda97e66fa0aab96e5d3a344daab556c1159",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/ecg_env.yml",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "1497d0d8b9bb0d56bf6d027b4b715fb4451dfb4b"
+    },
+    {
+      "path": "original_source/get_datasets.sh",
+      "size_bytes": 966,
+      "sha256": "8126474198711c64c6336ebe5059a80379a652fd4fe2fb8b9010faa78bb4c04f",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/get_datasets.sh",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "efe92c16b4bfeb160e31f2600407fc7dc39dea13"
+    },
+    {
+      "path": "original_source/LICENSE",
+      "size_bytes": 35083,
+      "sha256": "e6578626d3157e87fe844beb4ac72eb7703b075a6d9cbfaf968a61cade89d803",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/LICENSE",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "0835b353702d515af2a9ea469f407220509d0915"
+    },
+    {
+      "path": "original_source/output/exp0/data/y_val.npy",
+      "size_bytes": 1245835,
+      "sha256": "1287bd007cf31b05bbbb4262e5ee73552ccf1f2a80061a7cca1ec0516acbf4ff",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/output/exp0/data/y_val.npy",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "ebd0aa33755b9389a520031535371de8bd22cb98"
+    },
+    {
+      "path": "original_source/README.md",
+      "size_bytes": 16786,
+      "sha256": "f36a089c2db7b3ba9eb9b7c9d3f36cfe43e53ff27c7b65da292db44ed5d08d4b",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/README.md",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "caf29a83fe9ee0b9ad3adbd417d7de62691c0b98"
+    },
+    {
+      "path": "original_source_manifest.json",
+      "size_bytes": 3685,
+      "sha256": "dc2a60f8888c076765e7270232ace182d64b125227105309beed596a18744190",
+      "source_url": null,
+      "kind": "derived_audit_evidence"
+    },
+    {
+      "path": "output/exp0/data/mlb.pkl",
+      "size_bytes": 1099,
+      "sha256": "0275bd503ea7132a52fcf5d8ae0fdc130580560223292f792e97b004800d8d9d",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/cdbf4e66d7e57d9b6a2657b6024716212b8d0afa/output/exp0/data/mlb.pkl",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "1727128594e0d930f62bacee3288957168cf6f58"
+    },
+    {
+      "path": "output/exp0/data/standard_scaler.pkl",
+      "size_bytes": 474,
+      "sha256": "1bd0fed7e5ea7cb00f3ebe4f0cf13cf2ba9a42496ec9931515a6793cef6ec53f",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/cdbf4e66d7e57d9b6a2657b6024716212b8d0afa/output/exp0/data/standard_scaler.pkl",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "ed51c42579126e7dd8b64d6d0ffdaf4f8c286dc1"
+    },
+    {
+      "path": "output/exp0/data/y_val.npy",
+      "size_bytes": 1245833,
+      "sha256": "cb0549173014d81c892dcdfc41abce16d2f2a1f20158746baa8c80c5520bee55",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/cdbf4e66d7e57d9b6a2657b6024716212b8d0afa/output/exp0/data/y_val.npy",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "093a3e12bf0719b5f23fbf21926616b77e7cbe6e"
+    },
+    {
+      "path": "output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth",
+      "size_bytes": 22998039,
+      "sha256": "ca52f8c81308d9fb07ccbfca2a0f53db9007e8fb5c5de3c28b382d05d6c087cb",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/cdbf4e66d7e57d9b6a2657b6024716212b8d0afa/output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "cc3a32aa2f3a741ee4307e8c7ee89ddbb5848e6f"
+    },
+    {
+      "path": "output/exp0/models/fastai_xresnet1d101/y_val_pred.npy",
+      "size_bytes": 853977,
+      "sha256": "f8626f84dee06543d520dce605ef50f4b826db3146ba87a397081b3c1aee8a8e",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/cdbf4e66d7e57d9b6a2657b6024716212b8d0afa/output/exp0/models/fastai_xresnet1d101/y_val_pred.npy",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "15d6e302fc7acefbc0e3f6da2345de3277c8278c"
+    },
+    {
+      "path": "recovery_sources/exp0_history.json",
+      "size_bytes": 6589,
+      "sha256": "492b43bebdfda8efb85b5fb89fbd52fd6fd73a64872edef577146a567dfdaa14",
+      "source_url": "https://api.github.com/repos/helme/ecg_ptbxl_benchmarking/commits?path=output/exp0&per_page=100",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "01d405e7a95a042ed4dc4bcd60ecbcef2284d9c5"
+    },
+    {
+      "path": "recovery_sources/issues_10_comments.json",
+      "size_bytes": 1908,
+      "sha256": "8caba7c4833154ccf06511ed4665f52143b1b8619c2b7c3bf0fcff2439531ab8",
+      "source_url": "https://api.github.com/repos/helme/ecg_ptbxl_benchmarking/issues/10/comments",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "9c7663cba32c234cebcfadb463ca2fb4f856418b"
+    },
+    {
+      "path": "recovery_sources/issues_1_comments.json",
+      "size_bytes": 4012,
+      "sha256": "001b624ef1f2ef02d8f6cebc978ae799d49771a2c1297920e6008771d5cdaa4f",
+      "source_url": "https://api.github.com/repos/helme/ecg_ptbxl_benchmarking/issues/1/comments",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "4390a85d77cb07b5bde87c39cd7ea7be9aa0509f"
+    },
+    {
+      "path": "recovery_sources/issues_49_comments.json",
+      "size_bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "source_url": "https://api.github.com/repos/helme/ecg_ptbxl_benchmarking/issues/49/comments",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc"
+    },
+    {
+      "path": "recovery_sources/latest_commit.json",
+      "size_bytes": 7440,
+      "sha256": "08c7394aa3f215707186ec84e1413e9495dae7b48ed2d4bbd7a39571e0dc839a",
+      "source_url": "https://api.github.com/repos/helme/ecg_ptbxl_benchmarking/commits/master",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "79d7965f1d25624a98fe60732a79363b37f38e4c"
+    },
+    {
+      "path": "recovery_sources/original_mlb.pkl",
+      "size_bytes": 1414,
+      "sha256": "d7d209e072c4c09500a53f6d86b7671f73fc3a11a639153dec7bfefd3037a25b",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/output/exp0/data/mlb.pkl",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "c87932dcaa9ca136f0c2c6e6239c14bfbda1b18b"
+    },
+    {
+      "path": "recovery_sources/original_standard_scaler.pkl",
+      "size_bytes": 540,
+      "sha256": "3c5273f9b2375fcb8605382219b9f8b823d2cbb22334dccc6d3bc870b7f9173d",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/output/exp0/data/standard_scaler.pkl",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "3afeecae8cc90d9913f5c86b285b2b031c81a468"
+    },
+    {
+      "path": "recovery_sources/original_tree.json",
+      "source_url": "https://api.github.com/repos/helme/ecg_ptbxl_benchmarking/git/trees/903cadc903772b7800fa17f1556c6a320de45fd3?recursive=1",
+      "kind": "downloaded_official_metadata",
+      "size_bytes": 14506,
+      "sha256": "f65c1c65ab806a7b485e90991e6d8092066f2f7d1f48582fe37ebd7b07f7bb09"
+    },
+    {
+      "path": "recovery_sources/releases.json",
+      "size_bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "source_url": "https://api.github.com/repos/helme/ecg_ptbxl_benchmarking/releases",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc"
+    },
+    {
+      "path": "recovery_sources/retrieval_urls.json",
+      "size_bytes": 1061,
+      "sha256": "8d38be8b41c21f840184810877fb822fc70da12e2a485dccf9b752b9f6f8fff9",
+      "source_url": null,
+      "kind": "derived_audit_evidence"
+    },
+    {
+      "path": "recovery_sources/scaler_fix_commit.json",
+      "size_bytes": 20654,
+      "sha256": "151e8fc0261dab21962ebbffcc5ac05c882974c20a951df699dfc7e1c38d3b5f",
+      "source_url": "https://api.github.com/repos/helme/ecg_ptbxl_benchmarking/commits/c1efb0275c0d278e5a09d5e9dbbbb85fad629ce3",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "31b7a80a5b1ef577793fc6c24847891e9ba05a6a"
+    },
+    {
+      "path": "recovery_sources/scaler_history.json",
+      "size_bytes": 6589,
+      "sha256": "492b43bebdfda8efb85b5fb89fbd52fd6fd73a64872edef577146a567dfdaa14",
+      "source_url": "https://api.github.com/repos/helme/ecg_ptbxl_benchmarking/commits?path=output/exp0/data/standard_scaler.pkl&per_page=100",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "01d405e7a95a042ed4dc4bcd60ecbcef2284d9c5"
+    },
+    {
+      "path": "recovery_sources/tags.json",
+      "size_bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "source_url": "https://api.github.com/repos/helme/ecg_ptbxl_benchmarking/tags",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc"
+    },
+    {
+      "path": "recovery_sources/weights_history.json",
+      "size_bytes": 3315,
+      "sha256": "893191cf76b1b86bc19aa3cf986ed9e357ae5e6437eca15cfb4360eda29b4b44",
+      "source_url": "https://api.github.com/repos/helme/ecg_ptbxl_benchmarking/commits?path=output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth&per_page=100",
+      "kind": "downloaded_official_artifact",
+      "git_blob_sha1": "63514e067e8f567c11fc1f5c62a8eaa6a85f8877"
+    }
+  ],
+  "original_bundle_commit": "903cadc903772b7800fa17f1556c6a320de45fd3",
+  "retrieved_master_commit": "cdbf4e66d7e57d9b6a2657b6024716212b8d0afa",
+  "recommendation": "Explicit selection of original exp0 bundle as next candidate; active exp3 selection unchanged pending explicit acceptance.",
+  "tests": {
+    "passed": 7,
+    "warnings": 5,
+    "seconds": 9.71
+  },
+  "no_model_execution": true,
+  "proposed_bundle": {
+    "status": "recommended_not_selected",
+    "experiment": "exp0",
+    "architecture": "fastai_xresnet1d101",
+    "commit": "903cadc903772b7800fa17f1556c6a320de45fd3",
+    "weights": "output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth",
+    "scaler": "recovery_sources/original_standard_scaler.pkl",
+    "encoder": "recovery_sources/original_mlb.pkl",
+    "original_git_tree_bytes_verified": true,
+    "target_indices_zero_based": {
+      "SR": 61,
+      "AFIB": 4,
+      "STACH": 62,
+      "SBRAD": 59
+    },
+    "runtime_load_verified": false
+  },
+  "preserved_files_checked": 30
+}

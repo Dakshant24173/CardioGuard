@@ -1,0 +1,20 @@
+{
+  "dataset_sha256": "f100b303fd539db12b66e42602d9aa8a2e6987d08dcce2da752f0dc275a35869",
+  "authoring_source_sha256": "46796456ed3fba324bec503d58b45f75e4c7290c891cefecc0b18d755fe958a5",
+  "protocol_sha256": "c97c3c5c804bd8b0d27498b61cfa15093956e4b274c0979fc97bcec39e0f846a",
+  "frozen_utc": "2026-11-07T20:17:57.431136+00:00",
+  "new_report_predictions_observed_before_freeze": false,
+  "author_familiar_with_parser_design": true,
+  "independent_human_annotator": false,
+  "clinical_validation": false,
+  "nonempty_development_report_overlap": [],
+  "locked_files_sha256": {
+    "src/cardioguard/report_parser.py": "7f1c7b784e9ecba64b734259a8bdcc4c6fcbcb7d840c516b83d4a4993b946634",
+    "src/cardioguard/advanced_parser.py": "9973658da7511d4c5c2621f0ca8d4db284da12f7c7e98b3b217ab517466942d9",
+    "src/cardioguard/claim_schema.py": "01462e5d6ccce120c0d4214e0193a95dd27975368e581e261d8d0a4937bc53b7",
+    "src/cardioguard/claim_schema_v12.py": "98fd7fc94e6bd798a7541c03dacb57d5fbe79c0d187b03a0b22a4109e9594190",
+    "src/cardioguard/claim_evaluation.py": "1ee03865a0f2576708aafa972f9366c3f3d3c7b6801b67d7ae7d825e6379fbac",
+    "artifacts/phase32/annotated_reports.json": "039428c3a4955f49a6812b0c47e7b9ec54d02a3f6f9aafd5334de14f31ed46a8",
+    "artifacts/phase32/evaluation_results.json": "e9e4327d93fdfbc9dc71606f9ff9617ec4f2b85f80e263fd24d5ffc5632209f6"
+  }
+}

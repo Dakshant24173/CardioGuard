@@ -1,0 +1,29 @@
+[
+  {
+    "url": "https://datacloud.hhi.fraunhofer.de/nextcloud/s/NCjYws3mamLrkKq",
+    "exit_code": 0,
+    "status": "404 FINAL_URL:https://datacloud.hhi.fraunhofer.de/nextcloud/s/NCjYws3mamLrkKq",
+    "title": [
+      "Datacloud des Fraunhofer Heinrich-Hertz-Institut"
+    ],
+    "stderr": ""
+  },
+  {
+    "url": "https://datacloud.hhi.fraunhofer.de/s/NCjYws3mamLrkKq",
+    "exit_code": 0,
+    "status": "404 FINAL_URL:https://datacloud.hhi.fraunhofer.de/s/NCjYws3mamLrkKq",
+    "title": [
+      "Datacloud des Fraunhofer Heinrich-Hertz-Institut"
+    ],
+    "stderr": ""
+  },
+  {
+    "url": "https://datacloud.hhi.fraunhofer.de/nextcloud/s/gLkjQL94d7FXBbS",
+    "exit_code": 0,
+    "status": "404 FINAL_URL:https://datacloud.hhi.fraunhofer.de/nextcloud/s/gLkjQL94d7FXBbS",
+    "title": [
+      "Datacloud des Fraunhofer Heinrich-Hertz-Institut"
+    ],
+    "stderr": ""
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "adjudication_sha256": "0e2975223d51fc28c0840d87d5378f5763ab8899e4529777180559a37ead656c",
+  "guidelines_sha256": "98b7e3af12f2dc6c8bb12abc3f3be33b1bf8023f10be34955e4bf8eb201da54b",
+  "independent_human_annotation": false,
+  "phase": "5.3",
+  "protocol_frozen_at": "2026-11-08T19:02:34.299761+00:00",
+  "protocol_sha256": "55a3059c89813171614fe4032c13e31c068f2fec2381e817f7bcedce3aaf3059",
+  "protocol_version": "phase53-independent-annotation-1.0",
+  "schema_matches_actual_models": true,
+  "schema_sha256": "4bba843951e0db3e031eafe5d018fad3e68e3082289472f5db8a32a6562a962b",
+  "schema_version": "1.0",
+  "structural_and_contextual_validation": "Pydantic plus source/hash/package/adjudication validation; no external JSON Schema engine claimed",
+  "synthetic_infrastructure_only": true,
+  "templates": [
+    {
+      "independent_annotation": false,
+      "path": "artifacts/phase53/templates/annotator_a.template.json",
+      "role": "annotator_a",
+      "sha256": "892b9072bc947c7c7bebaa6836781acebbb20e7e5fc7c2e1819619a159e75fe4",
+      "valid": true
+    },
+    {
+      "independent_annotation": false,
+      "path": "artifacts/phase53/templates/annotator_b.template.json",
+      "role": "annotator_b",
+      "sha256": "ed906dc0ac7ddf1ed62d04b68b61ebff0e31f078fe63932e8faeb6ea27a99c02",
+      "valid": true
+    },
+    {
+      "independent_annotation": false,
+      "path": "artifacts/phase53/templates/adjudicator.template.json",
+      "role": "adjudicator",
+      "sha256": "01c35ef299100cc19272b7ecd32ade9a8894ccaed7e35370ed959b1d006ab3b0",
+      "valid": true
+    }
+  ],
+  "templates_validated": 3,
+  "validation_code_sha256": {
+    "scripts/audit_annotation_readiness.py": "6ef0b51e51640983a847c1bee6037be01948a4afda6e380e31471cc377a5d58b",
+    "scripts/manage_annotations.py": "085d156044b92b1c6c546d9cbdaff157cc13d618629b58f01db5f96f6fe75d90",
+    "src/cardioguard/annotation_workflow.py": "99928f9ac6f58645c40ed86215a8f1676907a74ecd11f00302b51895d194dfd3"
+  }
+}

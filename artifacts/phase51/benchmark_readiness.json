@@ -1,0 +1,734 @@
+{
+  "actual_ecg_performance_calculated": false,
+  "benchmarks": [
+    {
+      "annotation_limits": [
+        "Disease prevalence or diagnostic accuracy from unlisted labels"
+      ],
+      "id": "A_inventory",
+      "next_action": "Preserve census and resolve binary reference/provenance before performance",
+      "patient_split": "Metadata-disjoint patient folds; waveform duplicate/exposure independence not established",
+      "permitted_metrics": [
+        "annotation listing support/fractions",
+        "unknown label counts",
+        "split intersections",
+        "local file availability"
+      ],
+      "prerequisites": [],
+      "prohibited_claims": [
+        "Clinical validation",
+        "Composite four-track accuracy",
+        "Disease prevalence or diagnostic accuracy from unlisted labels"
+      ],
+      "reference_source": "dataset_annotation",
+      "sample_availability": {
+        "local_100_hz_pairs": 13,
+        "patients": 18869,
+        "records": 21799
+      },
+      "scope": "engineering",
+      "status": "ready_for_engineering_evaluation",
+      "task": "Reference/mapping/availability inventory",
+      "track": "A"
+    },
+    {
+      "annotation_limits": [
+        "Sensitivity/specificity/precision/F1/AUROC/AP/clinical prevalence now"
+      ],
+      "id": "A_AFIB",
+      "next_action": "Do not calculate model performance; independently justify references first",
+      "patient_split": "Source metadata split verified; actual run/exposure unresolved",
+      "permitted_metrics": [
+        "Annotation inventory only"
+      ],
+      "prerequisites": [
+        "Explicit positive/negative reference ascertainment",
+        "Actual checkpoint exposure assurance",
+        "Complete predeclared waveform/score cohort",
+        "Approved validation/operating policy if binary decisions"
+      ],
+      "prohibited_claims": [
+        "Clinical validation",
+        "Composite four-track accuracy",
+        "Sensitivity/specificity/precision/F1/AUROC/AP/clinical prevalence now"
+      ],
+      "reference_source": "dataset_annotation, no independent complete binary reference",
+      "sample_availability": {
+        "clinical_negatives": 0,
+        "listed": 1514,
+        "unlisted_unknown": 20285
+      },
+      "scope": "clinical",
+      "status": "blocked_missing_reference",
+      "task": "atrial_fibrillation discrimination",
+      "track": "A"
+    },
+    {
+      "annotation_limits": [
+        "Sensitivity/specificity/precision/F1/AUROC/AP/clinical prevalence now"
+      ],
+      "id": "A_SBRAD",
+      "next_action": "Do not calculate model performance; independently justify references first",
+      "patient_split": "Source metadata split verified; actual run/exposure unresolved",
+      "permitted_metrics": [
+        "Annotation inventory only"
+      ],
+      "prerequisites": [
+        "Explicit positive/negative reference ascertainment",
+        "Actual checkpoint exposure assurance",
+        "Complete predeclared waveform/score cohort",
+        "Approved validation/operating policy if binary decisions"
+      ],
+      "prohibited_claims": [
+        "Clinical validation",
+        "Composite four-track accuracy",
+        "Sensitivity/specificity/precision/F1/AUROC/AP/clinical prevalence now"
+      ],
+      "reference_source": "dataset_annotation, no independent complete binary reference",
+      "sample_availability": {
+        "clinical_negatives": 0,
+        "listed": 637,
+        "unlisted_unknown": 21162
+      },
+      "scope": "clinical",
+      "status": "blocked_missing_reference",
+      "task": "sinus_bradycardia discrimination",
+      "track": "A"
+    },
+    {
+      "annotation_limits": [
+        "Sensitivity/specificity/precision/F1/AUROC/AP/clinical prevalence now"
+      ],
+      "id": "A_SR",
+      "next_action": "Do not calculate model performance; independently justify references first",
+      "patient_split": "Source metadata split verified; actual run/exposure unresolved",
+      "permitted_metrics": [
+        "Annotation inventory only"
+      ],
+      "prerequisites": [
+        "Explicit positive/negative reference ascertainment",
+        "Actual checkpoint exposure assurance",
+        "Complete predeclared waveform/score cohort",
+        "Approved validation/operating policy if binary decisions"
+      ],
+      "prohibited_claims": [
+        "Clinical validation",
+        "Composite four-track accuracy",
+        "Sensitivity/specificity/precision/F1/AUROC/AP/clinical prevalence now"
+      ],
+      "reference_source": "dataset_annotation, no independent complete binary reference",
+      "sample_availability": {
+        "clinical_negatives": 0,
+        "listed": 16748,
+        "unlisted_unknown": 5051
+      },
+      "scope": "clinical",
+      "status": "blocked_missing_reference",
+      "task": "sinus_rhythm discrimination",
+      "track": "A"
+    },
+    {
+      "annotation_limits": [
+        "Sensitivity/specificity/precision/F1/AUROC/AP/clinical prevalence now"
+      ],
+      "id": "A_STACH",
+      "next_action": "Do not calculate model performance; independently justify references first",
+      "patient_split": "Source metadata split verified; actual run/exposure unresolved",
+      "permitted_metrics": [
+        "Annotation inventory only"
+      ],
+      "prerequisites": [
+        "Explicit positive/negative reference ascertainment",
+        "Actual checkpoint exposure assurance",
+        "Complete predeclared waveform/score cohort",
+        "Approved validation/operating policy if binary decisions"
+      ],
+      "prohibited_claims": [
+        "Clinical validation",
+        "Composite four-track accuracy",
+        "Sensitivity/specificity/precision/F1/AUROC/AP/clinical prevalence now"
+      ],
+      "reference_source": "dataset_annotation, no independent complete binary reference",
+      "sample_availability": {
+        "clinical_negatives": 0,
+        "listed": 826,
+        "unlisted_unknown": 20973
+      },
+      "scope": "clinical",
+      "status": "blocked_missing_reference",
+      "task": "sinus_tachycardia discrimination",
+      "track": "A"
+    },
+    {
+      "annotation_limits": [
+        "Independent unseen test accuracy"
+      ],
+      "id": "A_independent_test",
+      "next_action": "No test performance or threshold choices",
+      "patient_split": "Current patient separation passes, independence unproven",
+      "permitted_metrics": [
+        "Metadata/exposure limitation reporting"
+      ],
+      "prerequisites": [
+        "Checkpoint actual training/exposure provenance",
+        "Appropriate independent references and waveform coverage",
+        "Sealed authorized final analysis"
+      ],
+      "prohibited_claims": [
+        "Clinical validation",
+        "Composite four-track accuracy",
+        "Independent unseen test accuracy"
+      ],
+      "reference_source": "dataset_annotation; actual checkpoint run manifest unavailable",
+      "sample_availability": {
+        "local_100_hz_pairs": 0,
+        "records": 2198,
+        "saved_inference_records": 0
+      },
+      "scope": "clinical",
+      "status": "blocked_provenance",
+      "task": "Independent current fold-10 test",
+      "track": "A"
+    },
+    {
+      "annotation_limits": [
+        "Independent human/clinical NLP gold or generalization"
+      ],
+      "id": "B_historical_synthetic",
+      "next_action": "Preserve baseline; any new tuning needs new development and separately frozen evaluation",
+      "patient_split": "not_applicable: synthetic report IDs are not real patient identities",
+      "permitted_metrics": [
+        "Unchanged Phase 3.3 source/mention P/R and field/error/span metrics"
+      ],
+      "prerequisites": [
+        "Retain historical matching units and denominators"
+      ],
+      "prohibited_claims": [
+        "Clinical validation",
+        "Composite four-track accuracy",
+        "Independent human/clinical NLP gold or generalization"
+      ],
+      "reference_source": "internal synthetic gold",
+      "sample_availability": {
+        "claims": 104,
+        "reports": 72
+      },
+      "scope": "engineering",
+      "status": "ready_for_engineering_evaluation",
+      "task": "Frozen parser engineering baseline",
+      "track": "B"
+    },
+    {
+      "annotation_limits": [
+        "Clinical/parser accuracy from internal authored cases"
+      ],
+      "id": "B_independent_annotation",
+      "next_action": "Obtain separately authorized independent material; do not relabel development as test",
+      "patient_split": "Unavailable until trusted cohort/patient identity exists",
+      "permitted_metrics": [
+        "Reference-gap reporting"
+      ],
+      "prerequisites": [
+        "Independent annotation/adjudication",
+        "Frozen gold before new predictions",
+        "Template/patient grouping"
+      ],
+      "prohibited_claims": [
+        "Clinical validation",
+        "Composite four-track accuracy",
+        "Clinical/parser accuracy from internal authored cases"
+      ],
+      "reference_source": "unavailable",
+      "sample_availability": {
+        "independently_annotated_reports": 0
+      },
+      "scope": "clinical",
+      "status": "blocked_independent_annotation",
+      "task": "Independent report-language evaluation",
+      "track": "B"
+    },
+    {
+      "annotation_limits": [
+        "Diagnostic or verification accuracy"
+      ],
+      "id": "C_engineering",
+      "next_action": "Design versioned engineering cases only; retain all blockers",
+      "patient_split": "not_applicable: no actual report/ECG pairing established",
+      "permitted_metrics": [
+        "Source binding acceptance/rejection",
+        "Exact mapping/polarity preservation",
+        "Unknown/abstention/review handling",
+        "Replay and explanation traceability"
+      ],
+      "prerequisites": [],
+      "prohibited_claims": [
+        "Clinical validation",
+        "Composite four-track accuracy",
+        "Diagnostic or verification accuracy"
+      ],
+      "reference_source": "synthetic specification and caller assertions",
+      "sample_availability": {
+        "phase42_cases": 35,
+        "phase43_cases": 44
+      },
+      "scope": "engineering",
+      "status": "ready_for_engineering_evaluation",
+      "task": "Association/mapping/comparison invariants",
+      "track": "C"
+    },
+    {
+      "annotation_limits": [
+        "Clinical verification confusion matrix under all-abstaining policy"
+      ],
+      "id": "C_clinical_verification",
+      "next_action": "Do not manufacture verdicts or ground truth",
+      "patient_split": "Unavailable/unverified real pairing",
+      "permitted_metrics": [
+        "Abstention coverage as an engineering state"
+      ],
+      "prerequisites": [
+        "Authenticated report/acquisition pairing",
+        "Independent adjudication and justified eligible policy"
+      ],
+      "prohibited_claims": [
+        "Clinical validation",
+        "Composite four-track accuracy",
+        "Clinical verification confusion matrix under all-abstaining policy"
+      ],
+      "reference_source": "unavailable independent pairing/reference",
+      "sample_availability": {
+        "clinical_verdicts": 0
+      },
+      "scope": "clinical",
+      "status": "not_applicable",
+      "task": "Clinical supported/contradicted decisions",
+      "track": "C"
+    },
+    {
+      "annotation_limits": [
+        "Clinical correctness or model generalization"
+      ],
+      "id": "D_pipeline",
+      "next_action": "Use explicit frozen expected subsets/denominators; do not score a composite",
+      "patient_split": "not_applicable: fictional identity assertions",
+      "permitted_metrics": [
+        "Valid-input completion",
+        "Invalid-input rejection",
+        "Separate corrupted-output/runtime failure attribution",
+        "No final output on failure",
+        "Determinism/immutability/blocker preservation"
+      ],
+      "prerequisites": [],
+      "prohibited_claims": [
+        "Clinical validation",
+        "Composite four-track accuracy",
+        "Clinical correctness or model generalization"
+      ],
+      "reference_source": "fictional requests and explicit fault expectations",
+      "sample_availability": {
+        "corrupted_output": 5,
+        "injected_execution_error": 1,
+        "invalid_input": 18,
+        "valid": 36
+      },
+      "scope": "engineering",
+      "status": "ready_for_engineering_evaluation",
+      "task": "Orchestration execution/failure consistency",
+      "track": "D"
+    }
+  ],
+  "clinical_diagnostic_evaluation_ready": false,
+  "composite_metric": null,
+  "historical_baselines": {
+    "phase31": {
+      "reports": 60,
+      "role": "internally authored development, no independent human annotation established"
+    },
+    "phase32": {
+      "claims": 93,
+      "extraction": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "precision": {
+          "correct": 93,
+          "total": 93,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 93,
+          "total": 93,
+          "value": 1.0
+        },
+        "true_positive": 93
+      },
+      "reports": 80,
+      "role": "specification-driven development"
+    },
+    "phase33": {
+      "claims": 104,
+      "reports": 72,
+      "role": "internal prediction-blinded, not design-blinded or independently annotated",
+      "versions": {
+        "1.1": {
+          "extraction": {
+            "false_negative": 27,
+            "false_positive": 43,
+            "precision": {
+              "correct": 77,
+              "total": 120,
+              "value": 0.6416666666666667
+            },
+            "recall": {
+              "correct": 77,
+              "total": 104,
+              "value": 0.7403846153846154
+            },
+            "true_positive": 77
+          },
+          "field_agreement": {
+            "certainty": {
+              "correct": 63,
+              "total": 147,
+              "value": 0.42857142857142855
+            },
+            "finding": {
+              "correct": 72,
+              "total": 147,
+              "value": 0.4897959183673469
+            },
+            "location": {
+              "correct": 74,
+              "total": 147,
+              "value": 0.5034013605442177
+            },
+            "normalization_status": {
+              "correct": 59,
+              "total": 147,
+              "value": 0.4013605442176871
+            },
+            "polarity": {
+              "correct": 63,
+              "total": 147,
+              "value": 0.42857142857142855
+            },
+            "rate_or_qualifier": {
+              "correct": 73,
+              "total": 147,
+              "value": 0.4965986394557823
+            },
+            "severity": {
+              "correct": 77,
+              "total": 147,
+              "value": 0.5238095238095238
+            }
+          },
+          "mention_metrics": null,
+          "primary_error_counts": {
+            "attribute_attachment_error": 7,
+            "certainty_error": 14,
+            "finding_normalization_error": 5,
+            "negation_scope_error": 14,
+            "segmentation_error": 70,
+            "unsupported_language_limitation": 18
+          }
+        },
+        "1.2": {
+          "extraction": {
+            "false_negative": 23,
+            "false_positive": 38,
+            "precision": {
+              "correct": 81,
+              "total": 119,
+              "value": 0.680672268907563
+            },
+            "recall": {
+              "correct": 81,
+              "total": 104,
+              "value": 0.7788461538461539
+            },
+            "true_positive": 81
+          },
+          "field_agreement": {
+            "certainty": {
+              "correct": 69,
+              "total": 142,
+              "value": 0.4859154929577465
+            },
+            "finding": {
+              "correct": 78,
+              "total": 142,
+              "value": 0.5492957746478874
+            },
+            "location": {
+              "correct": 78,
+              "total": 142,
+              "value": 0.5492957746478874
+            },
+            "normalization_status": {
+              "correct": 76,
+              "total": 142,
+              "value": 0.5352112676056338
+            },
+            "polarity": {
+              "correct": 69,
+              "total": 142,
+              "value": 0.4859154929577465
+            },
+            "rate_or_qualifier": {
+              "correct": 80,
+              "total": 142,
+              "value": 0.5633802816901409
+            },
+            "severity": {
+              "correct": 81,
+              "total": 142,
+              "value": 0.5704225352112676
+            },
+            "temporal_context": {
+              "correct": 75,
+              "total": 142,
+              "value": 0.528169014084507
+            }
+          },
+          "mention_metrics": {
+            "false_negative": 6,
+            "false_positive": 21,
+            "precision": {
+              "correct": 98,
+              "total": 119,
+              "value": 0.8235294117647058
+            },
+            "recall": {
+              "correct": 98,
+              "total": 104,
+              "value": 0.9423076923076923
+            },
+            "true_positive": 98
+          },
+          "primary_error_counts": {
+            "attribute_attachment_error": 4,
+            "certainty_error": 12,
+            "finding_normalization_error": 3,
+            "negation_scope_error": 12,
+            "segmentation_error": 61,
+            "temporal_context_error": 6,
+            "unsupported_language_limitation": 5
+          }
+        }
+      }
+    },
+    "phase42": {
+      "accepted": 30,
+      "cases": 35,
+      "reference": "synthetic specification/caller assertions, not real pairings"
+    },
+    "phase43": {
+      "accepted_records": 32,
+      "automatic_clinical_comparisons": 0,
+      "cases": 44,
+      "claims": 42,
+      "claims_requiring_review": 42,
+      "clinical_validation": false,
+      "deterministic": true,
+      "model_execution": false,
+      "no_claim_records": 1,
+      "outcome_counts": {
+        "candidate_evidence_observed": 33,
+        "candidate_evidence_unavailable": 3,
+        "comparison_ineligible": 42,
+        "indeterminate": 42,
+        "review_required": 42,
+        "unsupported_claim": 6
+      },
+      "rejected": 12,
+      "source_payloads_unchanged": true
+    },
+    "phase44": {
+      "automatic_clinical_comparisons": 0,
+      "cases": 60,
+      "claims": 49,
+      "clinical_validation": false,
+      "completed_abstaining": 36,
+      "deterministic": true,
+      "execution_errors": 1,
+      "indeterminate_claims": 49,
+      "model_execution": false,
+      "outcome_counts": {
+        "candidate_evidence_observed": 40,
+        "candidate_evidence_unavailable": 3,
+        "comparison_ineligible": 49,
+        "indeterminate": 49,
+        "review_required": 49,
+        "unsupported_claim": 6
+      },
+      "rejected": 23,
+      "review_required_claims": 49,
+      "source_inputs_unchanged": true,
+      "stage_status_counts": {
+        "comparison": {
+          "abstained": 36,
+          "completed": 3,
+          "not_executed": 21
+        },
+        "comparison_validation": {
+          "completed": 36,
+          "not_executed": 21,
+          "rejected": 3
+        },
+        "evidence_validation": {
+          "completed": 52,
+          "not_executed": 3,
+          "rejected": 4,
+          "unavailable": 1
+        },
+        "finalization": {
+          "completed": 36,
+          "not_executed": 24
+        },
+        "input_loading": {
+          "completed": 60
+        },
+        "input_selection": {
+          "completed": 57,
+          "rejected": 3
+        },
+        "integration": {
+          "completed": 41,
+          "not_executed": 13,
+          "rejected": 6
+        },
+        "integration_validation": {
+          "completed": 39,
+          "not_executed": 19,
+          "rejected": 2
+        },
+        "report_parsing": {
+          "completed": 4,
+          "not_executed": 54,
+          "rejected": 1,
+          "unavailable": 1
+        },
+        "report_validation": {
+          "completed": 51,
+          "not_executed": 5,
+          "rejected": 3,
+          "unavailable": 1
+        }
+      }
+    },
+    "phase44_expected_subsets": {
+      "corrupted_output": 5,
+      "injected_execution_error": 1,
+      "invalid_input": 18,
+      "valid": 36
+    }
+  },
+  "historical_phase_products": {
+    "phase41": {
+      "products_sha256": {
+        "adapted_saved_evidence.json": "7c08bb01dda783c38bfd4f51be244df0145836135b3de91c820fd2c171cceb21",
+        "ecg_evidence.schema.json": "53c629083fb79ce172c6ba1f8f4e9c0f6053eb5617782f070f70f54343aa3873",
+        "evidence_source_audit.json": "beaf648e0dc516fbca148b3083477a51e252975034dde7e382e91541b531dad0",
+        "synthetic_examples.json": "a251686393eeeb2a646e5f864bfbf1e4a673f6322ed3f9b1acb28888bfd283b0"
+      }
+    },
+    "phase42": {
+      "products_sha256": {
+        "integration.schema.json": "94069997686ae7f5c8e38698f53939cb203d6a96f23562e23cc77e69ef5a174a",
+        "integration_results.json": "178d1c2b43ed69ceadd9ffd743cbc55d8a59188b3cd4a605d02a725bed879e36",
+        "synthetic_integration_examples.json": "46eba7a0395dcbaa53fc7352ef8f073186626b30365100bbd744d9b0132630b0"
+      }
+    },
+    "phase43": {
+      "products_sha256": {
+        "comparison.schema.json": "032d53c1e4c2737d366c2c224017661a87b64de1e914b5518ee30e28b2bbdb60",
+        "comparison_results.json": "676d8e5d19b5c3db2468338de1d7d7a050c0aab4bbcc93021360bf96857bcf1e",
+        "synthetic_comparison_examples.json": "e50cc4c88a1a21beebea71a61b411d49205c07a2621d550590473f8daaced4c8"
+      }
+    },
+    "phase44": {
+      "products_sha256": {
+        "cli_inputs/ecg_evidence.json": "82ac4fccdf5e8fe78cb8121267de13201c42a396644033d25adb937de4dc9d8b",
+        "cli_inputs/raw_association.json": "e2978f1236829575f20d2d10c9d48632f004182514905cb167a8aa71febf9852",
+        "cli_inputs/report.txt": "cbbfa737ac6c820c9d8e25bdd4d13d9dbd9aeb185447c5390f2919a3a36e6ccd",
+        "cli_inputs/report_claims.json": "6144f7fa0287adde7806b10748f2fd04053f575cf711d930f3d9a7eebd95097a",
+        "cli_inputs/structured_association.json": "f62a3decd2172a4fc8c33978959e77e03b6bc1310e25d2eafeaef85c3a49a3c0",
+        "pipeline.schema.json": "c752ca07ad0f2c5e96e49844567b371cb0adfc56716f85859ec5ac96fa06f369",
+        "pipeline_results.json": "66f2f1346ec8a0eacc8be689c4d5874d1f48339b1374a4909e485bbf03411bb0",
+        "synthetic_pipeline_examples.json": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79"
+      }
+    }
+  },
+  "phase": "5.1",
+  "protocol_sha256": "8b8f1ac9aec8f3cf524a5a40f497338ecc1836d72ac2cfa62ace63a23d22c59d",
+  "protocol_version": "phase51-four-track-1.0",
+  "reference_kinds": {
+    "caller_assertion": "Explicit synthetic/unverified associations, not authenticated pairing",
+    "dataset_annotation": "PTB-XL code membership, not exhaustive clinical truth",
+    "independent_reference": "Not available for current clinical evaluation",
+    "internally_authored_development": "Phase 3.1/3.2; no separate human annotation established",
+    "model_output": "Saved predictions, never ground-truth reference",
+    "synthetic_gold": "Internally specified/frozen, not independent clinical gold",
+    "unavailable": "Clinical negatives, independent NLP/paired references, actual-run proof missing"
+  },
+  "source_sha256": {
+    "artifacts/phase32/annotated_reports.json": "039428c3a4955f49a6812b0c47e7b9ec54d02a3f6f9aafd5334de14f31ed46a8",
+    "artifacts/phase32/evaluation_results.json": "e9e4327d93fdfbc9dc71606f9ff9617ec4f2b85f80e263fd24d5ffc5632209f6",
+    "artifacts/phase33/annotated_reports.json": "f100b303fd539db12b66e42602d9aa8a2e6987d08dcce2da752f0dc275a35869",
+    "artifacts/phase33/evaluation_results.json": "5efc9ee4d5d79e37eed3b45706df075a15f33a16a034803dd1a92a17c4a2c075",
+    "artifacts/phase41/adapted_saved_evidence.json": "7c08bb01dda783c38bfd4f51be244df0145836135b3de91c820fd2c171cceb21",
+    "artifacts/phase41/ecg_evidence.schema.json": "53c629083fb79ce172c6ba1f8f4e9c0f6053eb5617782f070f70f54343aa3873",
+    "artifacts/phase41/evidence_source_audit.json": "beaf648e0dc516fbca148b3083477a51e252975034dde7e382e91541b531dad0",
+    "artifacts/phase41/phase41_summary.json": "88d47b48a20eb19a2b2a190e9b2aaf4deec9a99d60902af91b0a24ff86f5bc13",
+    "artifacts/phase41/synthetic_examples.json": "a251686393eeeb2a646e5f864bfbf1e4a673f6322ed3f9b1acb28888bfd283b0",
+    "artifacts/phase42/integration.schema.json": "94069997686ae7f5c8e38698f53939cb203d6a96f23562e23cc77e69ef5a174a",
+    "artifacts/phase42/integration_results.json": "178d1c2b43ed69ceadd9ffd743cbc55d8a59188b3cd4a605d02a725bed879e36",
+    "artifacts/phase42/phase42_summary.json": "7737b078931caa6a4337766e28bbcb187941ad216c52506d676b92f92a1e8d96",
+    "artifacts/phase42/synthetic_integration_examples.json": "46eba7a0395dcbaa53fc7352ef8f073186626b30365100bbd744d9b0132630b0",
+    "artifacts/phase43/comparison.schema.json": "032d53c1e4c2737d366c2c224017661a87b64de1e914b5518ee30e28b2bbdb60",
+    "artifacts/phase43/comparison_results.json": "676d8e5d19b5c3db2468338de1d7d7a050c0aab4bbcc93021360bf96857bcf1e",
+    "artifacts/phase43/phase43_summary.json": "919008fbd83ec50e554ee2a48d9fd122b698d1f4b3ea429210e775b66afd304e",
+    "artifacts/phase43/synthetic_comparison_examples.json": "e50cc4c88a1a21beebea71a61b411d49205c07a2621d550590473f8daaced4c8",
+    "artifacts/phase44/cli_inputs/ecg_evidence.json": "82ac4fccdf5e8fe78cb8121267de13201c42a396644033d25adb937de4dc9d8b",
+    "artifacts/phase44/cli_inputs/raw_association.json": "e2978f1236829575f20d2d10c9d48632f004182514905cb167a8aa71febf9852",
+    "artifacts/phase44/cli_inputs/report.txt": "cbbfa737ac6c820c9d8e25bdd4d13d9dbd9aeb185447c5390f2919a3a36e6ccd",
+    "artifacts/phase44/cli_inputs/report_claims.json": "6144f7fa0287adde7806b10748f2fd04053f575cf711d930f3d9a7eebd95097a",
+    "artifacts/phase44/cli_inputs/structured_association.json": "f62a3decd2172a4fc8c33978959e77e03b6bc1310e25d2eafeaef85c3a49a3c0",
+    "artifacts/phase44/phase44_summary.json": "5025e51e57b01c27b31b114c97c2e8a4e0295768ad2c3d1e455b7c742fd0ab90",
+    "artifacts/phase44/pipeline.schema.json": "c752ca07ad0f2c5e96e49844567b371cb0adfc56716f85859ec5ac96fa06f369",
+    "artifacts/phase44/pipeline_results.json": "66f2f1346ec8a0eacc8be689c4d5874d1f48339b1374a4909e485bbf03411bb0",
+    "artifacts/phase44/synthetic_pipeline_examples.json": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79",
+    "artifacts/ptbxl_exp0_audit/original_source/code/models/basic_conv1d.py": "1d5ca4466be036bf97c593c7ce3c9db62dfe05b637ba59bd61d57c72f312cd7d",
+    "artifacts/ptbxl_exp0_audit/original_source/code/models/xresnet1d.py": "74d2969f51070deddb281d77f04a8c0ba5075faffbf89e77bbb385333594a2a1",
+    "artifacts/ptbxl_exp0_audit/output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth": "ca52f8c81308d9fb07ccbfca2a0f53db9007e8fb5c5de3c28b382d05d6c087cb",
+    "artifacts/ptbxl_exp0_audit/recovery_sources/original_mlb.pkl": "d7d209e072c4c09500a53f6d86b7671f73fc3a11a639153dec7bfefd3037a25b",
+    "artifacts/ptbxl_exp0_audit/recovery_sources/original_standard_scaler.pkl": "3c5273f9b2375fcb8605382219b9f8b823d2cbb22334dccc6d3bc870b7f9173d",
+    "artifacts/ptbxl_exp0_runtime/phase24_metadata/ptbxl_database.csv": "cd9bf4e6445c5e022605857c4d6f90c90ff0e62df847da52efaebe94de786156",
+    "artifacts/ptbxl_exp0_runtime/phase24_records/8.json": "411c087fa8416db9af28cc473c9b16616fb7487ae7e3abe839451363b6773645",
+    "artifacts/ptbxl_exp0_runtime/phase25_records/11079.json": "110638cbc1b05f7b3efd80796cb6fbd73908b2ab26660cff189817bd2ed38e9d",
+    "artifacts/ptbxl_exp0_runtime/phase25_records/13041.json": "bf70cf4a4e78ba338c1f2046fb5a61871319bd64d3a189c880e60c0a8574862b",
+    "artifacts/ptbxl_exp0_runtime/phase25_records/16116.json": "70e84699e601ada74b6b619d18e4cd8ee8987d4af45e2f06ff79ce1eb05718d2",
+    "artifacts/ptbxl_exp0_runtime/phase25_records/21388.json": "02112c6b4748caadd882a5abbfa031e3eede34407249031d2d99858ce5e4c722",
+    "artifacts/ptbxl_exp0_runtime/phase25_records/3273.json": "2739058feacb9c0398f65473a094c3f67071202146f89a3dd83945e58d039bfd",
+    "artifacts/ptbxl_exp0_runtime/phase25_records/3401.json": "fa03cf496cb4b4d2a1972e690b75ad1d56caa4150284ca50a3f898a1064a5ad7",
+    "artifacts/ptbxl_exp0_runtime/phase25_records/6233.json": "e19e748adf4c70a21a98f4eee9de0e4b3f43f8361436a52536d6e7436dfd029b",
+    "artifacts/ptbxl_exp0_runtime/phase25_records/7045.json": "632d942468874308c80e097676836d9fc5bc098c3efbbe6e776224c7fbd12a1d",
+    "artifacts/ptbxl_exp0_runtime/phase25_records/8.json": "411c087fa8416db9af28cc473c9b16616fb7487ae7e3abe839451363b6773645",
+    "artifacts/ptbxl_exp0_runtime/phase25_records/8251.json": "9c64587fc146d8752437f19131af4b90be69ccb7e014d8d87f008d9dd83e5d84",
+    "artifacts/ptbxl_exp0_runtime/phase25_reference_parity.json": "842d8c5c61318639aae2f357b2940f641e9b813979484fb1b1e4a7daaaeb19c7",
+    "artifacts/ptbxl_exp0_runtime/single_record_inference.json": "01506ea4bdb0a8e2f73d4145b751d6c6d4f9d07d0c462d1d655eeabbf31ada6b",
+    "configs/exp0/selected_bundle.json": "54a1398bcda3d6f27e90a945dcf7eaded299a2c7cec7814a38cf24610b52b3c3",
+    "data/raw/ptb-xl/ptbxl_database.csv": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+    "data/raw/ptb-xl/scp_statements.csv": "ad05b0b1fcae83bb1230755ad9cfc7c96f303feddc08a4a9ad5bdc9ca63bac8f",
+    "data/reports/closure_audit.json": "563dc0772723ebc57f1db8516fc8c0c4d8adab804891a7da23d7cbcf50d48425",
+    "src/cardioguard/advanced_parser.py": "9973658da7511d4c5c2621f0ca8d4db284da12f7c7e98b3b217ab517466942d9",
+    "src/cardioguard/report_parser.py": "7f1c7b784e9ecba64b734259a8bdcc4c6fcbcb7d840c516b83d4a4993b946634",
+    "tests/fixtures/phase31_synthetic_reports.json": "2a863cf9f5d3b6edc0d680f8ab3d371d936884a25006640ffa3f57010a296efd"
+  },
+  "track_status": {
+    "A": "partially_ready",
+    "B": "partially_ready",
+    "C": "ready_for_engineering_evaluation",
+    "D": "ready_for_engineering_evaluation"
+  }
+}

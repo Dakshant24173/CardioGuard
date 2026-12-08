@@ -1,0 +1,1045 @@
+{
+  "actual_ambiguous_target_mappings": 0,
+  "actual_ecg_performance_calculated": false,
+  "all_missing_target_labels_remain_unknown": true,
+  "available_patient_identifier": "patient_id",
+  "available_record_identifier": "ecg_id",
+  "catalog_sha256": "ad05b0b1fcae83bb1230755ad9cfc7c96f303feddc08a4a9ad5bdc9ca63bac8f",
+  "clinical_ground_truth_established": false,
+  "co_listed_targets": {
+    "AFIB__SBRAD": 0,
+    "AFIB__SR": 0,
+    "AFIB__STACH": 0,
+    "SBRAD__SR": 0,
+    "SBRAD__STACH": 0,
+    "SR__STACH": 0
+  },
+  "dataset_version": "1.0.3",
+  "mappings": [
+    {
+      "canonical_finding": "atrial_fibrillation",
+      "dataset_listed_recordings": 1514,
+      "dataset_listed_unique_patients": 1245,
+      "independently_verified_clinical_negatives": 0,
+      "likelihood_counts": {
+        "0.0": 1466,
+        "100.0": 48
+      },
+      "listed_by_partition": {
+        "test": 152,
+        "train": 1211,
+        "validation": 151
+      },
+      "listing_fraction": {
+        "denominator": 21799,
+        "meaning": "Dataset annotation listing fraction, not clinical prevalence",
+        "numerator": 1514,
+        "value": 0.0694527271893206
+      },
+      "model_class_index": 4,
+      "not_listed_clinical_unknown": 20285,
+      "reason": "Exact dataset vocabulary correspondence only; clinical truth/currentness/severity/localization are not established",
+      "source_description": "atrial fibrillation",
+      "source_rhythm_flag": "1.0",
+      "source_scp_code": "AFIB",
+      "status": "exact_term_mapping",
+      "unsupported_assumptions": [
+        "No absent-label clinical negative",
+        "No likelihood/100 clinical confidence",
+        "No current episode/duration/severity/localization inference",
+        "No broad normal ECG or generic-rate equivalence"
+      ],
+      "usable": true
+    },
+    {
+      "canonical_finding": "sinus_bradycardia",
+      "dataset_listed_recordings": 637,
+      "dataset_listed_unique_patients": 616,
+      "independently_verified_clinical_negatives": 0,
+      "likelihood_counts": {
+        "0.0": 637
+      },
+      "listed_by_partition": {
+        "test": 64,
+        "train": 509,
+        "validation": 64
+      },
+      "listing_fraction": {
+        "denominator": 21799,
+        "meaning": "Dataset annotation listing fraction, not clinical prevalence",
+        "numerator": 637,
+        "value": 0.02922152392311574
+      },
+      "model_class_index": 59,
+      "not_listed_clinical_unknown": 21162,
+      "reason": "Exact dataset vocabulary correspondence only; clinical truth/currentness/severity/localization are not established",
+      "source_description": "sinus bradycardia",
+      "source_rhythm_flag": "1.0",
+      "source_scp_code": "SBRAD",
+      "status": "exact_term_mapping",
+      "unsupported_assumptions": [
+        "No absent-label clinical negative",
+        "No likelihood/100 clinical confidence",
+        "No current episode/duration/severity/localization inference",
+        "No broad normal ECG or generic-rate equivalence"
+      ],
+      "usable": true
+    },
+    {
+      "canonical_finding": "sinus_rhythm",
+      "dataset_listed_recordings": 16748,
+      "dataset_listed_unique_patients": 15035,
+      "independently_verified_clinical_negatives": 0,
+      "likelihood_counts": {
+        "0.0": 16748
+      },
+      "listed_by_partition": {
+        "test": 1674,
+        "train": 13404,
+        "validation": 1670
+      },
+      "listing_fraction": {
+        "denominator": 21799,
+        "meaning": "Dataset annotation listing fraction, not clinical prevalence",
+        "numerator": 16748,
+        "value": 0.7682921234919033
+      },
+      "model_class_index": 61,
+      "not_listed_clinical_unknown": 5051,
+      "reason": "Exact dataset vocabulary correspondence only; clinical truth/currentness/severity/localization are not established",
+      "source_description": "sinus rhythm",
+      "source_rhythm_flag": "1.0",
+      "source_scp_code": "SR",
+      "status": "exact_term_mapping",
+      "unsupported_assumptions": [
+        "No absent-label clinical negative",
+        "No likelihood/100 clinical confidence",
+        "No current episode/duration/severity/localization inference",
+        "No broad normal ECG or generic-rate equivalence"
+      ],
+      "usable": true
+    },
+    {
+      "canonical_finding": "sinus_tachycardia",
+      "dataset_listed_recordings": 826,
+      "dataset_listed_unique_patients": 782,
+      "independently_verified_clinical_negatives": 0,
+      "likelihood_counts": {
+        "0.0": 822,
+        "100.0": 1,
+        "50.0": 2,
+        "80.0": 1
+      },
+      "listed_by_partition": {
+        "test": 82,
+        "train": 661,
+        "validation": 83
+      },
+      "listing_fraction": {
+        "denominator": 21799,
+        "meaning": "Dataset annotation listing fraction, not clinical prevalence",
+        "numerator": 826,
+        "value": 0.03789164640579843
+      },
+      "model_class_index": 62,
+      "not_listed_clinical_unknown": 20973,
+      "reason": "Exact dataset vocabulary correspondence only; clinical truth/currentness/severity/localization are not established",
+      "source_description": "sinus tachycardia",
+      "source_rhythm_flag": "1.0",
+      "source_scp_code": "STACH",
+      "status": "exact_term_mapping",
+      "unsupported_assumptions": [
+        "No absent-label clinical negative",
+        "No likelihood/100 clinical confidence",
+        "No current episode/duration/severity/localization inference",
+        "No broad normal ECG or generic-rate equivalence"
+      ],
+      "usable": true
+    }
+  ],
+  "metadata_sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+  "observed_scp_codes": [
+    "1AVB",
+    "2AVB",
+    "3AVB",
+    "ABQRS",
+    "AFIB",
+    "AFLT",
+    "ALMI",
+    "AMI",
+    "ANEUR",
+    "ASMI",
+    "BIGU",
+    "CLBBB",
+    "CRBBB",
+    "DIG",
+    "EL",
+    "HVOLT",
+    "ILBBB",
+    "ILMI",
+    "IMI",
+    "INJAL",
+    "INJAS",
+    "INJIL",
+    "INJIN",
+    "INJLA",
+    "INVT",
+    "IPLMI",
+    "IPMI",
+    "IRBBB",
+    "ISCAL",
+    "ISCAN",
+    "ISCAS",
+    "ISCIL",
+    "ISCIN",
+    "ISCLA",
+    "ISC_",
+    "IVCD",
+    "LAFB",
+    "LAO/LAE",
+    "LMI",
+    "LNGQT",
+    "LOWT",
+    "LPFB",
+    "LPR",
+    "LVH",
+    "LVOLT",
+    "NDT",
+    "NORM",
+    "NST_",
+    "NT_",
+    "PAC",
+    "PACE",
+    "PMI",
+    "PRC(S)",
+    "PSVT",
+    "PVC",
+    "QWAVE",
+    "RAO/RAE",
+    "RVH",
+    "SARRH",
+    "SBRAD",
+    "SEHYP",
+    "SR",
+    "STACH",
+    "STD_",
+    "STE_",
+    "SVARR",
+    "SVTAC",
+    "TAB_",
+    "TRIGU",
+    "VCLVH",
+    "WPW"
+  ],
+  "phase": "5.1",
+  "recording_dates": {
+    "nonempty": 21799,
+    "timezone_or_acquisition_clock_assurance_established": false
+  },
+  "records": 21799,
+  "scp_catalog": [
+    {
+      "code": "1AVB",
+      "description": "first degree AV block",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "2AVB",
+      "description": "second degree AV block",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "3AVB",
+      "description": "third degree AV block",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "ABQRS",
+      "description": "abnormal QRS",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "AFIB",
+      "description": "atrial fibrillation",
+      "diagnostic": null,
+      "form": null,
+      "rhythm": "1.0"
+    },
+    {
+      "code": "AFLT",
+      "description": "atrial flutter",
+      "diagnostic": null,
+      "form": null,
+      "rhythm": "1.0"
+    },
+    {
+      "code": "ALMI",
+      "description": "anterolateral myocardial infarction",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "AMI",
+      "description": "anterior myocardial infarction",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "ANEUR",
+      "description": "ST-T changes compatible with ventricular aneurysm",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "ASMI",
+      "description": "anteroseptal myocardial infarction",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "BIGU",
+      "description": "bigeminal pattern (unknown origin, SV or Ventricular)",
+      "diagnostic": null,
+      "form": null,
+      "rhythm": "1.0"
+    },
+    {
+      "code": "CLBBB",
+      "description": "complete left bundle branch block",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "CRBBB",
+      "description": "complete right bundle branch block",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "DIG",
+      "description": "digitalis-effect",
+      "diagnostic": "1.0",
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "EL",
+      "description": "electrolytic disturbance or drug (former EDIS)",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "HVOLT",
+      "description": "high QRS voltage",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "ILBBB",
+      "description": "incomplete left bundle branch block",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "ILMI",
+      "description": "inferolateral myocardial infarction",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "IMI",
+      "description": "inferior myocardial infarction",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "INJAL",
+      "description": "subendocardial injury in anterolateral leads",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "INJAS",
+      "description": "subendocardial injury in anteroseptal leads",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "INJIL",
+      "description": "subendocardial injury in inferolateral leads",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "INJIN",
+      "description": "subendocardial injury in inferior leads",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "INJLA",
+      "description": "subendocardial injury in lateral leads",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "INVT",
+      "description": "inverted T-waves",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "IPLMI",
+      "description": "inferoposterolateral myocardial infarction",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "IPMI",
+      "description": "inferoposterior myocardial infarction",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "IRBBB",
+      "description": "incomplete right bundle branch block",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "ISCAL",
+      "description": "ischemic in anterolateral leads",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "ISCAN",
+      "description": "ischemic in anterior leads",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "ISCAS",
+      "description": "ischemic in anteroseptal leads",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "ISCIL",
+      "description": "ischemic in inferolateral leads",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "ISCIN",
+      "description": "ischemic in inferior leads",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "ISCLA",
+      "description": "ischemic in lateral leads",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "ISC_",
+      "description": "non-specific ischemic",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "IVCD",
+      "description": "non-specific intraventricular conduction disturbance (block)",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "LAFB",
+      "description": "left anterior fascicular block",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "LAO/LAE",
+      "description": "left atrial overload/enlargement",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "LMI",
+      "description": "lateral myocardial infarction",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "LNGQT",
+      "description": "long QT-interval",
+      "diagnostic": "1.0",
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "LOWT",
+      "description": "low amplitude T-waves",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "LPFB",
+      "description": "left posterior fascicular block",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "LPR",
+      "description": "prolonged PR interval",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "LVH",
+      "description": "left ventricular hypertrophy",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "LVOLT",
+      "description": "low QRS voltages in the frontal and horizontal leads",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "NDT",
+      "description": "non-diagnostic T abnormalities",
+      "diagnostic": "1.0",
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "NORM",
+      "description": "normal ECG",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "NST_",
+      "description": "non-specific ST changes",
+      "diagnostic": "1.0",
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "NT_",
+      "description": "non-specific T-wave changes",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "PAC",
+      "description": "atrial premature complex",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "PACE",
+      "description": "normal functioning artificial pacemaker",
+      "diagnostic": null,
+      "form": null,
+      "rhythm": "1.0"
+    },
+    {
+      "code": "PMI",
+      "description": "posterior myocardial infarction",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "PRC(S)",
+      "description": "premature complex(es)",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "PSVT",
+      "description": "paroxysmal supraventricular tachycardia",
+      "diagnostic": null,
+      "form": null,
+      "rhythm": "1.0"
+    },
+    {
+      "code": "PVC",
+      "description": "ventricular premature complex",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "QWAVE",
+      "description": "Q waves present",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "RAO/RAE",
+      "description": "right atrial overload/enlargement",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "RVH",
+      "description": "right ventricular hypertrophy",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "SARRH",
+      "description": "sinus arrhythmia",
+      "diagnostic": null,
+      "form": null,
+      "rhythm": "1.0"
+    },
+    {
+      "code": "SBRAD",
+      "description": "sinus bradycardia",
+      "diagnostic": null,
+      "form": null,
+      "rhythm": "1.0"
+    },
+    {
+      "code": "SEHYP",
+      "description": "septal hypertrophy",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    },
+    {
+      "code": "SR",
+      "description": "sinus rhythm",
+      "diagnostic": null,
+      "form": null,
+      "rhythm": "1.0"
+    },
+    {
+      "code": "STACH",
+      "description": "sinus tachycardia",
+      "diagnostic": null,
+      "form": null,
+      "rhythm": "1.0"
+    },
+    {
+      "code": "STD_",
+      "description": "non-specific ST depression",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "STE_",
+      "description": "non-specific ST elevation",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "SVARR",
+      "description": "supraventricular arrhythmia",
+      "diagnostic": null,
+      "form": null,
+      "rhythm": "1.0"
+    },
+    {
+      "code": "SVTAC",
+      "description": "supraventricular tachycardia",
+      "diagnostic": null,
+      "form": null,
+      "rhythm": "1.0"
+    },
+    {
+      "code": "TAB_",
+      "description": "T-wave abnormality",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "TRIGU",
+      "description": "trigeminal pattern (unknown origin, SV or Ventricular)",
+      "diagnostic": null,
+      "form": null,
+      "rhythm": "1.0"
+    },
+    {
+      "code": "VCLVH",
+      "description": "voltage criteria (QRS) for left ventricular hypertrophy",
+      "diagnostic": null,
+      "form": "1.0",
+      "rhythm": null
+    },
+    {
+      "code": "WPW",
+      "description": "Wolf-Parkinson-White syndrome",
+      "diagnostic": "1.0",
+      "form": null,
+      "rhythm": null
+    }
+  ],
+  "unique_patients": 18869,
+  "unsupported_mapping_requests": [
+    {
+      "reason": "No exact approved source-code/canonical mapping; no synonym or broad-category substitution",
+      "requested_canonical": "sinus_rhythm",
+      "source_description": "normal ECG",
+      "source_scp_code": "NORM",
+      "status": "unsupported",
+      "usable": false
+    },
+    {
+      "reason": "No exact approved source-code/canonical mapping; no synonym or broad-category substitution",
+      "requested_canonical": "atrial_fibrillation",
+      "source_description": "atrial flutter",
+      "source_scp_code": "AFLT",
+      "status": "unsupported",
+      "usable": false
+    },
+    {
+      "reason": "No exact approved source-code/canonical mapping; no synonym or broad-category substitution",
+      "requested_canonical": "sinus_rhythm",
+      "source_description": "sinus arrhythmia",
+      "source_scp_code": "SARRH",
+      "status": "unsupported",
+      "usable": false
+    },
+    {
+      "reason": "No exact approved source-code/canonical mapping; no synonym or broad-category substitution",
+      "requested_canonical": "tachycardia",
+      "source_description": "sinus tachycardia",
+      "source_scp_code": "STACH",
+      "status": "unsupported",
+      "usable": false
+    },
+    {
+      "reason": "No exact approved source-code/canonical mapping; no synonym or broad-category substitution",
+      "requested_canonical": "bradycardia",
+      "source_description": "sinus bradycardia",
+      "source_scp_code": "SBRAD",
+      "status": "unsupported",
+      "usable": false
+    }
+  ],
+  "waveforms": {
+    "available_representations": 16,
+    "by_partition": {
+      "test": {
+        "100_hz_pairs": 0,
+        "500_hz_pairs": 0,
+        "unique_ecg_ids": []
+      },
+      "train": {
+        "100_hz_pairs": 3,
+        "500_hz_pairs": 3,
+        "unique_ecg_ids": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "validation": {
+        "100_hz_pairs": 10,
+        "500_hz_pairs": 0,
+        "unique_ecg_ids": [
+          "8",
+          "3273",
+          "3401",
+          "6233",
+          "7045",
+          "8251",
+          "11079",
+          "13041",
+          "16116",
+          "21388"
+        ]
+      }
+    },
+    "complete_pairs": 16,
+    "download_performed": false,
+    "inventory": [
+      {
+        "complete_pair": true,
+        "ecg_id": "1",
+        "files": [
+          "data/raw/ptb-xl/records100/00000/00001_lr.hea",
+          "data/raw/ptb-xl/records100/00000/00001_lr.dat"
+        ],
+        "frequency": 100,
+        "multiple_file_locations": false,
+        "patient_id": "15709",
+        "record_path": "records100/00000/00001_lr",
+        "strat_fold": 3
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "1",
+        "files": [
+          "data/raw/ptb-xl/records500/00000/00001_hr.hea",
+          "data/raw/ptb-xl/records500/00000/00001_hr.dat"
+        ],
+        "frequency": 500,
+        "multiple_file_locations": false,
+        "patient_id": "15709",
+        "record_path": "records500/00000/00001_hr",
+        "strat_fold": 3
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "2",
+        "files": [
+          "data/raw/ptb-xl/records100/00000/00002_lr.hea",
+          "data/raw/ptb-xl/records100/00000/00002_lr.dat"
+        ],
+        "frequency": 100,
+        "multiple_file_locations": false,
+        "patient_id": "13243",
+        "record_path": "records100/00000/00002_lr",
+        "strat_fold": 2
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "2",
+        "files": [
+          "data/raw/ptb-xl/records500/00000/00002_hr.hea",
+          "data/raw/ptb-xl/records500/00000/00002_hr.dat"
+        ],
+        "frequency": 500,
+        "multiple_file_locations": false,
+        "patient_id": "13243",
+        "record_path": "records500/00000/00002_hr",
+        "strat_fold": 2
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "3",
+        "files": [
+          "data/raw/ptb-xl/records100/00000/00003_lr.hea",
+          "data/raw/ptb-xl/records100/00000/00003_lr.dat"
+        ],
+        "frequency": 100,
+        "multiple_file_locations": false,
+        "patient_id": "20372",
+        "record_path": "records100/00000/00003_lr",
+        "strat_fold": 5
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "3",
+        "files": [
+          "data/raw/ptb-xl/records500/00000/00003_hr.hea",
+          "data/raw/ptb-xl/records500/00000/00003_hr.dat"
+        ],
+        "frequency": 500,
+        "multiple_file_locations": false,
+        "patient_id": "20372",
+        "record_path": "records500/00000/00003_hr",
+        "strat_fold": 5
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "8",
+        "files": [
+          "data/raw/ptb-xl/records100/00000/00008_lr.hea",
+          "data/raw/ptb-xl/records100/00000/00008_lr.dat"
+        ],
+        "frequency": 100,
+        "multiple_file_locations": false,
+        "patient_id": "11275",
+        "record_path": "records100/00000/00008_lr",
+        "strat_fold": 9
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "3273",
+        "files": [
+          "data/raw/ptb-xl-phase25/records100/03000/03273_lr.hea",
+          "data/raw/ptb-xl-phase25/records100/03000/03273_lr.dat"
+        ],
+        "frequency": 100,
+        "multiple_file_locations": false,
+        "patient_id": "1040",
+        "record_path": "records100/03000/03273_lr",
+        "strat_fold": 9
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "3401",
+        "files": [
+          "data/raw/ptb-xl-phase25/records100/03000/03401_lr.hea",
+          "data/raw/ptb-xl-phase25/records100/03000/03401_lr.dat"
+        ],
+        "frequency": 100,
+        "multiple_file_locations": false,
+        "patient_id": "7511",
+        "record_path": "records100/03000/03401_lr",
+        "strat_fold": 9
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "6233",
+        "files": [
+          "data/raw/ptb-xl-phase25/records100/06000/06233_lr.hea",
+          "data/raw/ptb-xl-phase25/records100/06000/06233_lr.dat"
+        ],
+        "frequency": 100,
+        "multiple_file_locations": false,
+        "patient_id": "18411",
+        "record_path": "records100/06000/06233_lr",
+        "strat_fold": 9
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "7045",
+        "files": [
+          "data/raw/ptb-xl-phase25/records100/07000/07045_lr.hea",
+          "data/raw/ptb-xl-phase25/records100/07000/07045_lr.dat"
+        ],
+        "frequency": 100,
+        "multiple_file_locations": false,
+        "patient_id": "19599",
+        "record_path": "records100/07000/07045_lr",
+        "strat_fold": 9
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "8251",
+        "files": [
+          "data/raw/ptb-xl-phase25/records100/08000/08251_lr.hea",
+          "data/raw/ptb-xl-phase25/records100/08000/08251_lr.dat"
+        ],
+        "frequency": 100,
+        "multiple_file_locations": false,
+        "patient_id": "12459",
+        "record_path": "records100/08000/08251_lr",
+        "strat_fold": 9
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "11079",
+        "files": [
+          "data/raw/ptb-xl-phase25/records100/11000/11079_lr.hea",
+          "data/raw/ptb-xl-phase25/records100/11000/11079_lr.dat"
+        ],
+        "frequency": 100,
+        "multiple_file_locations": false,
+        "patient_id": "11908",
+        "record_path": "records100/11000/11079_lr",
+        "strat_fold": 9
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "13041",
+        "files": [
+          "data/raw/ptb-xl-phase25/records100/13000/13041_lr.hea",
+          "data/raw/ptb-xl-phase25/records100/13000/13041_lr.dat"
+        ],
+        "frequency": 100,
+        "multiple_file_locations": false,
+        "patient_id": "702",
+        "record_path": "records100/13000/13041_lr",
+        "strat_fold": 9
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "16116",
+        "files": [
+          "data/raw/ptb-xl-phase25/records100/16000/16116_lr.hea",
+          "data/raw/ptb-xl-phase25/records100/16000/16116_lr.dat"
+        ],
+        "frequency": 100,
+        "multiple_file_locations": false,
+        "patient_id": "14499",
+        "record_path": "records100/16000/16116_lr",
+        "strat_fold": 9
+      },
+      {
+        "complete_pair": true,
+        "ecg_id": "21388",
+        "files": [
+          "data/raw/ptb-xl-phase25/records100/21000/21388_lr.hea",
+          "data/raw/ptb-xl-phase25/records100/21000/21388_lr.dat"
+        ],
+        "frequency": 100,
+        "multiple_file_locations": false,
+        "patient_id": "9032",
+        "record_path": "records100/21000/21388_lr",
+        "strat_fold": 9
+      }
+    ],
+    "unique_local_ecg_ids": [
+      "1",
+      "2",
+      "3",
+      "8",
+      "3273",
+      "3401",
+      "6233",
+      "7045",
+      "8251",
+      "11079",
+      "13041",
+      "16116",
+      "21388"
+    ],
+    "waveform_quality_assessed": false
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "agreement_calculated": false,
+  "agreement_metrics": null,
+  "availability_evidence": "No assigned independent human roster/authorized study established in inspected project sources",
+  "client_date": "2026-11-09",
+  "client_timezone": "Asia/Calcutta",
+  "clinical_performance_calculated": false,
+  "commands": {
+    "audit": ".\\.venv\\Scripts\\python.exe scripts\\audit_annotation_readiness.py --output-dir $repeatDir",
+    "complete_command_document": "docs/phase5_3_data_readiness_audit.md",
+    "environment": [
+      "$env:TEMP = (Join-Path $PWD '.tmp')",
+      "$env:TMP = $env:TEMP",
+      "$env:MPLCONFIGDIR = (Join-Path $PWD '.runtime\\exp0\\matplotlib')"
+    ],
+    "focused": ".\\.venv\\Scripts\\python.exe -m pytest -q tests\\test_annotation_workflow.py -p scripts.phase25_test_cache -p test_support.phase31 -p test_support.phase32 --basetemp=.tmp\\phase53-focused-tests --junitxml=.tmp\\phase53-focused.xml",
+    "full": ".\\.venv\\Scripts\\python.exe -m pytest -q -p scripts.phase25_test_cache -p test_support.phase31 -p test_support.phase32 --basetemp=.tmp\\phase53-full-tests --junitxml=.tmp\\phase53-full.xml",
+    "repeat_directory_setup": "$repeatDir = Join-Path '.tmp' ('phase53-repeat-' + [guid]::NewGuid().ToString('N'))",
+    "template_validation": [
+      ".\\.venv\\Scripts\\python.exe scripts\\manage_annotations.py validate-template --file artifacts\\phase53\\templates\\annotator_a.template.json",
+      ".\\.venv\\Scripts\\python.exe scripts\\manage_annotations.py validate-template --file artifacts\\phase53\\templates\\annotator_b.template.json",
+      ".\\.venv\\Scripts\\python.exe scripts\\manage_annotations.py validate-template --file artifacts\\phase53\\templates\\adjudicator.template.json"
+    ],
+    "working_directory": "C:\\Users\\dakshant\\Desktop\\CardioGuard"
+  },
+  "completed_at_utc": "2026-11-08T19:18:38.834148+00:00",
+  "completion_meaning": "Infrastructure complete; no real annotation/evaluation collection",
+  "confirmed_eligible_authorized_real_reports": 0,
+  "deterministic_repeat": {
+    "all_four_products_byte_identical": true,
+    "comparisons": [
+      {
+        "file": "annotation_readiness.json",
+        "identical": true,
+        "sha256": "6e46942b2b00a6d3efe44e7513787af9570e5c7aafcafd43abcc4c547c8204d3"
+      },
+      {
+        "file": "schema_validation_results.json",
+        "identical": true,
+        "sha256": "8bc0b57c77321539ea40e6cc144c99de76e36230fd026c5f26813ba6da6d6a47"
+      },
+      {
+        "file": "synthetic_annotation_fixtures.json",
+        "identical": true,
+        "sha256": "16e0304fd18e189833170f178eccca5b6e316bac0669f65978ef925c7cf2db63"
+      },
+      {
+        "file": "synthetic_fixture_results.json",
+        "identical": true,
+        "sha256": "a60305612f204b229307cd35910df544ec8fbd1401e3fa2c8876e1e7dd156acb"
+      }
+    ],
+    "repeat_directory": ".tmp\\phase53-repeat-621887942b8848e78ac10c5ff983b7bb"
+  },
+  "files_created": [
+    "src/cardioguard/annotation_workflow.py",
+    "scripts/manage_annotations.py",
+    "scripts/audit_annotation_readiness.py",
+    "tests/test_annotation_workflow.py",
+    "docs/phase5_3_annotation_protocol.md",
+    "docs/phase5_3_annotator_guidelines.md",
+    "docs/phase5_3_adjudication_protocol.md",
+    "docs/phase5_3_data_readiness_audit.md",
+    "artifacts/phase53/annotation_package.schema.json",
+    "artifacts/phase53/annotation_protocol_freeze.json",
+    "artifacts/phase53/templates/annotator_a.template.json",
+    "artifacts/phase53/templates/annotator_b.template.json",
+    "artifacts/phase53/templates/adjudicator.template.json",
+    "artifacts/phase53/annotation_readiness.json",
+    "artifacts/phase53/schema_validation_results.json",
+    "artifacts/phase53/synthetic_annotation_fixtures.json",
+    "artifacts/phase53/synthetic_fixture_results.json",
+    "artifacts/phase53/preservation_manifest.json",
+    "artifacts/phase53/focused_tests.xml",
+    "artifacts/phase53/full_tests.xml",
+    "artifacts/phase53/phase53_summary.json"
+  ],
+  "files_updated": [
+    "PROJECT_STATUS.md",
+    "docs/phase5_handover.md"
+  ],
+  "historical_tests_or_guards_modified": false,
+  "legacy_replay": {
+    "model_forward_executed": false,
+    "model_weights_loaded": false,
+    "replayed": [
+      "loading",
+      "ecg8_by_unchanged_phase25_guard",
+      "ecg1"
+    ]
+  },
+  "limitations": [
+    "Local clinical narratives are not an authorized language-eligible independent cohort",
+    "No independent human roster or submissions established",
+    "Integrity/schema/attestations cannot authenticate people, blinding, competence, permission or interpretation",
+    "Real NTFS controls and external coordinator seal require separate setup; Git ignore/hashes are not access control",
+    "Richer annotation versus parser representation needs a separately authorized non-lossy scoring policy",
+    "No agreement/accuracy/population interval from fictional tests",
+    "Preservation scope excludes hashing every runtime binary"
+  ],
+  "local_narrative_source_inventory": [
+    {
+      "authorized_independent_annotation_eligibility_established": false,
+      "nonempty_report_cells": 21835,
+      "patient_identifier_column_present": true,
+      "rows": 21837,
+      "sha256": "cd9bf4e6445c5e022605857c4d6f90c90ff0e62df847da52efaebe94de786156",
+      "source": "artifacts/ptbxl_exp0_runtime/phase24_metadata/ptbxl_database.csv"
+    },
+    {
+      "authorized_independent_annotation_eligibility_established": false,
+      "nonempty_report_cells": 21797,
+      "patient_identifier_column_present": true,
+      "rows": 21799,
+      "sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+      "source": "data/raw/ptb-xl/ptbxl_database.csv"
+    },
+    {
+      "authorized_independent_annotation_eligibility_established": false,
+      "nonempty_report_cells": 21797,
+      "patient_identifier_column_present": true,
+      "rows": 21799,
+      "sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+      "source": "data/raw/ptb-xl-phase25/ptbxl_database.csv"
+    }
+  ],
+  "new_parser_performance_calculated": false,
+  "operations_not_performed": [
+    "LLM clinical gold generation or actual human annotation/adjudication",
+    "Agreement or new parser performance calculation",
+    "Frozen parser/gold/history/protocol/Phase 5.2 changes",
+    "ECG inference/training/preprocessing/threshold changes",
+    "Data downloads/dependency installs",
+    "Clinical decision-making/harm/application/Phase 5.4 work"
+  ],
+  "original_parser_and_gold_preserved": true,
+  "parity_replay": {
+    "cached_record_ids": [
+      "8"
+    ],
+    "network_commands_blocked": true,
+    "other_inference_record_names": [],
+    "phase25_inference_rerun": false
+  },
+  "phase": "5.3",
+  "phase51_protocol_preserved": true,
+  "phase52_code_and_results_preserved": true,
+  "phase54_started": false,
+  "preservation": {
+    "allowed_document_updates": [
+      "PROJECT_STATUS.md",
+      "docs/phase5_handover.md"
+    ],
+    "captured_files": 394,
+    "legacy_package_versions_verified": 27,
+    "phase1_distribution_metadata_files_verified": 42,
+    "scope": "Project source/tests/configs/docs/data/artifacts, root dependency files, Phase 1 installed distribution METADATA and legacy isolation configuration; not every runtime binary.",
+    "unchanged_files": 392,
+    "unexpected_changes": []
+  },
+  "privacy": {
+    "access_control_and_authorship_are_attestations_not_authentication": true,
+    "actual_clinical_package_created": false,
+    "clinical_cells_copied_into_public_artifacts": false,
+    "clinical_data_downloaded": false,
+    "ntfs_permissions_modified": false,
+    "patient_identifiers_logged": false,
+    "raw_report_text_logged": false
+  },
+  "products_sha256": {
+    "PROJECT_STATUS.md": {
+      "bytes": 33702,
+      "sha256": "36f87733a6ab3d722274537782ca262d041bd2b41a62562f9ebceb088798c54d"
+    },
+    "artifacts/phase53/annotation_package.schema.json": {
+      "bytes": 27855,
+      "sha256": "4bba843951e0db3e031eafe5d018fad3e68e3082289472f5db8a32a6562a962b"
+    },
+    "artifacts/phase53/annotation_protocol_freeze.json": {
+      "bytes": 665,
+      "sha256": "f9f856d4d64e8d3ef96ec3e8c8a18c64d18230266d218382dbcd9276580427db"
+    },
+    "artifacts/phase53/annotation_readiness.json": {
+      "bytes": 3507,
+      "sha256": "6e46942b2b00a6d3efe44e7513787af9570e5c7aafcafd43abcc4c547c8204d3"
+    },
+    "artifacts/phase53/focused_tests.xml": {
+      "bytes": 11976,
+      "sha256": "8b81f2d8c8f1189789c176f03ad0a645d8bd1367aa2dfc721be9a3a5921a7e18"
+    },
+    "artifacts/phase53/full_tests.xml": {
+      "bytes": 168761,
+      "sha256": "cf7011205f334eb73ee6676903aa5e373a7c1c55da53bece74432cd94a15040b"
+    },
+    "artifacts/phase53/preservation_manifest.json": {
+      "bytes": 51127,
+      "sha256": "f1fcb6f702c86e576c71d140906c95e11e7ff3a7ad220ca21b42ece99820ca8d"
+    },
+    "artifacts/phase53/schema_validation_results.json": {
+      "bytes": 1976,
+      "sha256": "8bc0b57c77321539ea40e6cc144c99de76e36230fd026c5f26813ba6da6d6a47"
+    },
+    "artifacts/phase53/synthetic_annotation_fixtures.json": {
+      "bytes": 335839,
+      "sha256": "16e0304fd18e189833170f178eccca5b6e316bac0669f65978ef925c7cf2db63"
+    },
+    "artifacts/phase53/synthetic_fixture_results.json": {
+      "bytes": 9477,
+      "sha256": "a60305612f204b229307cd35910df544ec8fbd1401e3fa2c8876e1e7dd156acb"
+    },
+    "artifacts/phase53/templates/adjudicator.template.json": {
+      "bytes": 835,
+      "sha256": "01c35ef299100cc19272b7ecd32ade9a8894ccaed7e35370ed959b1d006ab3b0"
+    },
+    "artifacts/phase53/templates/annotator_a.template.json": {
+      "bytes": 835,
+      "sha256": "892b9072bc947c7c7bebaa6836781acebbb20e7e5fc7c2e1819619a159e75fe4"
+    },
+    "artifacts/phase53/templates/annotator_b.template.json": {
+      "bytes": 835,
+      "sha256": "ed906dc0ac7ddf1ed62d04b68b61ebff0e31f078fe63932e8faeb6ea27a99c02"
+    },
+    "docs/phase5_3_adjudication_protocol.md": {
+      "bytes": 4223,
+      "sha256": "0e2975223d51fc28c0840d87d5378f5763ab8899e4529777180559a37ead656c"
+    },
+    "docs/phase5_3_annotation_protocol.md": {
+      "bytes": 11520,
+      "sha256": "55a3059c89813171614fe4032c13e31c068f2fec2381e817f7bcedce3aaf3059"
+    },
+    "docs/phase5_3_annotator_guidelines.md": {
+      "bytes": 5403,
+      "sha256": "98b7e3af12f2dc6c8bb12abc3f3be33b1bf8023f10be34955e4bf8eb201da54b"
+    },
+    "docs/phase5_3_data_readiness_audit.md": {
+      "bytes": 12305,
+      "sha256": "4763dc87844e02eaa545ba17e8b942f13f3f8eac33383d7ec577a52b48bc8729"
+    },
+    "docs/phase5_handover.md": {
+      "bytes": 15419,
+      "sha256": "f343b99e39aec844a63a42021e89672706ef15a1f29b150f18d1232cb9b9539f"
+    },
+    "scripts/audit_annotation_readiness.py": {
+      "bytes": 24818,
+      "sha256": "6ef0b51e51640983a847c1bee6037be01948a4afda6e380e31471cc377a5d58b"
+    },
+    "scripts/manage_annotations.py": {
+      "bytes": 2378,
+      "sha256": "085d156044b92b1c6c546d9cbdaff157cc13d618629b58f01db5f96f6fe75d90"
+    },
+    "src/cardioguard/annotation_workflow.py": {
+      "bytes": 31206,
+      "sha256": "99928f9ac6f58645c40ed86215a8f1676907a74ecd11f00302b51895d194dfd3"
+    },
+    "tests/test_annotation_workflow.py": {
+      "bytes": 17860,
+      "sha256": "9126db2bfd5ca5c9e1b7cb711fdb2eaf9866b772f5b1e5d3329008c13f4b40f6"
+    }
+  },
+  "protocol_freeze": {
+    "adjudication_sha256": "0e2975223d51fc28c0840d87d5378f5763ab8899e4529777180559a37ead656c",
+    "guidelines_sha256": "98b7e3af12f2dc6c8bb12abc3f3be33b1bf8023f10be34955e4bf8eb201da54b",
+    "history_manifest_sha256": "f1fcb6f702c86e576c71d140906c95e11e7ff3a7ad220ca21b42ece99820ca8d",
+    "independent_human_annotation_started": false,
+    "parser_predictions_used": false,
+    "protocol_frozen_at": "2026-11-08T19:02:34.299761+00:00",
+    "protocol_sha256": "55a3059c89813171614fe4032c13e31c068f2fec2381e817f7bcedce3aaf3059",
+    "protocol_version": "phase53-independent-annotation-1.0",
+    "schema_sha256": "4bba843951e0db3e031eafe5d018fad3e68e3082289472f5db8a32a6562a962b"
+  },
+  "protocol_version": "phase53-independent-annotation-1.0",
+  "readiness": "prepared_awaiting_annotation",
+  "real_human_adjudications_completed": 0,
+  "real_independent_human_annotations_completed": 0,
+  "remaining_external_prerequisites": [
+    "Authorized privacy-reviewed language-eligible cohort",
+    "Two independent qualified annotators and distinct adjudicator",
+    "Coordinator identity/blinding evidence and restrictive local access controls",
+    "Frozen actual study/source/roster manifest",
+    "Actual independent submissions, adjudication and separately authorized evaluation"
+  ],
+  "remaining_phase53_implementation_blockers": [],
+  "runtime": {
+    "captured_phase1_metadata_files_unchanged": 42,
+    "legacy_package_versions_unchanged": 27,
+    "new_dependencies_installed": false,
+    "phase1_python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "pydantic_version": "2.14.3"
+  },
+  "safeguards": [
+    "Frozen instructions/schema/study/cohort/roster/source identity",
+    "Instruction-bearing source-only A/B workspaces without peer labels or predictions",
+    "Whole-cohort A/B submission and chronology gates before adjudication",
+    "Clinical authorization/privacy/access/independence gate before source opening",
+    "Exact Unicode spans, overlap/enum/null/duplicate checks",
+    "Content-addressed exclusive files and package lock",
+    "Separate adjudication with original snapshots, complete coverage and rationales",
+    "Redacted CLI errors including argument errors; private destination guards"
+  ],
+  "schema_validation": {
+    "distinct_from_reportclaims": true,
+    "explicit_unknown_nulls_preserved": true,
+    "schema_matches_actual_models": true,
+    "source_offsets_checked_for_unbound_templates": false,
+    "templates": [
+      {
+        "independent_annotation": false,
+        "path": "artifacts/phase53/templates/annotator_a.template.json",
+        "role": "annotator_a",
+        "sha256": "892b9072bc947c7c7bebaa6836781acebbb20e7e5fc7c2e1819619a159e75fe4",
+        "valid": true
+      },
+      {
+        "independent_annotation": false,
+        "path": "artifacts/phase53/templates/annotator_b.template.json",
+        "role": "annotator_b",
+        "sha256": "ed906dc0ac7ddf1ed62d04b68b61ebff0e31f078fe63932e8faeb6ea27a99c02",
+        "valid": true
+      },
+      {
+        "independent_annotation": false,
+        "path": "artifacts/phase53/templates/adjudicator.template.json",
+        "role": "adjudicator",
+        "sha256": "01c35ef299100cc19272b7ecd32ade9a8894ccaed7e35370ed959b1d006ab3b0",
+        "valid": true
+      }
+    ],
+    "templates_validated": 3
+  },
+  "schema_version": "1.0",
+  "status": "complete",
+  "stop": "Phase 5.3 infrastructure complete. Await authorized independent annotation prerequisites; no Phase 5.4 without separate instruction.",
+  "summary_self_hash_excluded": true,
+  "synthetic_infrastructure_validation": {
+    "agreement_computed": false,
+    "cases": 38,
+    "expectations_met": 38,
+    "expected_acceptance": 15,
+    "expected_rejection": 23,
+    "independent_human_or_clinical_gold": false
+  },
+  "tests": {
+    "focused": {
+      "console_elapsed_seconds": 44.86,
+      "errors": 0,
+      "evidence_path": "artifacts/phase53/focused_tests.xml",
+      "evidence_sha256": "8b81f2d8c8f1189789c176f03ad0a645d8bd1367aa2dfc721be9a3a5921a7e18",
+      "failed": 0,
+      "junit_elapsed_seconds": 44.603,
+      "passed": 78,
+      "skipped": 0,
+      "timestamp": "2026-11-09T00:38:32.092663+05:30"
+    },
+    "full": {
+      "console_elapsed_seconds": 199.67,
+      "errors": 0,
+      "evidence_path": "artifacts/phase53/full_tests.xml",
+      "evidence_sha256": "cf7011205f334eb73ee6676903aa5e373a7c1c55da53bece74432cd94a15040b",
+      "failed": 0,
+      "historical_tests": 1107,
+      "junit_elapsed_seconds": 199.625,
+      "new_tests": 78,
+      "passed": 1185,
+      "skipped": 0,
+      "timestamp": "2026-11-09T00:39:55.658314+05:30",
+      "warning_details": "Existing WFDB/Pandas4Warning: two annotation set_index and three synthetic roundtrip header drop deprecations",
+      "warnings": 5
+    }
+  },
+  "two_independent_human_annotators_available": false,
+  "unique_csv_content_hashes": 2,
+  "validation_code_sha256": {
+    "scripts/audit_annotation_readiness.py": "6ef0b51e51640983a847c1bee6037be01948a4afda6e380e31471cc377a5d58b",
+    "scripts/manage_annotations.py": "085d156044b92b1c6c546d9cbdaff157cc13d618629b58f01db5f96f6fe75d90",
+    "src/cardioguard/annotation_workflow.py": "99928f9ac6f58645c40ed86215a8f1676907a74ecd11f00302b51895d194dfd3"
+  }
+}

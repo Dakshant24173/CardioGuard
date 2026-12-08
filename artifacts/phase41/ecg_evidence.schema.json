@@ -1,0 +1,1016 @@
+{
+  "$comment": "Structural JSON Schema. Cross-field class order, availability, time/score/provenance invariants additionally require cardioguard.ecg_evidence.validate_ecg_evidence. No clinical validity or authenticity is established.",
+  "$defs": {
+    "FileReference": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "FileReference",
+      "type": "object"
+    },
+    "InferenceProvenance": {
+      "additionalProperties": false,
+      "properties": {
+        "aggregation": {
+          "const": "classwise maximum of sigmoid probabilities after crop forward passes",
+          "title": "Aggregation",
+          "type": "string"
+        },
+        "evaluation_mode": {
+          "const": true,
+          "title": "Evaluation Mode",
+          "type": "boolean"
+        },
+        "gradient_tracking": {
+          "const": false,
+          "title": "Gradient Tracking",
+          "type": "boolean"
+        },
+        "implementation": {
+          "items": {
+            "$ref": "#/$defs/FileReference"
+          },
+          "minItems": 3,
+          "title": "Implementation",
+          "type": "array"
+        },
+        "model_execution_in_adapter": {
+          "const": false,
+          "title": "Model Execution In Adapter",
+          "type": "boolean"
+        },
+        "runtime_packages": {
+          "patternProperties": {
+            "\\S": {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            }
+          },
+          "propertyNames": {
+            "minLength": 1
+          },
+          "title": "Runtime Packages",
+          "type": "object"
+        },
+        "runtime_python": {
+          "const": "3.7.4",
+          "title": "Runtime Python",
+          "type": "string"
+        },
+        "score_semantics": {
+          "const": "uncalibrated_multilabel_sigmoid_crop_max",
+          "title": "Score Semantics",
+          "type": "string"
+        },
+        "source_report": {
+          "$ref": "#/$defs/FileReference"
+        },
+        "strict_loading": {
+          "const": true,
+          "title": "Strict Loading",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "source_report",
+        "implementation",
+        "runtime_python",
+        "runtime_packages",
+        "evaluation_mode",
+        "gradient_tracking",
+        "strict_loading",
+        "aggregation",
+        "score_semantics",
+        "model_execution_in_adapter"
+      ],
+      "title": "InferenceProvenance",
+      "type": "object"
+    },
+    "InputValidation": {
+      "additionalProperties": false,
+      "properties": {
+        "basis": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Basis",
+          "type": "string"
+        },
+        "reasons": {
+          "items": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "valid",
+            "invalid",
+            "unsupported",
+            "unavailable"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "basis",
+        "reasons"
+      ],
+      "title": "InputValidation",
+      "type": "object"
+    },
+    "ModelIdentity": {
+      "additionalProperties": false,
+      "properties": {
+        "architecture": {
+          "const": "fastai_xresnet1d101",
+          "title": "Architecture",
+          "type": "string"
+        },
+        "encoder": {
+          "$ref": "#/$defs/FileReference"
+        },
+        "experiment": {
+          "const": "exp0",
+          "title": "Experiment",
+          "type": "string"
+        },
+        "identity_basis": {
+          "const": "pinned_bundle_and_saved_report_hashes",
+          "title": "Identity Basis",
+          "type": "string"
+        },
+        "official_commit": {
+          "const": "903cadc903772b7800fa17f1556c6a320de45fd3",
+          "title": "Official Commit",
+          "type": "string"
+        },
+        "output_dimension": {
+          "const": 71,
+          "title": "Output Dimension",
+          "type": "integer"
+        },
+        "scaler": {
+          "$ref": "#/$defs/FileReference"
+        },
+        "weights": {
+          "$ref": "#/$defs/FileReference"
+        }
+      },
+      "required": [
+        "architecture",
+        "experiment",
+        "official_commit",
+        "output_dimension",
+        "weights",
+        "scaler",
+        "encoder",
+        "identity_basis"
+      ],
+      "title": "ModelIdentity",
+      "type": "object"
+    },
+    "ModelScore": {
+      "additionalProperties": false,
+      "properties": {
+        "canonical_finding": {
+          "anyOf": [
+            {
+              "enum": [
+                "sinus_rhythm",
+                "atrial_fibrillation",
+                "sinus_tachycardia",
+                "sinus_bradycardia"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Canonical Finding"
+        },
+        "class_index": {
+          "exclusiveMaximum": 71,
+          "minimum": 0,
+          "title": "Class Index",
+          "type": "integer"
+        },
+        "model_class": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Model Class",
+          "type": "string"
+        },
+        "raw_probability": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Raw Probability",
+          "type": "number"
+        }
+      },
+      "required": [
+        "class_index",
+        "model_class",
+        "canonical_finding",
+        "raw_probability"
+      ],
+      "title": "ModelScore",
+      "type": "object"
+    },
+    "PreprocessingProvenance": {
+      "additionalProperties": false,
+      "properties": {
+        "aggregation": {
+          "const": "maximum of per-crop sigmoid probabilities",
+          "title": "Aggregation",
+          "type": "string"
+        },
+        "cast_order": {
+          "const": "scaler transform at physical input precision, then float32",
+          "title": "Cast Order",
+          "type": "string"
+        },
+        "crop_count": {
+          "const": 7,
+          "title": "Crop Count",
+          "type": "integer"
+        },
+        "crop_ends": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Crop Ends",
+          "type": "array"
+        },
+        "crop_samples": {
+          "const": 250,
+          "title": "Crop Samples",
+          "type": "integer"
+        },
+        "crop_starts": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Crop Starts",
+          "type": "array"
+        },
+        "filters": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Filters",
+          "type": "array"
+        },
+        "input": {
+          "$ref": "#/$defs/SavedInput"
+        },
+        "lead_reordering": {
+          "const": false,
+          "title": "Lead Reordering",
+          "type": "boolean"
+        },
+        "model_input_dtype": {
+          "const": "float32",
+          "title": "Model Input Dtype",
+          "type": "string"
+        },
+        "model_input_shape": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Model Input Shape",
+          "type": "array"
+        },
+        "normalization": {
+          "const": "saved_original_global_standard_scaler",
+          "title": "Normalization",
+          "type": "string"
+        },
+        "resampling": {
+          "const": false,
+          "title": "Resampling",
+          "type": "boolean"
+        },
+        "stride_samples": {
+          "const": 125,
+          "title": "Stride Samples",
+          "type": "integer"
+        },
+        "unit_conversion": {
+          "const": false,
+          "title": "Unit Conversion",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "input",
+        "crop_starts",
+        "crop_ends",
+        "crop_count",
+        "crop_samples",
+        "stride_samples",
+        "model_input_shape",
+        "model_input_dtype",
+        "normalization",
+        "cast_order",
+        "filters",
+        "lead_reordering",
+        "resampling",
+        "unit_conversion",
+        "aggregation"
+      ],
+      "title": "PreprocessingProvenance",
+      "type": "object"
+    },
+    "RecordIdentity": {
+      "additionalProperties": false,
+      "properties": {
+        "dataset": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Dataset"
+        },
+        "dataset_release": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Dataset Release"
+        },
+        "ecg_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Ecg Id",
+          "type": "string"
+        },
+        "input_files": {
+          "items": {
+            "$ref": "#/$defs/FileReference"
+          },
+          "title": "Input Files",
+          "type": "array"
+        },
+        "metadata_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Metadata Sha256"
+        },
+        "patient_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Patient Id"
+        },
+        "record_path": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Record Path"
+        },
+        "strat_fold": {
+          "anyOf": [
+            {
+              "maximum": 10,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Strat Fold"
+        }
+      },
+      "required": [
+        "ecg_id",
+        "dataset",
+        "dataset_release",
+        "record_path",
+        "patient_id",
+        "strat_fold",
+        "input_files",
+        "metadata_sha256"
+      ],
+      "title": "RecordIdentity",
+      "type": "object"
+    },
+    "RecordingTime": {
+      "additionalProperties": false,
+      "properties": {
+        "assurance": {
+          "enum": [
+            "unassessed",
+            "source_attested"
+          ],
+          "title": "Assurance",
+          "type": "string"
+        },
+        "interval_end": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Interval End"
+        },
+        "interval_start": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Interval Start"
+        },
+        "raw_value": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Raw Value"
+        },
+        "reason": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Reason",
+          "type": "string"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FileReference"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_field": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source Field"
+        },
+        "status": {
+          "enum": [
+            "unknown",
+            "unreliable",
+            "available"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "timestamp": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Timestamp"
+        }
+      },
+      "required": [
+        "status",
+        "raw_value",
+        "timestamp",
+        "source",
+        "source_field",
+        "assurance",
+        "interval_start",
+        "interval_end",
+        "reason"
+      ],
+      "title": "RecordingTime",
+      "type": "object"
+    },
+    "SavedInput": {
+      "additionalProperties": false,
+      "properties": {
+        "dtype": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Dtype",
+          "type": "string"
+        },
+        "duration_seconds": {
+          "title": "Duration Seconds",
+          "type": "number"
+        },
+        "infinite_values": {
+          "title": "Infinite Values",
+          "type": "integer"
+        },
+        "lead_count": {
+          "title": "Lead Count",
+          "type": "integer"
+        },
+        "lead_names": {
+          "items": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "title": "Lead Names",
+          "type": "array"
+        },
+        "missing_values": {
+          "title": "Missing Values",
+          "type": "integer"
+        },
+        "nan_values": {
+          "title": "Nan Values",
+          "type": "integer"
+        },
+        "samples": {
+          "title": "Samples",
+          "type": "integer"
+        },
+        "sampling_frequency": {
+          "title": "Sampling Frequency",
+          "type": "number"
+        },
+        "shape": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Shape",
+          "type": "array"
+        },
+        "units": {
+          "items": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "title": "Units",
+          "type": "array"
+        }
+      },
+      "required": [
+        "shape",
+        "dtype",
+        "sampling_frequency",
+        "lead_names",
+        "units",
+        "samples",
+        "lead_count",
+        "duration_seconds",
+        "nan_values",
+        "infinite_values",
+        "missing_values"
+      ],
+      "title": "SavedInput",
+      "type": "object"
+    },
+    "SignalMetadata": {
+      "additionalProperties": false,
+      "properties": {
+        "dtype": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Dtype"
+        },
+        "duration_seconds": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Duration Seconds"
+        },
+        "infinite_values": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Infinite Values"
+        },
+        "lead_count": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Lead Count"
+        },
+        "lead_order": {
+          "anyOf": [
+            {
+              "items": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Lead Order"
+        },
+        "missing_values": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Missing Values"
+        },
+        "nan_values": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Nan Values"
+        },
+        "sample_count": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sample Count"
+        },
+        "sampling_frequency_hz": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sampling Frequency Hz"
+        },
+        "units": {
+          "anyOf": [
+            {
+              "items": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Units"
+        }
+      },
+      "required": [
+        "sample_count",
+        "lead_count",
+        "sampling_frequency_hz",
+        "duration_seconds",
+        "lead_order",
+        "units",
+        "dtype",
+        "nan_values",
+        "infinite_values",
+        "missing_values"
+      ],
+      "title": "SignalMetadata",
+      "type": "object"
+    },
+    "TargetScore": {
+      "additionalProperties": false,
+      "properties": {
+        "canonical_finding": {
+          "enum": [
+            "sinus_rhythm",
+            "atrial_fibrillation",
+            "sinus_tachycardia",
+            "sinus_bradycardia"
+          ],
+          "title": "Canonical Finding",
+          "type": "string"
+        },
+        "class_index": {
+          "exclusiveMaximum": 71,
+          "minimum": 0,
+          "title": "Class Index",
+          "type": "integer"
+        },
+        "model_class": {
+          "enum": [
+            "SR",
+            "AFIB",
+            "STACH",
+            "SBRAD"
+          ],
+          "title": "Model Class",
+          "type": "string"
+        },
+        "raw_probability": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Raw Probability"
+        }
+      },
+      "required": [
+        "class_index",
+        "model_class",
+        "canonical_finding",
+        "raw_probability"
+      ],
+      "title": "TargetScore",
+      "type": "object"
+    },
+    "Unassessed": {
+      "additionalProperties": false,
+      "properties": {
+        "reason": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Reason",
+          "type": "string"
+        },
+        "status": {
+          "const": "unassessed",
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "reason"
+      ],
+      "title": "Unassessed",
+      "type": "object"
+    }
+  },
+  "$id": "urn:cardioguard:ecg-evidence:1.0",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "approved_targets": {
+      "items": {
+        "$ref": "#/$defs/TargetScore"
+      },
+      "title": "Approved Targets",
+      "type": "array"
+    },
+    "calibration": {
+      "$ref": "#/$defs/Unassessed"
+    },
+    "clinical_diagnostic_validity": {
+      "$ref": "#/$defs/Unassessed"
+    },
+    "contract_type": {
+      "const": "cardioguard.ecg_evidence",
+      "title": "Contract Type",
+      "type": "string"
+    },
+    "evidence_id": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Evidence Id",
+      "type": "string"
+    },
+    "evidence_origin": {
+      "enum": [
+        "saved_inference",
+        "synthetic_example",
+        "input_state"
+      ],
+      "title": "Evidence Origin",
+      "type": "string"
+    },
+    "inference": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/InferenceProvenance"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "input_validation": {
+      "$ref": "#/$defs/InputValidation"
+    },
+    "limitations": {
+      "items": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "title": "Limitations",
+      "type": "array"
+    },
+    "model": {
+      "$ref": "#/$defs/ModelIdentity"
+    },
+    "output_status": {
+      "enum": [
+        "available",
+        "unavailable"
+      ],
+      "title": "Output Status",
+      "type": "string"
+    },
+    "output_unavailable_reason": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Output Unavailable Reason"
+    },
+    "preprocessing": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PreprocessingProvenance"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "record": {
+      "$ref": "#/$defs/RecordIdentity"
+    },
+    "recording_time": {
+      "$ref": "#/$defs/RecordingTime"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "scores": {
+      "items": {
+        "$ref": "#/$defs/ModelScore"
+      },
+      "title": "Scores",
+      "type": "array"
+    },
+    "signal": {
+      "$ref": "#/$defs/SignalMetadata"
+    },
+    "signal_quality": {
+      "$ref": "#/$defs/Unassessed"
+    },
+    "temporal_applicability": {
+      "$ref": "#/$defs/Unassessed"
+    }
+  },
+  "required": [
+    "contract_type",
+    "schema_version",
+    "evidence_id",
+    "evidence_origin",
+    "record",
+    "model",
+    "signal",
+    "input_validation",
+    "output_status",
+    "output_unavailable_reason",
+    "scores",
+    "approved_targets",
+    "preprocessing",
+    "inference",
+    "recording_time",
+    "signal_quality",
+    "temporal_applicability",
+    "calibration",
+    "clinical_diagnostic_validity",
+    "limitations"
+  ],
+  "title": "ECGEvidence",
+  "type": "object"
+}

@@ -1,0 +1,88 @@
+{
+  "phase": "2.3",
+  "status": "passed_single_record_engineering",
+  "tests": {
+    "passed": 32,
+    "warnings": 5,
+    "seconds": 18.86
+  },
+  "baseline_files_checked": 71,
+  "unchanged_baseline_files": 69,
+  "documented_changes": [
+    "scripts\\verify_exp0_loading.py",
+    "configs/exp0/selected_bundle.json"
+  ],
+  "only_verifier_return_and_scope_metadata_changed": true,
+  "raw_data_and_original_artifacts_unchanged": true,
+  "record_id": "1",
+  "unique_records_inferred": 1,
+  "source_path_parity": {
+    "passed": true,
+    "crops_bitwise_equal": true,
+    "maximum_crop_difference": 0.0,
+    "maximum_probability_difference": 0.0,
+    "maximum_aggregation_difference": 0.0,
+    "reference_method": "Original apply_standardizer + TimeseriesDatasetCrops + ToTensor AST definitions, installed FastAI get_preds/validate and original aggregate_predictions",
+    "scope": "Local source-path parity on this record; not archived prediction or clinical reference parity",
+    "source_hashes": {
+      "crop_and_aggregation": "4bb0b0357cdc393c546b4cce1cc166995fb70aa9116b3febd275681d077455f5",
+      "standardizer": "4da70f26d52a41d55ad25c713429f4b8e58f090d7f9f8b8780219dffeb71c914",
+      "benchmark_wrapper": "848d8ace1fd86077b3c2f8819792be62cb0d5ef289f9f0afd0cb213173ff30ae",
+      "fastai_activation_and_evaluation": "4c9133185b58f7498617eca20f9e4baa1b56b70eacedfac3d5a44101359283df"
+    }
+  },
+  "reproducibility": {
+    "rtol": 1e-06,
+    "atol": 1e-07,
+    "consistent": true,
+    "checks": {
+      "crop_logits": {
+        "maximum_absolute_difference": 0.0,
+        "consistent": true
+      },
+      "crop_probabilities": {
+        "maximum_absolute_difference": 0.0,
+        "consistent": true
+      },
+      "aggregated_probabilities": {
+        "maximum_absolute_difference": 0.0,
+        "consistent": true
+      }
+    }
+  },
+  "archived_prediction_reference_parity": false,
+  "clinical_validation": false,
+  "phase24_started": false,
+  "evidence": [
+    {
+      "path": "artifacts/ptbxl_exp0_runtime/single_record_inference.json",
+      "size_bytes": 40906,
+      "sha256": "01506ea4bdb0a8e2f73d4145b751d6c6d4f9d07d0c462d1d655eeabbf31ada6b"
+    },
+    {
+      "path": "configs/exp0/phase23_source.json",
+      "size_bytes": 1505,
+      "sha256": "450295fe02cf3359bbf134f1d4397af26993971b2f5fce3faa05094c428c1bc5"
+    },
+    {
+      "path": "src/cardioguard/preprocessing.py",
+      "size_bytes": 3949,
+      "sha256": "d78819be0213cea490396071331e0fd495d9ae10da6e2a11ae86e6fd0dc11cdc"
+    },
+    {
+      "path": "src/cardioguard/ecg_inference.py",
+      "size_bytes": 1401,
+      "sha256": "d78c4ada084235969c367ad225f2fc16e36c09d5b64169481265f2137190c54b"
+    },
+    {
+      "path": "scripts/run_single_record_inference.py",
+      "size_bytes": 6838,
+      "sha256": "6628a10256fed9cfa0cf7cc962f8743404b143400b5353fecc1eefa1449884af"
+    },
+    {
+      "path": "scripts/exp0_source_witness.py",
+      "size_bytes": 3740,
+      "sha256": "7a4d1607131d786bb10d672066cf51c8fcddf6374b84cb968270f28e26260afb"
+    }
+  ]
+}

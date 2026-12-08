@@ -1,0 +1,2245 @@
+{
+  "phase": "3.2",
+  "status": "complete",
+  "date": "2026-11-08",
+  "timezone": "Asia/Kolkata",
+  "schema_versions": {
+    "default": "1.1",
+    "advanced": "1.2"
+  },
+  "parser_version": "rules-0.2.0",
+  "annotation_provenance": {
+    "dataset_version": "synthetic-annotations-1.0",
+    "frozen_utc": "2026-11-07T19:45:15.805310+00:00",
+    "dataset_sha256": "039428c3a4955f49a6812b0c47e7b9ec54d02a3f6f9aafd5334de14f31ed46a8",
+    "authoring_source_sha256": "f52b280ba09d8d7858d45d9ef4955ef7c3bdbe8262cf308ded39efeb1bfb59f8",
+    "guidelines_sha256": "d23136d46d2a0352529e34aab424a0e9fcd4ccf05b303a3d6156fb83e818e390",
+    "advanced_parser_executed_before_freeze": false
+  },
+  "synthetic_reports": 80,
+  "gold_claims": 93,
+  "canonical_gold_claims": 73,
+  "annotated_null_claims": 20,
+  "valid_reports": 74,
+  "malformed_reports": 6,
+  "metrics": {
+    "reports": 80,
+    "valid_reports": 74,
+    "gold_claims": 93,
+    "predicted_claims": 93,
+    "extraction": {
+      "true_positive": 93,
+      "false_positive": 0,
+      "false_negative": 0,
+      "precision": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "recall": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      }
+    },
+    "field_accuracy": {
+      "finding": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "polarity": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "certainty": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "temporal_context": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "severity": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "rate_or_qualifier": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "location": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      },
+      "normalization_status": {
+        "correct": 93,
+        "total": 93,
+        "value": 1.0
+      }
+    },
+    "finding_strata": {
+      "canonical_finding": {
+        "correct": 73,
+        "total": 73,
+        "value": 1.0
+      },
+      "explicit_null_finding": {
+        "correct": 20,
+        "total": 20,
+        "value": 1.0
+      }
+    },
+    "nonnull_attributes": {
+      "severity": {
+        "exact_value_true_positive": 6,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 6,
+          "total": 6,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 6,
+          "total": 6,
+          "value": 1.0
+        }
+      },
+      "rate_or_qualifier": {
+        "exact_value_true_positive": 9,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        }
+      },
+      "location": {
+        "exact_value_true_positive": 6,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 6,
+          "total": 6,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 6,
+          "total": 6,
+          "value": 1.0
+        }
+      }
+    },
+    "exact_gold_source_span": {
+      "correct": 93,
+      "total": 93,
+      "value": 1.0
+    },
+    "source_slice_integrity": {
+      "correct": 93,
+      "total": 93,
+      "value": 1.0
+    },
+    "mention_offset_integrity": {
+      "correct": 93,
+      "total": 93,
+      "value": 1.0
+    },
+    "original_report_preservation": {
+      "correct": 74,
+      "total": 74,
+      "value": 1.0
+    },
+    "malformed_input": {
+      "correct": 6,
+      "total": 6,
+      "value": 1.0
+    },
+    "unexpected_parser_errors": 0
+  },
+  "category_metrics": {
+    "abbreviations": {
+      "reports": 10,
+      "valid_reports": 10,
+      "gold_claims": 11,
+      "predicted_claims": 11,
+      "extraction": {
+        "true_positive": 11,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 11,
+          "total": 11,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 2,
+          "total": 2,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 11,
+        "total": 11,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 11,
+        "total": 11,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 11,
+        "total": 11,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 10,
+        "total": 10,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0
+    },
+    "ambiguous": {
+      "reports": 7,
+      "valid_reports": 7,
+      "gold_claims": 8,
+      "predicted_claims": 8,
+      "extraction": {
+        "true_positive": 8,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 7,
+          "total": 7,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 1,
+          "total": 1,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 7,
+        "total": 7,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0
+    },
+    "attributes": {
+      "reports": 13,
+      "valid_reports": 13,
+      "gold_claims": 14,
+      "predicted_claims": 14,
+      "extraction": {
+        "true_positive": 14,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 6,
+          "total": 6,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 6,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 6,
+            "total": 6,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 6,
+            "total": 6,
+            "value": 1.0
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 6,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 6,
+            "total": 6,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 6,
+            "total": 6,
+            "value": 1.0
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 6,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 6,
+            "total": 6,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 6,
+            "total": 6,
+            "value": 1.0
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 14,
+        "total": 14,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 14,
+        "total": 14,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 14,
+        "total": 14,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 13,
+        "total": 13,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0
+    },
+    "coordination": {
+      "reports": 10,
+      "valid_reports": 10,
+      "gold_claims": 20,
+      "predicted_claims": 20,
+      "extraction": {
+        "true_positive": 20,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 20,
+          "total": 20,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 18,
+          "total": 18,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 2,
+          "total": 2,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 20,
+        "total": 20,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 20,
+        "total": 20,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 20,
+        "total": 20,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 10,
+        "total": 10,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0
+    },
+    "formatting": {
+      "reports": 11,
+      "valid_reports": 11,
+      "gold_claims": 17,
+      "predicted_claims": 17,
+      "extraction": {
+        "true_positive": 17,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 17,
+          "total": 17,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 15,
+          "total": 15,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 2,
+          "total": 2,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 17,
+        "total": 17,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 17,
+        "total": 17,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 17,
+        "total": 17,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 11,
+        "total": 11,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0
+    },
+    "input_validation": {
+      "reports": 8,
+      "valid_reports": 2,
+      "gold_claims": 0,
+      "predicted_claims": 0,
+      "extraction": {
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "recall": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "polarity": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "certainty": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "temporal_context": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "severity": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "rate_or_qualifier": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "location": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "normalization_status": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "explicit_null_finding": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "source_slice_integrity": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "mention_offset_integrity": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "original_report_preservation": {
+        "correct": 2,
+        "total": 2,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 6,
+        "total": 6,
+        "value": 1.0
+      },
+      "unexpected_parser_errors": 0
+    },
+    "negation": {
+      "reports": 13,
+      "valid_reports": 13,
+      "gold_claims": 19,
+      "predicted_claims": 19,
+      "extraction": {
+        "true_positive": 19,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 3,
+          "total": 3,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 19,
+        "total": 19,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 19,
+        "total": 19,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 19,
+        "total": 19,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 13,
+        "total": 13,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0
+    },
+    "repetition": {
+      "reports": 4,
+      "valid_reports": 4,
+      "gold_claims": 8,
+      "predicted_claims": 8,
+      "extraction": {
+        "true_positive": 8,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 4,
+        "total": 4,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0
+    },
+    "safeguards": {
+      "reports": 7,
+      "valid_reports": 7,
+      "gold_claims": 9,
+      "predicted_claims": 9,
+      "extraction": {
+        "true_positive": 9,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 1,
+          "total": 1,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 4,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 4,
+            "total": 4,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 4,
+            "total": 4,
+            "value": 1.0
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 9,
+        "total": 9,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 9,
+        "total": 9,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 9,
+        "total": 9,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 7,
+        "total": 7,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0
+    },
+    "simple": {
+      "reports": 8,
+      "valid_reports": 8,
+      "gold_claims": 8,
+      "predicted_claims": 8,
+      "extraction": {
+        "true_positive": 8,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 8,
+          "total": 8,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 4,
+          "total": 4,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 4,
+          "total": 4,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 3,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 3,
+            "total": 3,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 3,
+            "total": 3,
+            "value": 1.0
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0
+    },
+    "temporal": {
+      "reports": 14,
+      "valid_reports": 14,
+      "gold_claims": 19,
+      "predicted_claims": 19,
+      "extraction": {
+        "true_positive": 19,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 19,
+          "total": 19,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 19,
+        "total": 19,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 19,
+        "total": 19,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 19,
+        "total": 19,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 14,
+        "total": 14,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0
+    },
+    "uncertainty": {
+      "reports": 13,
+      "valid_reports": 13,
+      "gold_claims": 16,
+      "predicted_claims": 16,
+      "extraction": {
+        "true_positive": 16,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 16,
+          "total": 16,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 14,
+          "total": 14,
+          "value": 1.0
+        },
+        "explicit_null_finding": {
+          "correct": 2,
+          "total": 2,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 1,
+            "total": 1,
+            "value": 1.0
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 16,
+        "total": 16,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 16,
+        "total": 16,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 16,
+        "total": 16,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 13,
+        "total": 13,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0
+    },
+    "unknown": {
+      "reports": 8,
+      "valid_reports": 8,
+      "gold_claims": 9,
+      "predicted_claims": 9,
+      "extraction": {
+        "true_positive": 9,
+        "false_positive": 0,
+        "false_negative": 0,
+        "precision": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "recall": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        }
+      },
+      "field_accuracy": {
+        "finding": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "polarity": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "certainty": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "temporal_context": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "severity": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "rate_or_qualifier": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "location": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        },
+        "normalization_status": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        }
+      },
+      "finding_strata": {
+        "canonical_finding": {
+          "correct": 0,
+          "total": 0,
+          "value": null
+        },
+        "explicit_null_finding": {
+          "correct": 9,
+          "total": 9,
+          "value": 1.0
+        }
+      },
+      "nonnull_attributes": {
+        "severity": {
+          "exact_value_true_positive": 3,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 3,
+            "total": 3,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 3,
+            "total": 3,
+            "value": 1.0
+          }
+        },
+        "rate_or_qualifier": {
+          "exact_value_true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          },
+          "recall": {
+            "correct": 0,
+            "total": 0,
+            "value": null
+          }
+        },
+        "location": {
+          "exact_value_true_positive": 3,
+          "false_positive": 0,
+          "false_negative": 0,
+          "precision": {
+            "correct": 3,
+            "total": 3,
+            "value": 1.0
+          },
+          "recall": {
+            "correct": 3,
+            "total": 3,
+            "value": 1.0
+          }
+        }
+      },
+      "exact_gold_source_span": {
+        "correct": 9,
+        "total": 9,
+        "value": 1.0
+      },
+      "source_slice_integrity": {
+        "correct": 9,
+        "total": 9,
+        "value": 1.0
+      },
+      "mention_offset_integrity": {
+        "correct": 9,
+        "total": 9,
+        "value": 1.0
+      },
+      "original_report_preservation": {
+        "correct": 8,
+        "total": 8,
+        "value": 1.0
+      },
+      "malformed_input": {
+        "correct": 0,
+        "total": 0,
+        "value": null
+      },
+      "unexpected_parser_errors": 0
+    }
+  },
+  "reproducibility": {
+    "canonical_results_sha256": "e113c5add551d041caa7116e8326ec08a06c5bf634a6cabcc6c4fd23962ca34f",
+    "evaluation_file_sha256": "e9e4327d93fdfbc9dc71606f9ff9617ec4f2b85f80e263fd24d5ffc5632209f6",
+    "identical_repeated_results": true
+  },
+  "initial_evaluation": {
+    "artifact": "artifacts/phase32/initial_evaluation_results.json",
+    "normalization_status_correct": 88,
+    "normalization_status_total": 93,
+    "mismatch_entries": 5,
+    "gold_changed": false
+  },
+  "tests": {
+    "passed": 335,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 5,
+    "seconds": 46.62,
+    "previous_tests": 219,
+    "new_tests_and_parameter_cases": 116,
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest -q -p scripts.phase25_test_cache -p test_support.phase31 -p test_support.phase32 --basetemp=.tmp\\phase32-full-tests",
+    "legacy_integration_mode": "Hash-verified prior evidence replay; not fresh loader/forward validation.",
+    "legacy_replay": {
+      "model_weights_loaded": false,
+      "model_forward_executed": false,
+      "replayed": [
+        "loading",
+        "ecg8_by_unchanged_phase25_guard",
+        "ecg1"
+      ]
+    }
+  },
+  "preservation": {
+    "baseline_files_checked": 283,
+    "unchanged_files": 280,
+    "authorized_modified_files": {
+      "src/cardioguard/report_parser.py": {
+        "before": "afdef85f0fff722461d3e9c9af8cf589710799b4d4616f28784f44fce0a52872",
+        "after": "7f1c7b784e9ecba64b734259a8bdcc4c6fcbcb7d840c516b83d4a4993b946634"
+      },
+      "docs/phase3_handover.md": {
+        "before": "9b54d215904809f8fcc0be31077483299adb293b88ee55b6fdbcd099a80f8f08",
+        "after": "9817602c41f08df3c61c4d61f60d9460106efd494861040668d8a065205b8f8e"
+      },
+      "PROJECT_STATUS.md": {
+        "before": "966afeebe53693ce305f490a9cbe51fa899894776182be905dcfcadd039b0e3f",
+        "after": "5a1967abc9fc82ea12867108b914e9105a52492805d2d6af2cc15f6c96c0a9b1"
+      }
+    },
+    "phase1_phase2_implementations_model_artifacts_raw_data_previous_guards_unchanged": true,
+    "v11_schema_file_and_json_schema_unchanged": true,
+    "captured_phase1_distribution_metadata_files_unchanged": 42,
+    "legacy_runtime_distributions_checked": 27,
+    "legacy_runtime_version_inventory_unchanged": true,
+    "scope": "Original file/config/data/artifact hashes, captured Phase 1 distribution METADATA and legacy package versions; no full environment binary snapshot."
+  },
+  "new_files": {
+    "src/cardioguard/advanced_parser.py": {
+      "size_bytes": 11733,
+      "sha256": "9973658da7511d4c5c2621f0ca8d4db284da12f7c7e98b3b217ab517466942d9"
+    },
+    "src/cardioguard/claim_evaluation.py": {
+      "size_bytes": 6284,
+      "sha256": "1ee03865a0f2576708aafa972f9366c3f3d3c7b6801b67d7ae7d825e6379fbac"
+    },
+    "src/cardioguard/claim_schema_v12.py": {
+      "size_bytes": 3117,
+      "sha256": "98fd7fc94e6bd798a7541c03dacb57d5fbe79c0d187b03a0b22a4109e9594190"
+    },
+    "scripts/evaluate_claim_parser.py": {
+      "size_bytes": 1784,
+      "sha256": "a23abac13b80b67b8dd0ba919881ec330c9129ac4a76bb235a87b261f871896a"
+    },
+    "tests/test_advanced_parser.py": {
+      "size_bytes": 10448,
+      "sha256": "ce782cee274a1e989597cad1105e02245585cf1a32a30b213bda777545b2cbc0"
+    },
+    "test_support/phase32.py": {
+      "size_bytes": 2826,
+      "sha256": "ba3642de4aefaca79ce745fca81b6fd07dbef16776029af44a4aed8e991906d2"
+    },
+    "docs/phase3_2_annotation_guidelines.md": {
+      "size_bytes": 8288,
+      "sha256": "d23136d46d2a0352529e34aab424a0e9fcd4ccf05b303a3d6156fb83e818e390"
+    },
+    "docs/phase3_2_parser_report.md": {
+      "size_bytes": 14399,
+      "sha256": "a707906979d8c6aa02b3a5111e417bb1372a5ea8b3ee8a51b1149680f194f680"
+    },
+    "artifacts/phase32/annotated_reports.json": {
+      "size_bytes": 64324,
+      "sha256": "039428c3a4955f49a6812b0c47e7b9ec54d02a3f6f9aafd5334de14f31ed46a8"
+    },
+    "artifacts/phase32/annotation_freeze.json": {
+      "size_bytes": 438,
+      "sha256": "d651fc578e125ced7c1135752af6b206634dcdef84348c8e521441d42ac7929c"
+    },
+    "artifacts/phase32/annotation_source.py": {
+      "size_bytes": 12747,
+      "sha256": "f52b280ba09d8d7858d45d9ef4955ef7c3bdbe8262cf308ded39efeb1bfb59f8"
+    },
+    "artifacts/phase32/evaluation_results.json": {
+      "size_bytes": 145491,
+      "sha256": "e9e4327d93fdfbc9dc71606f9ff9617ec4f2b85f80e263fd24d5ffc5632209f6"
+    },
+    "artifacts/phase32/initial_evaluation_provenance.json": {
+      "size_bytes": 453,
+      "sha256": "66c8b93ac5a3220ea785ab9075e2c6e012f30c0c631dde9ba56f758702d72d8d"
+    },
+    "artifacts/phase32/initial_evaluation_results.json": {
+      "size_bytes": 148701,
+      "sha256": "a08719333f385ceaf7620d2c41907093ef210635ee79f1d59a6f8d33e29719e7"
+    },
+    "artifacts/phase32/legacy_test_replay_manifest.json": {
+      "size_bytes": 994,
+      "sha256": "73449bc585e1ef88b11356dd91dec7e5879bfb827824058515b9d5becd82f713"
+    },
+    "artifacts/phase32/report_claims_v12.schema.json": {
+      "size_bytes": 6334,
+      "sha256": "df58254ffc5598bdc2ca87f22c3f8940d6ae72dd6bcb669b5ef4079e3c055d84"
+    }
+  },
+  "no_new_dependencies": true,
+  "no_network_or_data_download": true,
+  "no_real_patient_reports": true,
+  "no_model_tensor_deserialization_or_forward": true,
+  "clinical_verification": false,
+  "clinical_correctness_confidence": false,
+  "harm_score": false,
+  "clinical_findings_enabled": false,
+  "verification_verdicts_enabled": false,
+  "application_started": false,
+  "phase33_started": false,
+  "limitations": [
+    "Same-author specification-driven synthetic development set, not independent clinical/held-out accuracy.",
+    "English regex rules can missegment/mislabel unsupported complex grammar and temporal comparisons.",
+    "Only 6 severity, 9 rate/qualifier and 6 location non-null annotations."
+  ],
+  "completion_gates": {
+    "annotation_guidelines": true,
+    "independent_expected_labels_frozen": true,
+    "regression_and_safeguard_tests": true,
+    "reproducible_metrics_with_limits": true,
+    "full_suite": true,
+    "phase1_phase2_preservation": true
+  }
+}

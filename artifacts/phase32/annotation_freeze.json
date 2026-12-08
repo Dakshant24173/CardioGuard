@@ -1,0 +1,8 @@
+{
+  "dataset_version": "synthetic-annotations-1.0",
+  "frozen_utc": "2026-11-07T19:45:15.805310+00:00",
+  "dataset_sha256": "039428c3a4955f49a6812b0c47e7b9ec54d02a3f6f9aafd5334de14f31ed46a8",
+  "authoring_source_sha256": "f52b280ba09d8d7858d45d9ef4955ef7c3bdbe8262cf308ded39efeb1bfb59f8",
+  "guidelines_sha256": "d23136d46d2a0352529e34aab424a0e9fcd4ccf05b303a3d6156fb83e818e390",
+  "advanced_parser_executed_before_freeze": false
+}

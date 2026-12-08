@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+data/raw/
+data/processed/
+data/samples/
+.env
+.tmp/
+
+# Isolated exp0 interpreter, native libraries, downloads and build cache
+.runtime/

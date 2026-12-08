@@ -1,0 +1,105 @@
+{
+  "browser": {
+    "application_fix_made": false,
+    "bound_to": "127.0.0.1:8501",
+    "manual_upload_verified": false,
+    "ordinary_browser_transfer_tested": false,
+    "reason": "Local browser controls are disabled in Work settings. The previous in-app attempt stalled in file selection and closed with WebSocket 1006. HTTP health success does not verify WebSocket or browser file transfer.",
+    "root_http_status": 200,
+    "server_http_health": "ok",
+    "websocket_stability_resolved": false,
+    "why_no_speculative_fix": "The recorded failure preceded verified inference start, so synchronous model execution was not established as its cause. Upload limits, confirmations, session handling, timeout, and worker lifecycle remain unchanged."
+  },
+  "clinical_validation": {
+    "performed": false,
+    "readiness_document": "docs/clinical_validation_readiness.md",
+    "requirements": "Ethics/institutional approval; authorized datasets; independent expert annotations and adjudication; patient-level separation; independent external cohort; prespecified endpoints/statistical plan and sample-size justification; calibration/subgroup analyses where justified; prospective validation if intended use requires it."
+  },
+  "engineering_only": true,
+  "files_created": [
+    "docs/phase6_3_extension_generic_ecg_and_browser.md",
+    "docs/phase6_3_extension_run_instructions.md",
+    "docs/clinical_validation_readiness.md",
+    "tests/test_phase63_extension.py",
+    "scripts/audit_phase63_extension.py",
+    "artifacts/phase63_extension/focused_tests.xml",
+    "artifacts/phase63_extension/application_tests.xml",
+    "artifacts/phase63_extension/backend_tests.xml",
+    "artifacts/phase63_extension/test_results.json",
+    "artifacts/phase63_extension/browser_transport.json",
+    "artifacts/phase63_extension/preservation_manifest.json",
+    "artifacts/phase63_extension/preservation_results.json",
+    "artifacts/phase63_extension/extension_summary.json"
+  ],
+  "files_modified": [
+    "PROJECT_STATUS.md"
+  ],
+  "generic_ecg": {
+    "current_supported_upload": "Only the ten checksum-matched PTB-XL 1.0.3 100 Hz WFDB16 .hea/.dat record pairs in artifacts/phase63/upload_scope.json; 12 leads in exact canonical order, 1000 samples, ten seconds, finite physical mV, exact metadata/hash match. No generic arrays or external WFDB.",
+    "formats_accepted_for_generic_data": [],
+    "implemented": false,
+    "model_validity_for_external_data": "Not established; no generic scores or clinical comparisons generated.",
+    "new_contract_implemented": false,
+    "new_versioned_evidence_contract_required": true,
+    "phase4_adapter_implemented": false,
+    "reason": "The original runner requires authentic PTB-XL row/path/metadata and source hashes. ECG Evidence 1.0 and Phase 4 validators rebuild and bind those identities. Translating an arbitrary record into these structures would fabricate provenance; a parallel versioned contract and integration path do not exist."
+  },
+  "inference_rerun": false,
+  "limitations": [
+    "Ordinary-browser upload and WebSocket stability remain unverified.",
+    "The CUA-enabled browser surface could not be used because local browser control is disabled in Work settings.",
+    "AppTest session-continuity results do not establish manual HTTP/WebSocket upload behavior.",
+    "The full historical test suite was not rerun.",
+    "No clinical validation was performed."
+  ],
+  "phase": "6.3-extension",
+  "phase64_started": false,
+  "preservation": {
+    "app_package_versions_verified": 44,
+    "baseline_manifest": "artifacts/phase63_extension/preservation_manifest.json",
+    "captured_preexisting_files": 461,
+    "complete_runtime_binary_trees_hashed": false,
+    "final_results": "artifacts/phase63_extension/preservation_results.json",
+    "frozen_contract_hashes_verified": 3,
+    "legacy_package_versions_verified": 27,
+    "new_files_since_capture": 12,
+    "no_environment_packages_installed": true,
+    "only_preexisting_file_modified": "PROJECT_STATUS.md",
+    "phase1_distribution_metadata_files_verified": 42,
+    "selected_model_bundle_files_sha256_verified": 5,
+    "unchanged_preexisting_files": 460,
+    "unexpected_changes": []
+  },
+  "status": "investigation_complete_generic_support_blocked_browser_transfer_unverified",
+  "tests": {
+    "application_regression": {
+      "errors": 0,
+      "failures": 0,
+      "seconds": 73.033,
+      "sha256": "6ecce9c52eeb99f3f9af1db9721b155c280658175c8c90962b14b7bc69773785",
+      "skipped": 0,
+      "tests": 131
+    },
+    "backend_regression": {
+      "errors": 0,
+      "failures": 0,
+      "seconds": 79.466,
+      "sha256": "1230248806613e813b447edbffcb4b7e702fab8f35632d8e6c0f88f21087f224",
+      "skipped": 0,
+      "tests": 648
+    },
+    "clinical_metrics": null,
+    "engineering_tests_only": true,
+    "focus": {
+      "errors": 0,
+      "failures": 0,
+      "seconds": 4.585,
+      "sha256": "a692ae4e87c5463a35554adcea67e9ca82943c4bb2bc7134a22b199675bdc836",
+      "skipped": 0,
+      "tests": 7
+    },
+    "fresh_ecg_inference_performed": false,
+    "historical_full_suite_rerun": false,
+    "phase": "6.3-extension"
+  }
+}

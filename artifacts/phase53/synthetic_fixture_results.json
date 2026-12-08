@@ -1,0 +1,328 @@
+{
+  "adjudication_sha256": "0e2975223d51fc28c0840d87d5378f5763ab8899e4529777180559a37ead656c",
+  "agreement_calculated": false,
+  "cases": 38,
+  "clinical_or_parser_performance_calculated": false,
+  "expectations_met": 38,
+  "guidelines_sha256": "98b7e3af12f2dc6c8bb12abc3f3be33b1bf8023f10be34955e4bf8eb201da54b",
+  "human_adjudications_completed": 0,
+  "independent_human_annotation": false,
+  "independent_human_annotations_completed": 0,
+  "phase": "5.3",
+  "protocol_frozen_at": "2026-11-08T19:02:34.299761+00:00",
+  "protocol_sha256": "55a3059c89813171614fe4032c13e31c068f2fec2381e817f7bcedce3aaf3059",
+  "protocol_version": "phase53-independent-annotation-1.0",
+  "results": [
+    {
+      "accepted": true,
+      "case_id": "valid_independent_schema_not_human_work",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    },
+    {
+      "accepted": true,
+      "case_id": "empty_source_explicit_zero_occurrences",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    },
+    {
+      "accepted": true,
+      "case_id": "nested_negation_and_ambiguous_polarity",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    },
+    {
+      "accepted": true,
+      "case_id": "historical_current_kept_separate",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    },
+    {
+      "accepted": true,
+      "case_id": "identical_shared_scope_disjoint_mentions",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    },
+    {
+      "accepted": true,
+      "case_id": "repeated_mentions_not_merged",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    },
+    {
+      "accepted": true,
+      "case_id": "unsupported_canonical_null_and_null_attributes",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    },
+    {
+      "accepted": true,
+      "case_id": "unicode_crlf_offsets",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    },
+    {
+      "accepted": true,
+      "case_id": "source_supported_attributes",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    },
+    {
+      "accepted": true,
+      "case_id": "separate_adjudication_with_immutable_originals",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    },
+    {
+      "accepted": true,
+      "case_id": "empty_report_adjudication",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "invalid_source_offsets",
+      "error_code": "source_span_mismatch",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "missing_source_hash",
+      "error_code": "schema_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "unknown_canonical_name_rejected",
+      "error_code": "schema_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "ambiguous_polarity_requires_flag_and_comment",
+      "error_code": "schema_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "invalid_polarity",
+      "error_code": "schema_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "invalid_certainty",
+      "error_code": "schema_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "invalid_temporal_context",
+      "error_code": "schema_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "explicit_null_field_cannot_be_omitted",
+      "error_code": "schema_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "protocol_version_mismatch",
+      "error_code": "schema_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "annotation_schema_version_mismatch",
+      "error_code": "schema_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "parser_predictions_seen",
+      "error_code": "schema_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "peer_labels_seen_before_initial_submission",
+      "error_code": "schema_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "fictional_annotation_cannot_claim_human_authorship",
+      "error_code": "schema_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "duplicate_report_identifiers",
+      "error_code": "duplicate_source_report_id",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "duplicate_annotation_identifiers",
+      "error_code": "duplicate_annotation_submission",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "duplicate_logical_role_submission",
+      "error_code": "duplicate_annotation_submission",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "overlapping_mention_spans",
+      "error_code": "schema_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "missing_second_annotator_before_adjudication",
+      "error_code": "both_complete_initial_cohorts_required",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "invalid_adjudicator_reference",
+      "error_code": "invalid_adjudication_reference",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "altered_original_annotation_snapshot",
+      "error_code": "original_annotation_snapshot_mismatch",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "uncovered_original_occurrence",
+      "error_code": "adjudication_occurrence_coverage_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "premature_adjudication_timestamp",
+      "error_code": "adjudication_precedes_complete_cohort_seal",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": false,
+      "case_id": "duplicate_role_identity",
+      "error_code": "schema_invalid",
+      "expectation_met": true,
+      "expected_valid": false,
+      "synthetic_only": true
+    },
+    {
+      "accepted": true,
+      "case_id": "duplicate_submit_preserves_original",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    },
+    {
+      "accepted": true,
+      "case_id": "external_tamper_detected",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    },
+    {
+      "accepted": true,
+      "case_id": "blind_exports_and_adjudicator_gate",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    },
+    {
+      "accepted": true,
+      "case_id": "protected_output_rejected",
+      "error_code": null,
+      "expectation_met": true,
+      "expected_valid": true,
+      "synthetic_only": true
+    }
+  ],
+  "schema_sha256": "4bba843951e0db3e031eafe5d018fad3e68e3082289472f5db8a32a6562a962b",
+  "synthetic_infrastructure_only": true,
+  "validation_code_sha256": {
+    "scripts/audit_annotation_readiness.py": "6ef0b51e51640983a847c1bee6037be01948a4afda6e380e31471cc377a5d58b",
+    "scripts/manage_annotations.py": "085d156044b92b1c6c546d9cbdaff157cc13d618629b58f01db5f96f6fe75d90",
+    "src/cardioguard/annotation_workflow.py": "99928f9ac6f58645c40ed86215a8f1676907a74ecd11f00302b51895d194dfd3"
+  }
+}

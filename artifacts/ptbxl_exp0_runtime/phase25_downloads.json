@@ -1,0 +1,200 @@
+{
+  "files": [
+    {
+      "url": "https://physionet-open.s3.amazonaws.com/ptb-xl/1.0.1/SHA256SUMS.txt",
+      "path": "artifacts/ptbxl_exp0_runtime/phase25_metadata/SHA256SUMS_1.0.1.txt",
+      "retrieved_utc": "2026-11-07T17:00:54.143092+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/SHA256SUMS_1.0.1.txt.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 8298464,
+      "sha256": "2be684997575c9e8a006a6bc15ba0eb89a1b7ddfd585be39c19b103c7eb56ea3"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/03000/03273_lr.dat",
+      "path": "data/raw/ptb-xl-phase25/records100/03000/03273_lr.dat",
+      "retrieved_utc": "2026-11-07T17:01:03.863419+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/03273_lr.dat.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 24000,
+      "sha256": "94e1d4103f9e61d98d7c1851771a814894dc9a14f8a3f95bf9a9f0fdf4e5746e"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/03000/03273_lr.hea",
+      "path": "data/raw/ptb-xl-phase25/records100/03000/03273_lr.hea",
+      "retrieved_utc": "2026-11-07T17:01:03.058719+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/03273_lr.hea.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 592,
+      "sha256": "6c05511cfae24cc7573bfa5d4fd832f2fb3c791d18a801ef5e266ca7a72d2a28"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/03000/03401_lr.dat",
+      "path": "data/raw/ptb-xl-phase25/records100/03000/03401_lr.dat",
+      "retrieved_utc": "2026-11-07T17:01:05.713654+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/03401_lr.dat.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 24000,
+      "sha256": "de0a74cf906613e64b6e041adc362bd84761ed196d287482007797ed9e15eb8a"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/03000/03401_lr.hea",
+      "path": "data/raw/ptb-xl-phase25/records100/03000/03401_lr.hea",
+      "retrieved_utc": "2026-11-07T17:01:05.423781+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/03401_lr.hea.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 598,
+      "sha256": "6d61e07a0997a151813a61966e0efd5d8099b93db6def009e74f1ade3d2f3b13"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06233_lr.dat",
+      "path": "data/raw/ptb-xl-phase25/records100/06000/06233_lr.dat",
+      "retrieved_utc": "2026-11-07T17:01:11.332080+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/06233_lr.dat.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 24000,
+      "sha256": "0e59170e98d65350f295e5d12af5e9f4a0049ec9b2eeddda8e107505cccaa7e8"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/06000/06233_lr.hea",
+      "path": "data/raw/ptb-xl-phase25/records100/06000/06233_lr.hea",
+      "retrieved_utc": "2026-11-07T17:01:10.716170+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/06233_lr.hea.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 608,
+      "sha256": "1fc2a8240e983fecf8e92f96435d1a88fdda035f1efd583dc772712c638fd417"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/07000/07045_lr.dat",
+      "path": "data/raw/ptb-xl-phase25/records100/07000/07045_lr.dat",
+      "retrieved_utc": "2026-11-07T17:01:08.379215+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/07045_lr.dat.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 24000,
+      "sha256": "5e46fa43364cb21deccde3a0e221c2d393302e7feff42cc24cb18080b34c6de0"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/07000/07045_lr.hea",
+      "path": "data/raw/ptb-xl-phase25/records100/07000/07045_lr.hea",
+      "retrieved_utc": "2026-11-07T17:01:07.962746+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/07045_lr.hea.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 605,
+      "sha256": "025b1fe2ee80bb18502d53a1a3d629d12b3793e8fb466a10d029cdea1f30f389"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/08000/08251_lr.dat",
+      "path": "data/raw/ptb-xl-phase25/records100/08000/08251_lr.dat",
+      "retrieved_utc": "2026-11-07T17:01:00.855515+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/08251_lr.dat.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 24000,
+      "sha256": "001a006146babbaad91335e4200452adf5866de7f6848f3d13678ffc100c3acb"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/08000/08251_lr.hea",
+      "path": "data/raw/ptb-xl-phase25/records100/08000/08251_lr.hea",
+      "retrieved_utc": "2026-11-07T17:01:00.570161+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/08251_lr.hea.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 605,
+      "sha256": "aa0d57d270eb5b02ce204e9fd1b46e62736511de6bb69fad15aa6a2436f9fa99"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/11000/11079_lr.dat",
+      "path": "data/raw/ptb-xl-phase25/records100/11000/11079_lr.dat",
+      "retrieved_utc": "2026-11-07T17:01:03.100082+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/11079_lr.dat.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 24000,
+      "sha256": "6c9c15fbe71e4a039ab53e14e396e6949f2db4a5ad3a6ed8113f0092cf615808"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/11000/11079_lr.hea",
+      "path": "data/raw/ptb-xl-phase25/records100/11000/11079_lr.hea",
+      "retrieved_utc": "2026-11-07T17:01:03.083910+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/11079_lr.hea.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 599,
+      "sha256": "c867a0ca0d39d2fb4b9c5744e4939c787044e27ff174f313063b06a92e7b71f8"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/13000/13041_lr.dat",
+      "path": "data/raw/ptb-xl-phase25/records100/13000/13041_lr.dat",
+      "retrieved_utc": "2026-11-07T17:01:00.937198+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/13041_lr.dat.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 24000,
+      "sha256": "e780bedd845c9610f129cb6c3c355a2c45db83e81d5d9c16ce99542a3c4255fd"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/13000/13041_lr.hea",
+      "path": "data/raw/ptb-xl-phase25/records100/13000/13041_lr.hea",
+      "retrieved_utc": "2026-11-07T17:01:00.531897+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/13041_lr.hea.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 603,
+      "sha256": "4c4b5850fa03e774a79137e663d47a65c5e8265dcf2599df6ad87ca65e44a37b"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/16000/16116_lr.dat",
+      "path": "data/raw/ptb-xl-phase25/records100/16000/16116_lr.dat",
+      "retrieved_utc": "2026-11-07T17:01:06.421252+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/16116_lr.dat.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 24000,
+      "sha256": "841a05764ce63fc0cb14cc5b487278509e120ff7e59966e2d4aa2537fa8e5600"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/16000/16116_lr.hea",
+      "path": "data/raw/ptb-xl-phase25/records100/16000/16116_lr.hea",
+      "retrieved_utc": "2026-11-07T17:01:05.426261+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/16116_lr.hea.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 610,
+      "sha256": "3f5081ce4757711a68504020f8931b70bae2da2a73a86a1703f55ed4d042981e"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/21000/21388_lr.dat",
+      "path": "data/raw/ptb-xl-phase25/records100/21000/21388_lr.dat",
+      "retrieved_utc": "2026-11-07T17:01:09.507345+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/21388_lr.dat.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 24000,
+      "sha256": "3d52b91044c92dd37b7816f023e49e7c30fbfe3c62cce6186693907345c5f54f"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/21000/21388_lr.hea",
+      "path": "data/raw/ptb-xl-phase25/records100/21000/21388_lr.hea",
+      "retrieved_utc": "2026-11-07T17:01:08.373806+00:00",
+      "response_headers": "artifacts/ptbxl_exp0_runtime/phase25_metadata/http/21388_lr.hea.headers.txt",
+      "status": "downloaded",
+      "size_bytes": 591,
+      "sha256": "e6e2dd30aed5fe465281e98968f49fc5f15a3a74fea9f50c94d6b98d04ad5d2f"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/00000/00008_lr.dat",
+      "path": "data/raw/ptb-xl/records100/00000/00008_lr.dat",
+      "status": "reused",
+      "reason": null,
+      "size_bytes": 24000,
+      "sha256": "8fbb29fe211d4fbfd718111c459efdcb6788bb5e9598a30961d98d54c7d490e7"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/00000/00008_lr.hea",
+      "path": "data/raw/ptb-xl/records100/00000/00008_lr.hea",
+      "status": "reused",
+      "reason": null,
+      "size_bytes": 594,
+      "sha256": "76578466fc1fb3813652a5642380b7eafb23aa5ad88aa1acb7217eb9b1d05941"
+    }
+  ],
+  "metadata_copies": [
+    {
+      "source": "data/raw/ptb-xl/ptbxl_database.csv",
+      "destination": "data/raw/ptb-xl-phase25/ptbxl_database.csv",
+      "sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+      "size_bytes": 6594879,
+      "downloaded": false
+    }
+  ]
+}

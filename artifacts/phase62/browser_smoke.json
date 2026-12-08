@@ -1,0 +1,36 @@
+{
+  "actual_browser_actions": [
+    "Opened CardioGuard overview",
+    "Navigated to ECG & report",
+    "Loaded original existing fictional report",
+    "Prepared exact sources",
+    "Verified Run review disabled until explicit pairing confirmation",
+    "Confirmed fictional engineering pairing",
+    "Ran real backend review",
+    "Observed Review workspace: completed_abstaining, four original claims, explanation audit Passed, manual review attention and uncalibrated scores",
+    "Verified final desktop overview at 1280x900 and narrow overview at 390x844; temporary viewport reset"
+  ],
+  "desktop_screenshot": "artifacts/phase62/desktop_overview.jpg",
+  "full_browser_automation_not_claimed": true,
+  "http_checks": [
+    {
+      "health_body": "ok",
+      "http_status": 200,
+      "url": "http://127.0.0.1:8501/_stcore/health"
+    },
+    {
+      "health_body": null,
+      "http_status": 200,
+      "url": "http://127.0.0.1:8501/"
+    }
+  ],
+  "local_browser_verified": true,
+  "loopback_only": true,
+  "narrow_screenshot": "artifacts/phase62/narrow_overview.jpg",
+  "new_inference": false,
+  "phase": "6.2",
+  "public_deployment": false,
+  "real_patient_report_used": false,
+  "saved_mode_ui_verified_by": "tests/test_app_workflow.py::test_saved_mode_requires_user_text_and_explicit_pairing",
+  "url": "http://127.0.0.1:8501"
+}

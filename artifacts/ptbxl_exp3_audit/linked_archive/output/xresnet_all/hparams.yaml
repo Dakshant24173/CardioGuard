@@ -1,0 +1,5 @@
+finetuning: false
+loss_fn: !!python/name:torch.nn.functional.binary_cross_entropy_with_logits ''
+lr: 0.001
+opt: !!python/name:torch.optim.adamw.AdamW ''
+wd: 0.001

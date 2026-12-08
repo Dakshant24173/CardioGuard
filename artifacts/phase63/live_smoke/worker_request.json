@@ -1,0 +1,30 @@
+{
+  "action": "infer",
+  "confirmation": {
+    "confirmed": true,
+    "declaration": "Caller confirmed this exact checksum-matched ECG and its metadata for fresh engineering inference",
+    "source_sha256": "d1797048652957ea058f5da2516e4a3d6eb63741321ffc40176ebc09faedaa89"
+  },
+  "job_id": "1be9d02dc5534c588a1dc02d1a32db74",
+  "protocol_version": "phase63-upload-1.0",
+  "source": {
+    "ecg_id": "8",
+    "input_files": {
+      "dat": {
+        "bytes": 24000,
+        "filename": "00008_lr.dat",
+        "sha256": "8fbb29fe211d4fbfd718111c459efdcb6788bb5e9598a30961d98d54c7d490e7"
+      },
+      "hea": {
+        "bytes": 594,
+        "filename": "00008_lr.hea",
+        "sha256": "76578466fc1fb3813652a5642380b7eafb23aa5ad88aa1acb7217eb9b1d05941"
+      }
+    },
+    "metadata_sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+    "protocol_version": "phase63-upload-1.0",
+    "record_path": "records100/00000/00008_lr",
+    "scope_sha256": "4c21afde73049b0c982296f9bb6f0193f148c1bc51344f755eb82a4c2634d20a"
+  },
+  "worker_sha256": "86c759792197d892b1ee0ec65639c09195caa42818cd22f5d02d6bf121ab1d1e"
+}

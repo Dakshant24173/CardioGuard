@@ -1,0 +1,137 @@
+{
+  "all_checks_passed": true,
+  "architecture_sha256": "92b5d79102b2457e8c3ecd20ed4a8e7351c8b709b54d56a0e144c141676caffc",
+  "audit_script_sha256": "0327362081731c827f942f1936bc5d096fe0f3a2af057c9eb26b5d06aee96f15",
+  "audit_version": "phase61-design-audit-1.0",
+  "checks": [
+    {
+      "detail": {
+        "definitions": 24,
+        "legacy_definitions_static_only": 3,
+        "modern_callables": 21
+      },
+      "name": "actual_backend_definitions_and_source_hashes",
+      "passed": true
+    },
+    {
+      "detail": {
+        "exact_pydantic_schema_snapshots": 8,
+        "external_json_schema_validator_executed": false,
+        "source_validation_also_required": true
+      },
+      "name": "schema_snapshot_compatibility",
+      "passed": true
+    },
+    {
+      "detail": {
+        "cases": [
+          {
+            "case_id": "v11_four_targets",
+            "explanation_state": "validated",
+            "explanations": 4,
+            "status": "completed_abstaining",
+            "unsafe_generated_wording_hits": 0
+          },
+          {
+            "case_id": "raw_v11_default",
+            "explanation_state": "validated",
+            "explanations": 4,
+            "status": "completed_abstaining",
+            "unsafe_generated_wording_hits": 0
+          },
+          {
+            "case_id": "mismatched_report",
+            "explanation_state": "pipeline_failed",
+            "explanations": 1,
+            "status": "rejected",
+            "unsafe_generated_wording_hits": 0
+          },
+          {
+            "case_id": "missing_evidence",
+            "explanation_state": "pipeline_failed",
+            "explanations": 1,
+            "status": "rejected",
+            "unsafe_generated_wording_hits": 0
+          },
+          {
+            "case_id": "unavailable",
+            "explanation_state": "validated",
+            "explanations": 1,
+            "status": "completed_abstaining",
+            "unsafe_generated_wording_hits": 0
+          }
+        ],
+        "clinical_metrics": null,
+        "new_ecg_inference": false,
+        "source_inputs_unchanged": true,
+        "synthetic_engineering_only": true
+      },
+      "name": "existing_synthetic_pipeline_to_review_contracts",
+      "passed": true
+    },
+    {
+      "detail": {
+        "legacy_distribution_versions_checked": 27,
+        "legacy_python": "3.7.4",
+        "modern_packages": {
+          "fastai": null,
+          "matplotlib": "3.11.2",
+          "numpy": "2.5.4",
+          "pandas": "3.1.1",
+          "pydantic": "2.14.3",
+          "pytest": "9.2.0",
+          "scikit-learn": null,
+          "streamlit": null,
+          "torch": null,
+          "wfdb": "4.3.1"
+        },
+        "modern_python": "3.14.7",
+        "shared_runtime_compatible": false,
+        "streamlit_dependency_resolution_tested": false,
+        "streamlit_installed": false
+      },
+      "name": "separate_runtime_distribution_compatibility",
+      "passed": true
+    },
+    {
+      "detail": {
+        "design_documents": 4,
+        "implementation_started": false,
+        "local_links_resolved": 13,
+        "proposed_adapters_not_claimed_implemented": true
+      },
+      "name": "architecture_scope_inventory_and_links",
+      "passed": true
+    },
+    {
+      "detail": {
+        "authorized_current_documents_changed": [
+          "PROJECT_STATUS.md"
+        ],
+        "captured_files": 433,
+        "complete_environment_binary_tree_hashed": false,
+        "frozen_identities_verified": 3,
+        "phase1_distribution_metadata_files": 42,
+        "scope": "All regular project source, scripts, tests, docs, configs, artifacts and data; previous Phase54 captured paths; Phase1 distribution METADATA. Caches and complete runtime binary trees excluded.",
+        "unchanged": 432,
+        "unexpected_changes": []
+      },
+      "name": "historical_files_and_frozen_identities_preserved",
+      "passed": true
+    }
+  ],
+  "clinical_validation_performed": false,
+  "dependency_installation_performed": false,
+  "document_sha256": {
+    "docs/phase6_1_application_architecture.md": "7af1255e18d38c482bb3fdafe8d56bb760d01dd3248f28c0746b5d11bd6d33a5",
+    "docs/phase6_1_backend_integration_map.md": "c2c00d91bb935ef16c00cf8150dbbe9024f0f6f5f4d3a3dd28df8c91251cf55d",
+    "docs/phase6_1_ui_specification.md": "7453188ee0bf419179eade48859919b308a574a7439c18b1074be9aef9cd5735",
+    "docs/phase6_1_user_workflow.md": "ca31372d17624876ad6cfded16993a6a754cfe30a2ea8e8df8a98612ebcc1930"
+  },
+  "inventory_sha256": "9f3fa83d57a380a6dcda6b389443e3849669fb8790b0a1f4dadf3a8e3f8dc53f",
+  "model_inference_executed": false,
+  "model_loaded": false,
+  "phase": "6.1",
+  "ui_built": false,
+  "waveform_downloaded": false
+}

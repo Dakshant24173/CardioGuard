@@ -1,0 +1,370 @@
+{
+  "actual_ambiguous_target_mappings": 0,
+  "actual_checkpoint_training_exposure_verified": false,
+  "actual_ecg_performance_calculated": false,
+  "blocked_metrics": [
+    "Actual ECG diagnostic TP/FP/FN/TN, sensitivity, specificity, precision, F1, AUROC, AP and clinical prevalence",
+    "Independent clinical NLP accuracy/generalization",
+    "Real paired clinical support/contradiction correctness",
+    "Calibration, clinical utility and population confidence intervals on authored fixtures"
+  ],
+  "clinical_diagnostic_evaluation_ready": false,
+  "commands": {
+    "audit": ".\\.venv\\Scripts\\python.exe scripts\\audit_benchmark_readiness.py",
+    "complete": ".\\.venv\\Scripts\\python.exe -m pytest -q -p scripts.phase25_test_cache -p test_support.phase31 -p test_support.phase32 --basetemp=.tmp\\phase51-full-tests",
+    "focused": ".\\.venv\\Scripts\\python.exe -m pytest -q tests\\test_benchmark_audit.py -p scripts.phase25_test_cache -p test_support.phase31 -p test_support.phase32 --basetemp=.tmp\\phase51-focused-tests",
+    "repeat": ".\\.venv\\Scripts\\python.exe scripts\\audit_benchmark_readiness.py --output-dir .tmp\\phase51-repeat"
+  },
+  "completed_at_utc": "2026-11-08T10:32:23.386603+00:00",
+  "completion_meaning": "Benchmark design/reference audit complete; no clinical/model performance acceptance",
+  "composite_metric": null,
+  "dataset": {
+    "catalog_codes": 71,
+    "catalog_sha256": "ad05b0b1fcae83bb1230755ad9cfc7c96f303feddc08a4a9ad5bdc9ca63bac8f",
+    "downloads_performed": false,
+    "local_unique_ecgs": 13,
+    "metadata_sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+    "observed_codes": 71,
+    "patients": 18869,
+    "records": 21799,
+    "version": "1.0.3",
+    "waveform_pairs": 16
+  },
+  "deterministic_repeat": {
+    "all_byte_identical": true,
+    "products": {
+      "benchmark_readiness.json": true,
+      "benchmark_readiness.md": true,
+      "label_mapping_audit.json": true,
+      "split_audit.json": true,
+      "synthetic_benchmark_fixtures.json": true
+    }
+  },
+  "environment": {
+    "dependency_installation": false,
+    "legacy_versions_preserved": 27,
+    "phase1_python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "files_created": [
+    "src/cardioguard/benchmark_audit.py",
+    "scripts/audit_benchmark_readiness.py",
+    "tests/test_benchmark_audit.py",
+    "docs/phase5_1_benchmark_design.md",
+    "docs/phase5_1_reference_data_audit.md",
+    "docs/phase5_1_evaluation_protocol.md",
+    "docs/phase5_handover.md",
+    "artifacts/phase51/benchmark_readiness.json",
+    "artifacts/phase51/benchmark_readiness.md",
+    "artifacts/phase51/label_mapping_audit.json",
+    "artifacts/phase51/split_audit.json",
+    "artifacts/phase51/synthetic_benchmark_fixtures.json",
+    "artifacts/phase51/preservation_manifest.json",
+    "artifacts/phase51/protocol_freeze.json",
+    "artifacts/phase51/phase51_summary.json"
+  ],
+  "files_updated": [
+    "PROJECT_STATUS.md"
+  ],
+  "fold_record_counts": {
+    "1": 2175,
+    "10": 2198,
+    "2": 2181,
+    "3": 2192,
+    "4": 2174,
+    "5": 2174,
+    "6": 2173,
+    "7": 2176,
+    "8": 2173,
+    "9": 2183
+  },
+  "historical_parity_reuse": {
+    "all_validation": true,
+    "not_independent_accuracy_or_representative_cohort": true,
+    "patients": 10,
+    "permitted": "Engineering replay and annotation inventory only",
+    "probability_comparisons": 710,
+    "unique_records": 10
+  },
+  "independent_test_established": false,
+  "limitations": [
+    "Dataset annotation is not independent exhaustive clinical truth; missing labels remain unknown",
+    "Actual checkpoint run/cache/training exposure manifest unavailable",
+    "No complete local waveform/score cohort or current saved test-fold scores",
+    "Internally authored parser gold is not independent human/clinical annotation",
+    "Synthetic caller associations are not authenticated report/ECG pairings",
+    "Metadata/historical results already exposed; no fully blinded test claim",
+    "File/version preservation scope is explicit, not every runtime binary"
+  ],
+  "mappings": [
+    {
+      "canonical_finding": "atrial_fibrillation",
+      "dataset_listed_recordings": 1514,
+      "independently_verified_clinical_negatives": 0,
+      "model_class_index": 4,
+      "not_listed_clinical_unknown": 20285,
+      "source_description": "atrial fibrillation",
+      "source_scp_code": "AFIB",
+      "status": "exact_term_mapping"
+    },
+    {
+      "canonical_finding": "sinus_bradycardia",
+      "dataset_listed_recordings": 637,
+      "independently_verified_clinical_negatives": 0,
+      "model_class_index": 59,
+      "not_listed_clinical_unknown": 21162,
+      "source_description": "sinus bradycardia",
+      "source_scp_code": "SBRAD",
+      "status": "exact_term_mapping"
+    },
+    {
+      "canonical_finding": "sinus_rhythm",
+      "dataset_listed_recordings": 16748,
+      "independently_verified_clinical_negatives": 0,
+      "model_class_index": 61,
+      "not_listed_clinical_unknown": 5051,
+      "source_description": "sinus rhythm",
+      "source_scp_code": "SR",
+      "status": "exact_term_mapping"
+    },
+    {
+      "canonical_finding": "sinus_tachycardia",
+      "dataset_listed_recordings": 826,
+      "independently_verified_clinical_negatives": 0,
+      "model_class_index": 62,
+      "not_listed_clinical_unknown": 20973,
+      "source_description": "sinus tachycardia",
+      "source_scp_code": "STACH",
+      "status": "exact_term_mapping"
+    }
+  ],
+  "operations_not_performed": [
+    "New ECG inference or training",
+    "Threshold tuning or calibration",
+    "Clinical/accuracy evaluation",
+    "Dataset downloads or new dependencies",
+    "Model/preprocessing/parser/Phase 4 behavior changes",
+    "Harm/new explanations/application/later-phase implementation"
+  ],
+  "partitions": {
+    "test": {
+      "records": 2198,
+      "unique_patients": 1904,
+      "unique_record_ids": 2198
+    },
+    "train": {
+      "records": 17418,
+      "unique_patients": 15023,
+      "unique_record_ids": 17418
+    },
+    "validation": {
+      "records": 2183,
+      "unique_patients": 1942,
+      "unique_record_ids": 2183
+    }
+  },
+  "patient_record_path_split_integrity_pass": true,
+  "permissible_now": [
+    "Dataset listed/unknown counts and listing fractions, not clinical prevalence",
+    "Patient/record/path split intersections and file/output inventory",
+    "Unchanged historical Phase 3.3 synthetic P/R/fields/errors, not independent clinical generalization",
+    "Specification-driven C/D engineering invariants with explicit applicable denominators",
+    "Fictional denominator validation only"
+  ],
+  "phase": "5.1",
+  "phase52_started": false,
+  "powershell_environment": [
+    "Set-Location 'C:\\Users\\dakshant\\Desktop\\CardioGuard'",
+    "$env:TEMP = (Join-Path $PWD '.tmp')",
+    "$env:TMP = $env:TEMP",
+    "$env:MPLCONFIGDIR = (Join-Path $PWD '.runtime\\exp0\\matplotlib')"
+  ],
+  "preservation": {
+    "allowed_document_changes": [
+      "PROJECT_STATUS.md"
+    ],
+    "captured_files": 365,
+    "legacy_package_versions_unchanged": true,
+    "legacy_package_versions_verified": 27,
+    "phase1_distribution_metadata_files_verified": 42,
+    "scope": "Project source/tests/configs/docs/data/artifacts, root dependency files, Phase 1 installed distribution METADATA and legacy isolation configuration; not every runtime binary.",
+    "unchanged_files": 364,
+    "unexpected_changes": []
+  },
+  "products_sha256": {
+    "PROJECT_STATUS.md": {
+      "bytes": 25803,
+      "sha256": "6b7936799c6a30422c48bfcc4443531a57300c0b375411f44e34bc158099fe7a"
+    },
+    "artifacts/phase51/benchmark_readiness.json": {
+      "bytes": 30685,
+      "sha256": "4b9922c90ee712756e4d2a21c8dd78784ec78a59cb46a2b14036a55f5e77d037"
+    },
+    "artifacts/phase51/benchmark_readiness.md": {
+      "bytes": 9466,
+      "sha256": "2d00901425953bdc8fccf8a764572ffcbf2803e4b6aa1b68010d00d4100193c7"
+    },
+    "artifacts/phase51/label_mapping_audit.json": {
+      "bytes": 28031,
+      "sha256": "9c0506861e56c687836c2a93ecd8a5239b9283b4ccc80f4f4501a80352ce11a6"
+    },
+    "artifacts/phase51/preservation_manifest.json": {
+      "bytes": 47776,
+      "sha256": "4e3978587654fd935d4b6fd3ef37d637cd5d69506597b93d2ad92900490cc584"
+    },
+    "artifacts/phase51/protocol_freeze.json": {
+      "bytes": 1259,
+      "sha256": "8901a23e6447f3ee925efc9cdd1c6a285082ead47d5d3b89c078a4d7b8f4ab62"
+    },
+    "artifacts/phase51/split_audit.json": {
+      "bytes": 720025,
+      "sha256": "e52db4d5aaff70624fbb607a82cc3c42f79ffc99f08df688986c551f2eb852dd"
+    },
+    "artifacts/phase51/synthetic_benchmark_fixtures.json": {
+      "bytes": 61895,
+      "sha256": "0599f265c86f958cdefa4829bba53da02beb5a940962ec795a78856321bb43ad"
+    },
+    "docs/phase5_1_benchmark_design.md": {
+      "bytes": 9380,
+      "sha256": "451fc4d9c2c7f583b9132e1ab92d979af0bc78d543394bb445c6e18f50d09b5d"
+    },
+    "docs/phase5_1_evaluation_protocol.md": {
+      "bytes": 15873,
+      "sha256": "8b8f1ac9aec8f3cf524a5a40f497338ecc1836d72ac2cfa62ace63a23d22c59d"
+    },
+    "docs/phase5_1_reference_data_audit.md": {
+      "bytes": 12718,
+      "sha256": "35f7e6c3348be43a0c9bdf075bbfd418c71e362fd040eb857fc51865bbd9017c"
+    },
+    "docs/phase5_handover.md": {
+      "bytes": 6737,
+      "sha256": "3bc838260bf45b46ff95f8d32376e5f8999c4a1aa076b1c7887e68b12cc6bf6f"
+    },
+    "scripts/audit_benchmark_readiness.py": {
+      "bytes": 31747,
+      "sha256": "c9fa228e3d77acad9bb1e7bb12903a12f9e03d252ff9a1999f2194e3daded6d0"
+    },
+    "src/cardioguard/benchmark_audit.py": {
+      "bytes": 10831,
+      "sha256": "571ef243c8572d105762e878a0ae81954130d1309c5be3bab4355a940c3e43f2"
+    },
+    "tests/test_benchmark_audit.py": {
+      "bytes": 11466,
+      "sha256": "6d8b53584dae4cf67fd54406ddff4c7eb035df6ce13cdcf8edb7d27e8ede04e8"
+    }
+  },
+  "protocol": {
+    "frozen_at_utc": "2026-11-08T10:11:23.371387+00:00",
+    "new_model_test_performance_calculated": false,
+    "phase52_authorized": false,
+    "protocol_path": "docs/phase5_1_evaluation_protocol.md",
+    "protocol_sha256": "8b8f1ac9aec8f3cf524a5a40f497338ecc1836d72ac2cfa62ace63a23d22c59d",
+    "protocol_version": "phase51-four-track-1.0",
+    "sources_sha256": {
+      "artifacts/phase33/annotated_reports.json": "f100b303fd539db12b66e42602d9aa8a2e6987d08dcce2da752f0dc275a35869",
+      "artifacts/phase33/evaluation_results.json": "5efc9ee4d5d79e37eed3b45706df075a15f33a16a034803dd1a92a17c4a2c075",
+      "configs/exp0/selected_bundle.json": "54a1398bcda3d6f27e90a945dcf7eaded299a2c7cec7814a38cf24610b52b3c3",
+      "data/raw/ptb-xl/ptbxl_database.csv": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+      "data/raw/ptb-xl/scp_statements.csv": "ad05b0b1fcae83bb1230755ad9cfc7c96f303feddc08a4a9ad5bdc9ca63bac8f",
+      "src/cardioguard/advanced_parser.py": "9973658da7511d4c5c2621f0ca8d4db284da12f7c7e98b3b217ab517466942d9",
+      "src/cardioguard/report_parser.py": "7f1c7b784e9ecba64b734259a8bdcc4c6fcbcb7d840c516b83d4a4993b946634"
+    },
+    "test_metadata_and_historical_results_already_known": true,
+    "threshold_tuning_performed": false
+  },
+  "rejected_substitution_count": 5,
+  "saved_inference": {
+    "by_partition": {
+      "test": 0,
+      "train": 1,
+      "validation": 10
+    },
+    "ecg8_multiple_files_not_independent_cases": true,
+    "files": 12,
+    "unique_records": 11
+  },
+  "source_protocol_historical_training": {
+    "actual_run_manifest": false,
+    "current_intersections": {
+      "test": {
+        "patient_ids": [],
+        "record_ids": []
+      },
+      "validation": {
+        "patient_ids": [],
+        "record_ids": []
+      }
+    },
+    "dataset_version": "1.0.1",
+    "meaning": "Pinned source protocol corroboration, not actual checkpoint exposure proof",
+    "records": 17441,
+    "unique_patients": 15031
+  },
+  "split_overlaps": {
+    "paths": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    },
+    "patients": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    },
+    "records": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    }
+  },
+  "status": "complete",
+  "stop": "Phase 5.1 only. Any Phase 5.2 or later work requires a separate instruction.",
+  "summary_self_hash_excluded": true,
+  "tests": {
+    "complete": {
+      "failed": 0,
+      "historical_tests": 895,
+      "new_tests": 79,
+      "passed": 974,
+      "seconds": 51.85,
+      "skipped": 0,
+      "warnings": 5
+    },
+    "focused": {
+      "failed": 0,
+      "passed": 79,
+      "seconds": 6.98,
+      "skipped": 0
+    },
+    "historical_tests_or_guards_modified": false,
+    "legacy_replay": {
+      "model_forward_executed": false,
+      "model_weights_loaded": false,
+      "replayed": [
+        "loading",
+        "ecg8_by_unchanged_phase25_guard",
+        "ecg1"
+      ]
+    },
+    "parity_replay": {
+      "cached_record_ids": [
+        "8"
+      ],
+      "network_commands_blocked": true,
+      "other_inference_record_names": [],
+      "phase25_inference_rerun": false
+    },
+    "warning_details": "Five existing WFDB/Pandas4Warning deprecations: two annotation.set_index and three synthetic roundtrip header.drop warnings"
+  },
+  "tooling_fixture_validation": {
+    "cases": 41,
+    "clinical_or_model_benchmark_result": false,
+    "expectations_met": 41,
+    "synthetic_only": true
+  },
+  "track_status": {
+    "A": "partially_ready",
+    "B": "partially_ready",
+    "C": "ready_for_engineering_evaluation",
+    "D": "ready_for_engineering_evaluation"
+  }
+}

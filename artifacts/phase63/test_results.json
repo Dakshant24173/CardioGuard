@@ -1,0 +1,25 @@
+{
+  "actual_fresh_inference_verified_separately": true,
+  "application": {
+    "errors": 0,
+    "failures": 0,
+    "file_sha256": "31d3289946eedcc82f077ac1f161b8415126341001d60ebb46e7715bb3882a23",
+    "junit_seconds": 37.129,
+    "skipped": 0,
+    "tests": 124
+  },
+  "clinical_metrics": null,
+  "expensive_worker_simulation_in_unit_tests": true,
+  "full_historical_suite_rerun": false,
+  "no_thresholds_or_calibration": true,
+  "phase": "6.3",
+  "relevant_backend": {
+    "errors": 0,
+    "failures": 0,
+    "file_sha256": "78a0e5f692a37b05a3974754b9a8f7d62100518eb6279864151b6af35fdd0cfb",
+    "junit_seconds": 44.37,
+    "skipped": 0,
+    "tests": 648
+  },
+  "synthetic_and_reproduction_engineering_only": true
+}

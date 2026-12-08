@@ -1,0 +1,276 @@
+{
+  "$defs": {
+    "ContextCue": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "temporal",
+            "negation",
+            "uncertainty",
+            "heading"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "original_text": {
+          "minLength": 1,
+          "title": "Original Text",
+          "type": "string"
+        },
+        "source_start": {
+          "minimum": 0,
+          "title": "Source Start",
+          "type": "integer"
+        },
+        "source_end": {
+          "exclusiveMinimum": 0,
+          "title": "Source End",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "kind",
+        "original_text",
+        "source_start",
+        "source_end"
+      ],
+      "title": "ContextCue",
+      "type": "object"
+    },
+    "ReportClaim": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.2",
+          "default": "1.2",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "claim_id": {
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "finding": {
+          "anyOf": [
+            {
+              "enum": [
+                "sinus_rhythm",
+                "atrial_fibrillation",
+                "sinus_tachycardia",
+                "sinus_bradycardia"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Finding"
+        },
+        "polarity": {
+          "default": "unknown",
+          "enum": [
+            "positive",
+            "negative",
+            "unknown"
+          ],
+          "title": "Polarity",
+          "type": "string"
+        },
+        "certainty": {
+          "default": "uncertain",
+          "enum": [
+            "definite",
+            "possible",
+            "uncertain"
+          ],
+          "title": "Certainty",
+          "type": "string"
+        },
+        "lead_localization": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lead Localization"
+        },
+        "severity": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Severity"
+        },
+        "original_text": {
+          "minLength": 1,
+          "title": "Original Text",
+          "type": "string"
+        },
+        "location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Location"
+        },
+        "rate_or_qualifier": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rate Or Qualifier"
+        },
+        "source_start": {
+          "minimum": 0,
+          "title": "Source Start",
+          "type": "integer"
+        },
+        "source_end": {
+          "exclusiveMinimum": 0,
+          "title": "Source End",
+          "type": "integer"
+        },
+        "normalization_status": {
+          "enum": [
+            "normalized",
+            "partially_normalized",
+            "unrecognized"
+          ],
+          "title": "Normalization Status",
+          "type": "string"
+        },
+        "temporal_context": {
+          "default": "unspecified",
+          "enum": [
+            "historical",
+            "current",
+            "unspecified",
+            "uncertain"
+          ],
+          "title": "Temporal Context",
+          "type": "string"
+        },
+        "mention_start": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mention Start"
+        },
+        "mention_end": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mention End"
+        },
+        "context_cues": {
+          "items": {
+            "$ref": "#/$defs/ContextCue"
+          },
+          "title": "Context Cues",
+          "type": "array"
+        }
+      },
+      "required": [
+        "claim_id",
+        "original_text",
+        "source_start",
+        "source_end",
+        "normalization_status"
+      ],
+      "title": "ReportClaim",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.2",
+      "default": "1.2",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "report_id": {
+      "title": "Report Id",
+      "type": "string"
+    },
+    "original_report": {
+      "title": "Original Report",
+      "type": "string"
+    },
+    "claims": {
+      "items": {
+        "$ref": "#/$defs/ReportClaim"
+      },
+      "title": "Claims",
+      "type": "array"
+    },
+    "parser_version": {
+      "default": "rules-0.2.0",
+      "enum": [
+        "rules-0.2.0",
+        "v1.1-upgrade"
+      ],
+      "title": "Parser Version",
+      "type": "string"
+    },
+    "source_parser_version": {
+      "anyOf": [
+        {
+          "const": "rules-0.1.0",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Source Parser Version"
+    }
+  },
+  "required": [
+    "report_id",
+    "original_report",
+    "claims"
+  ],
+  "title": "ReportClaims",
+  "type": "object"
+}

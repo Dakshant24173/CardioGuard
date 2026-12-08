@@ -1,0 +1,383 @@
+{
+  "phase": "4.3",
+  "status": "complete_engineering_evidence_comparison_and_explanations",
+  "date_local": "2026-11-08",
+  "timezone": "Asia/Kolkata",
+  "recorded_at_utc": "2026-11-08T09:24:32.543316+00:00",
+  "stop_before": [
+    "Phase 4.4",
+    "Phase 5",
+    "harm prioritization",
+    "application development"
+  ],
+  "contract": {
+    "family": "cardioguard.evidence_comparison",
+    "schema_version": "1.0",
+    "policy_version": "phase43-engineering-1.0",
+    "required_integration_schema": "1.0",
+    "required_integration_policy": "phase42-conservative-1.0",
+    "full_input_validation": "Unchanged validate_integration_sources reconstructs the integration against independently validated original report/evidence contracts before any observation.",
+    "internal_validator": "validate_evidence_comparison",
+    "full_source_validator": "validate_comparison_sources",
+    "explanation_generator": "Deterministic explain_claim template and inherited reason_explanation mappings; no LLM/runtime clinical judgment.",
+    "hash_semantics": "Project canonical decoded JSON content; not original file bytes, source authenticity or a clinical relationship.",
+    "strict_json_schema_plus_python_cross_field_source_checks": true,
+    "external_json_schema_engine_executed": false,
+    "clinical_verdict": "Required null at root and every claim; nonclinical marker required true."
+  },
+  "synthetic_evaluation": {
+    "accepted_records": 32,
+    "automatic_clinical_comparisons": 0,
+    "cases": 44,
+    "claims": 42,
+    "claims_requiring_review": 42,
+    "clinical_validation": false,
+    "deterministic": true,
+    "model_execution": false,
+    "no_claim_records": 1,
+    "outcome_counts": {
+      "candidate_evidence_observed": 33,
+      "candidate_evidence_unavailable": 3,
+      "comparison_ineligible": 42,
+      "indeterminate": 42,
+      "review_required": 42,
+      "unsupported_claim": 6
+    },
+    "rejected": 12,
+    "source_payloads_unchanged": true
+  },
+  "synthetic_provenance": "Thirty preserved Phase 4.2 accepted fixtures and five association failures, two illustrative AFIB=0.82 fixtures from the unchanged parser, and seven deliberate tampering/contract failures. No real report association or new ECG inference.",
+  "engineering_outcomes_are_simultaneous": true,
+  "per_claim_state_occurrences": 168,
+  "original_polarity_and_scores_preserved": true,
+  "illustrative_positive_and_negative_afib_score": 0.82,
+  "negative_score_complement_used": false,
+  "source_validation_and_tampering_checks": {
+    "executed_in_new_tests": true,
+    "recomputed_fabricated_integration_hashes_rejected": true,
+    "coherently_rehashed_fabricated_comparison_values_rejected_by_source_binding": true,
+    "generated_explanation_tampering_rejected": true,
+    "original_three_source_payloads_unchanged": true,
+    "all_three_repeat_products_byte_identical": true
+  },
+  "approved_targets": {
+    "atrial_fibrillation": {
+      "class": "AFIB",
+      "index": 4
+    },
+    "sinus_bradycardia": {
+      "class": "SBRAD",
+      "index": 59
+    },
+    "sinus_rhythm": {
+      "class": "SR",
+      "index": 61
+    },
+    "sinus_tachycardia": {
+      "class": "STACH",
+      "index": 62
+    }
+  },
+  "optional_dataset_reference": {
+    "status": "unavailable",
+    "annotation_join_performed": false,
+    "reason": "No independently established report/acquisition association; current fixtures are synthetic/caller-unverified. Metadata identity alone cannot authenticate a report relationship.",
+    "existing_metadata_inspected": {
+      "path": "data/raw/ptb-xl/ptbxl_database.csv",
+      "sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+      "record_count": 21799,
+      "relevant_fields": [
+        "ecg_id",
+        "patient_id",
+        "recording_date",
+        "scp_codes",
+        "strat_fold",
+        "filename_lr"
+      ]
+    },
+    "dataset_annotations_are_independent_clinical_truth": false,
+    "test_fold_evaluation": false
+  },
+  "tests": {
+    "focused_passed": 126,
+    "focused_failed": 0,
+    "focused_skipped": 0,
+    "focused_seconds": 4.04,
+    "earlier_focused_run": {
+      "passed": 123,
+      "seconds": 4.1,
+      "note": "Before three additional synthetic/availability/version internal consistency tests."
+    },
+    "full_passed": 784,
+    "full_failed": 0,
+    "full_skipped": 0,
+    "full_warnings": 5,
+    "full_seconds": 26.62,
+    "unchanged_existing_tests": 658,
+    "new_tests_cases": 126,
+    "warning_type": "Five existing upstream WFDB Pandas4Warning messages about deprecated pandas inplace parameters.",
+    "focused_command": ".\\.venv\\Scripts\\python.exe -m pytest -q tests/test_evidence_comparison.py --basetemp=.tmp\\phase43-focused-final-tests",
+    "full_command": ".\\.venv\\Scripts\\python.exe -m pytest -q -p scripts.phase25_test_cache -p test_support.phase31 -p test_support.phase32 --basetemp=.tmp\\phase43-full-tests",
+    "legacy_test_execution": "Existing hash-checked saved-evidence replay guards unchanged; not fresh ECG model runtime validation.",
+    "legacy_replay_usage": {
+      "model_weights_loaded": false,
+      "model_forward_executed": false,
+      "replayed": [
+        "loading",
+        "ecg8_by_unchanged_phase25_guard",
+        "ecg1"
+      ]
+    }
+  },
+  "preservation": {
+    "before_manifest": {
+      "path": "artifacts/phase43/preservation_manifest.json",
+      "sha256": "2b5a5b41945670a66c4cf38219b7451a0c220e3dfbe25d330c4c08ede8511521",
+      "captured_at_utc": "2026-11-08T09:07:35.791933+00:00",
+      "captured_before_implementation": true
+    },
+    "preexisting_file_count": 337,
+    "byte_identical_preexisting_files": 335,
+    "missing_files": [],
+    "authorized_current_document_updates": {
+      "docs/phase4_handover.md": {
+        "before_sha256": "09ebe84139c0c2fbc2698d551b07d68512630a293343ec304af973bfdfa961b9",
+        "after_sha256": "a93d8aba5640b8837378b3ded2e0f16970025d31a5f413bdfe230c19ac436634"
+      },
+      "PROJECT_STATUS.md": {
+        "before_sha256": "c2406615938ecf0c0bb3b9d0bc48f66531d3740d60a9f3b5e962e987af99b3ce",
+        "after_sha256": "96bf0875b3e3aa8ce6c528e0d15c3bb416fcab28ac9920ce0e4d758c39a29027"
+      }
+    },
+    "all_phase1_through_phase42_code_contracts_artifacts_reports_gold_recordings_preserved": true,
+    "historical_tests_and_cache_guards_unchanged": true,
+    "phase1_distribution_metadata_files_unchanged": 42,
+    "legacy_package_inventory_unchanged": true,
+    "legacy_distribution_count": 27,
+    "legacy_packages": [
+      {
+        "name": "certifi",
+        "version": "2019.9.11"
+      },
+      {
+        "name": "chardet",
+        "version": "3.0.4"
+      },
+      {
+        "name": "cycler",
+        "version": "0.10.0"
+      },
+      {
+        "name": "fastai",
+        "version": "1.0.59"
+      },
+      {
+        "name": "fastprogress",
+        "version": "0.1.21"
+      },
+      {
+        "name": "idna",
+        "version": "2.8"
+      },
+      {
+        "name": "joblib",
+        "version": "0.13.2"
+      },
+      {
+        "name": "kiwisolver",
+        "version": "1.1.0"
+      },
+      {
+        "name": "matplotlib",
+        "version": "3.1.1"
+      },
+      {
+        "name": "numpy",
+        "version": "1.17.2"
+      },
+      {
+        "name": "packaging",
+        "version": "19.2"
+      },
+      {
+        "name": "pandas",
+        "version": "0.25.2"
+      },
+      {
+        "name": "pip",
+        "version": "24.0"
+      },
+      {
+        "name": "pyparsing",
+        "version": "2.4.2"
+      },
+      {
+        "name": "pytest-runner",
+        "version": "5.1"
+      },
+      {
+        "name": "python-dateutil",
+        "version": "2.8.0"
+      },
+      {
+        "name": "pytz",
+        "version": "2019.3"
+      },
+      {
+        "name": "PyYAML",
+        "version": "5.1.2"
+      },
+      {
+        "name": "requests",
+        "version": "2.22.0"
+      },
+      {
+        "name": "scikit-learn",
+        "version": "0.21.3"
+      },
+      {
+        "name": "scipy",
+        "version": "1.3.1"
+      },
+      {
+        "name": "setuptools",
+        "version": "41.4.0"
+      },
+      {
+        "name": "six",
+        "version": "1.12.0"
+      },
+      {
+        "name": "torch",
+        "version": "1.2.0+cpu"
+      },
+      {
+        "name": "urllib3",
+        "version": "1.24.2"
+      },
+      {
+        "name": "wfdb",
+        "version": "2.2.1"
+      },
+      {
+        "name": "wheel",
+        "version": "0.33.6"
+      }
+    ],
+    "environment_verification_scope": "Project source/configs/docs/data/artifacts/tests, root configuration, Phase 1 distribution METADATA and legacy isolation configuration; not a full binary runtime snapshot."
+  },
+  "gates": {
+    "strict_versioned_contract_implemented": true,
+    "exact_four_target_observation": true,
+    "original_polarity_scores_preserved": true,
+    "unsupported_unavailable_states_correct": true,
+    "phase42_blockers_inherited_without_weakening": true,
+    "explanations_deterministic_traceable": true,
+    "adversarial_tests_pass": true,
+    "full_existing_suite_pass": true,
+    "repeat_outputs_identical": true,
+    "historical_files_preserved": true,
+    "limitations_explicit": true
+  },
+  "scope": {
+    "clinical_verification_verdicts_enabled": false,
+    "probability_thresholds_introduced": false,
+    "calibration_diagnostic_accuracy_or_clinical_validation_claimed": false,
+    "quality_classifier_added": false,
+    "model_or_preprocessing_changed": false,
+    "fresh_model_deserialization_or_inference": false,
+    "parser_rules_or_phase33_results_changed": false,
+    "finding_vocabulary_expanded": false,
+    "lead_severity_st_t_or_broad_normality_verification_added": false,
+    "real_patient_report_text_used": false,
+    "external_data_downloaded": false,
+    "new_dependencies_installed": false,
+    "harm_recommendations_or_application_added": false,
+    "phase44_or_phase5_started": false
+  },
+  "limitations": [
+    "Caller source/patient/acquisition relationships remain unauthenticated or unverified.",
+    "Parser review indicators are incomplete/unvalidated; existing adverse parser results remain.",
+    "Waveform quality, calibration, diagnostic validity and temporal applicability remain unassessed.",
+    "No clinical support/contradiction, general discrepancy resolution or omission detection is established.",
+    "Dataset reference unavailable without a genuinely established appropriate report/acquisition relationship.",
+    "Synthetic fixture counts measure engineering consistency, not clinical or parser accuracy."
+  ],
+  "repeat_commands": [
+    "Set-Location 'C:\\Users\\dakshant\\Desktop\\CardioGuard'",
+    ".\\.venv\\Scripts\\python.exe scripts/evaluate_evidence_comparison.py --output-dir .tmp\\phase43-repeat-evaluation",
+    "$env:TEMP = (Join-Path $PWD '.tmp')",
+    "$env:TMP = $env:TEMP",
+    "$env:MPLCONFIGDIR = (Join-Path $PWD '.runtime\\exp0\\matplotlib')",
+    ".\\.venv\\Scripts\\python.exe -m pytest -q tests/test_evidence_comparison.py --basetemp=.tmp\\phase43-repeat-focused-tests",
+    ".\\.venv\\Scripts\\python.exe -m pytest -q -p scripts.phase25_test_cache -p test_support.phase31 -p test_support.phase32 --basetemp=.tmp\\phase43-repeat-tests"
+  ],
+  "products": {
+    "comparison.schema.json": {
+      "bytes": 31572,
+      "sha256": "032d53c1e4c2737d366c2c224017661a87b64de1e914b5518ee30e28b2bbdb60"
+    },
+    "synthetic_comparison_examples.json": {
+      "bytes": 558203,
+      "sha256": "e50cc4c88a1a21beebea71a61b411d49205c07a2621d550590473f8daaced4c8"
+    },
+    "comparison_results.json": {
+      "bytes": 524620,
+      "sha256": "676d8e5d19b5c3db2468338de1d7d7a050c0aab4bbcc93021360bf96857bcf1e"
+    }
+  },
+  "created_files_excluding_this_summary": [
+    {
+      "path": "artifacts/phase43/comparison.schema.json",
+      "bytes": 31572,
+      "sha256": "032d53c1e4c2737d366c2c224017661a87b64de1e914b5518ee30e28b2bbdb60"
+    },
+    {
+      "path": "artifacts/phase43/comparison_results.json",
+      "bytes": 524620,
+      "sha256": "676d8e5d19b5c3db2468338de1d7d7a050c0aab4bbcc93021360bf96857bcf1e"
+    },
+    {
+      "path": "artifacts/phase43/preservation_manifest.json",
+      "bytes": 44584,
+      "sha256": "2b5a5b41945670a66c4cf38219b7451a0c220e3dfbe25d330c4c08ede8511521"
+    },
+    {
+      "path": "artifacts/phase43/synthetic_comparison_examples.json",
+      "bytes": 558203,
+      "sha256": "e50cc4c88a1a21beebea71a61b411d49205c07a2621d550590473f8daaced4c8"
+    },
+    {
+      "path": "docs/phase4_3_comparison_contract.md",
+      "bytes": 12647,
+      "sha256": "4505b0b2be6a152c4120de5e83270fc22edb50157e0e95a07d100199f519f7bf"
+    },
+    {
+      "path": "docs/phase4_3_comparison_report.md",
+      "bytes": 14055,
+      "sha256": "cee9d21f8c16799d086d2aabc189d3a04d8e142d8432b01780c08bfcc80be9cb"
+    },
+    {
+      "path": "scripts/evaluate_evidence_comparison.py",
+      "bytes": 9979,
+      "sha256": "32f6eed19710aece373eedc5e0e0cf14f759f137b6c09a78f0779b38033d4098"
+    },
+    {
+      "path": "src/cardioguard/comparison_contract.py",
+      "bytes": 14286,
+      "sha256": "5c9faccbb37c9e45784eab5b60d7528184b6193f536b5ebaaa11c1daaac64c3b"
+    },
+    {
+      "path": "src/cardioguard/evidence_comparison.py",
+      "bytes": 4412,
+      "sha256": "fc6b65dc549e1c407a98be44bad25cc7958b44abfe16c12c663fac94778bbda0"
+    },
+    {
+      "path": "tests/test_evidence_comparison.py",
+      "bytes": 20105,
+      "sha256": "0017bf68ef2000a57f358b7aa2707ceb21abc3cd2fe02673cd872b2b66a79338"
+    }
+  ],
+  "summary_self_hash_omitted_to_avoid_recursion": true,
+  "handover": "docs/phase4_handover.md"
+}

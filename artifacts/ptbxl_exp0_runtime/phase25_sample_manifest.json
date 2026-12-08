@@ -1,0 +1,153 @@
+{
+  "phase": "2.5",
+  "created_utc": "2026-11-07T17:00:11.243857+00:00",
+  "selection_frozen_before_phase25_inference": true,
+  "phase25_inference_executed_at_selection": false,
+  "seed": 20261107,
+  "maximum_unique_ecgs": 10,
+  "candidate_count": 2183,
+  "candidate_pool_sha256": "d6c596857e3e55211f07933bfa9aa2fc8488485cf3e895acb4e216ee6cf9e6d4",
+  "algorithm": "Retain ECG 8. Rank remaining ECG IDs by SHA256(ASCII 'CardioGuard-Phase2.5|20261107|<canonical ecg_id>'), ascending hex digest, integer ECG ID tie-break. Take first nine unused patients. No replacement for failed identities/checksums.",
+  "selection_uses_archived_scores_or_labels": false,
+  "patient_distinct": true,
+  "tolerance": {
+    "rtol": 1e-05,
+    "atol": 1e-06
+  },
+  "selected_records": [
+    {
+      "ecg_id": "8",
+      "patient_id": "11275",
+      "archived_row_zero_based": 0,
+      "filename_lr": "records100/00000/00008_lr",
+      "strat_fold": 9,
+      "selection_rationale": "Retain independently verified Phase 2.4 ECG 8",
+      "rank_sha256": null,
+      "data_root": "data/raw/ptb-xl"
+    },
+    {
+      "ecg_id": "8251",
+      "patient_id": "12459",
+      "archived_row_zero_based": 934,
+      "filename_lr": "records100/08000/08251_lr",
+      "strat_fold": 9,
+      "rank_sha256": "00166673d46d54e3ae9f5f2ab2d698ec9289baed5b6d926520045b63739d2476",
+      "selection_rationale": "First unused patient in seeded SHA-256 ECG-ID ranking",
+      "data_root": "data/raw/ptb-xl-phase25"
+    },
+    {
+      "ecg_id": "13041",
+      "patient_id": "702",
+      "archived_row_zero_based": 1431,
+      "filename_lr": "records100/13000/13041_lr",
+      "strat_fold": 9,
+      "rank_sha256": "004f76967c67f35c06935f4c360fe526592dff39fbb730aeee5d1b93eea0362a",
+      "selection_rationale": "First unused patient in seeded SHA-256 ECG-ID ranking",
+      "data_root": "data/raw/ptb-xl-phase25"
+    },
+    {
+      "ecg_id": "11079",
+      "patient_id": "11908",
+      "archived_row_zero_based": 1235,
+      "filename_lr": "records100/11000/11079_lr",
+      "strat_fold": 9,
+      "rank_sha256": "0067a04dae158616bc9cd6ad08941179d7833d18290f461a9c95f099f0c03136",
+      "selection_rationale": "First unused patient in seeded SHA-256 ECG-ID ranking",
+      "data_root": "data/raw/ptb-xl-phase25"
+    },
+    {
+      "ecg_id": "3273",
+      "patient_id": "1040",
+      "archived_row_zero_based": 403,
+      "filename_lr": "records100/03000/03273_lr",
+      "strat_fold": 9,
+      "rank_sha256": "006dbf72e33981097a0cdf632e1f7e56f19394a2684560341a90740ad050e2b9",
+      "selection_rationale": "First unused patient in seeded SHA-256 ECG-ID ranking",
+      "data_root": "data/raw/ptb-xl-phase25"
+    },
+    {
+      "ecg_id": "3401",
+      "patient_id": "7511",
+      "archived_row_zero_based": 419,
+      "filename_lr": "records100/03000/03401_lr",
+      "strat_fold": 9,
+      "rank_sha256": "0071abc07a88334dee08c39da1c85ff28c7122499e9ee024cc3fb06e12213eae",
+      "selection_rationale": "First unused patient in seeded SHA-256 ECG-ID ranking",
+      "data_root": "data/raw/ptb-xl-phase25"
+    },
+    {
+      "ecg_id": "16116",
+      "patient_id": "14499",
+      "archived_row_zero_based": 1734,
+      "filename_lr": "records100/16000/16116_lr",
+      "strat_fold": 9,
+      "rank_sha256": "00b2f5fc390c589987ea15fd904223e7b9e6972aea5b3b5d380aeeb9115614ee",
+      "selection_rationale": "First unused patient in seeded SHA-256 ECG-ID ranking",
+      "data_root": "data/raw/ptb-xl-phase25"
+    },
+    {
+      "ecg_id": "7045",
+      "patient_id": "19599",
+      "archived_row_zero_based": 821,
+      "filename_lr": "records100/07000/07045_lr",
+      "strat_fold": 9,
+      "rank_sha256": "00d0a4e4b6dd98215653e7b19db3f5e6d457e41487604f11d800c77f97f81c46",
+      "selection_rationale": "First unused patient in seeded SHA-256 ECG-ID ranking",
+      "data_root": "data/raw/ptb-xl-phase25"
+    },
+    {
+      "ecg_id": "21388",
+      "patient_id": "9032",
+      "archived_row_zero_based": 2172,
+      "filename_lr": "records100/21000/21388_lr",
+      "strat_fold": 9,
+      "rank_sha256": "00ed244f060da81015576688a9040a085be136f76b826d211781cbc2796976c2",
+      "selection_rationale": "First unused patient in seeded SHA-256 ECG-ID ranking",
+      "data_root": "data/raw/ptb-xl-phase25"
+    },
+    {
+      "ecg_id": "6233",
+      "patient_id": "18411",
+      "archived_row_zero_based": 732,
+      "filename_lr": "records100/06000/06233_lr",
+      "strat_fold": 9,
+      "rank_sha256": "010f436183543c47c175413a8016165818a6d7d9bba11034fa5aad0aa0116144",
+      "selection_rationale": "First unused patient in seeded SHA-256 ECG-ID ranking",
+      "data_root": "data/raw/ptb-xl-phase25"
+    }
+  ],
+  "source_sha256": {
+    "src/cardioguard/dataset.py": "24c0eb140e9c421cc4e35dca2acdaf9c24d4db5a45475297991be826d639a73c",
+    "src/cardioguard/ecg_inference.py": "d78c4ada084235969c367ad225f2fc16e36c09d5b64169481265f2137190c54b",
+    "src/cardioguard/plotting.py": "b7f97a1facd86bb61f0b91b32bb459760618ac50a52ab1930f1fd3abbf4e88e7",
+    "src/cardioguard/preprocessing.py": "d78819be0213cea490396071331e0fd495d9ae10da6e2a11ae86e6fd0dc11cdc",
+    "src/cardioguard/reference_parity.py": "9c4ef4034cce99349cd70bd4db5f81169d18fcd109eedb74519c2e73ff226561",
+    "src/cardioguard/schemas.py": "7088663ac53f163c5910f53b18be473c5f66916445404dc71c0d3b8968cadaaf",
+    "src/cardioguard/__init__.py": "7e1f762bfb821ae3f8f732caec8ca17109ac6dc06f08c938ab8077dc19c2a169",
+    "scripts/audit_reference_parity.py": "b5c3e038994196dc4231816a0edecc3f4419ce9ac0f7f7da2095f7a71c0c281e",
+    "scripts/exp0_source_witness.py": "7a4d1607131d786bb10d672066cf51c8fcddf6374b84cb968270f28e26260afb",
+    "scripts/inspect_dataset.py": "70d6265b78818b59023eb91ecfd23493c574e3df697c354d95dc7f6c0b3c8033",
+    "scripts/prepare_exp0_runtime.py": "eee28bc6d56cf91540b36fdbe1111b1e42175676ac8f4e12963debf825bc62b5",
+    "scripts/run_single_record_inference.py": "6628a10256fed9cfa0cf7cc962f8743404b143400b5353fecc1eefa1449884af",
+    "scripts/setup_dataset.py": "be6f5dcdf56692369c486f6e21919961b3544c2a0c08a6bed050be90e338b968",
+    "scripts/verify_exp0_loading.py": "0e8678d241f97eb942446ed500297a08a25ee67978a19c24156c4d29da41baad",
+    "tests/test_exp0_loading.py": "40c7c6db17562d73d3dd0ab2fd0e86c1aab4e2f1976733c0666269e39fccb90d",
+    "tests/test_exp0_preprocessing.py": "2fd73fc266af72b452968b0dab394583dc05384e224aeed173fa11031eefd437",
+    "tests/test_foundation.py": "0566f799b23b97aa909b649bdfd095f8a955572dfc67350bd918789a76170691",
+    "tests/test_reference_parity.py": "a61663928384c081e432bd198b029484e2dd0dc9a050db05ad10b40cb47ac04f",
+    "tests/test_single_record_inference.py": "621d81563625a6bfe52feb3633ae1df27cdee69de148fe30496a6730314c5c70",
+    "configs/exp0/selected_bundle.json": "54a1398bcda3d6f27e90a945dcf7eaded299a2c7cec7814a38cf24610b52b3c3",
+    "configs/exp0/phase23_source.json": "450295fe02cf3359bbf134f1d4397af26993971b2f5fce3faa05094c428c1bc5",
+    "artifacts/ptbxl_exp0_runtime/record_reconciliation.json": "a37311f4b6204e75a700b6b53dc94ddc3e501a039deae5aa4e64bb2a30d66031",
+    "artifacts/ptbxl_exp0_runtime/reference_parity.json": "6f577081cbf53e1ed962ce14706fcab35be2e63d2c7be6718b37079fda243292",
+    "artifacts/ptbxl_exp0_runtime/phase24_records/8.json": "411c087fa8416db9af28cc473c9b16616fb7487ae7e3abe839451363b6773645",
+    "docs/phase2_4_reference_parity_report.md": "d38057567d3e299f4b7ab56d662a2e8696e6572365d309fb856542d07027a60d",
+    "data/raw/ptb-xl/ptbxl_database.csv": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+    "artifacts/ptbxl_exp0_runtime/phase24_metadata/ptbxl_database.csv": "cd9bf4e6445c5e022605857c4d6f90c90ff0e62df847da52efaebe94de786156",
+    "artifacts/ptbxl_exp0_audit/output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth": "ca52f8c81308d9fb07ccbfca2a0f53db9007e8fb5c5de3c28b382d05d6c087cb",
+    "artifacts/ptbxl_exp0_audit/recovery_sources/original_standard_scaler.pkl": "3c5273f9b2375fcb8605382219b9f8b823d2cbb22334dccc6d3bc870b7f9173d",
+    "artifacts/ptbxl_exp0_audit/recovery_sources/original_mlb.pkl": "d7d209e072c4c09500a53f6d86b7671f73fc3a11a639153dec7bfefd3037a25b",
+    "artifacts/ptbxl_exp0_audit/original_source/code/models/xresnet1d.py": "74d2969f51070deddb281d77f04a8c0ba5075faffbf89e77bbb385333594a2a1",
+    "artifacts/ptbxl_exp0_audit/original_source/code/models/basic_conv1d.py": "1d5ca4466be036bf97c593c7ce3c9db62dfe05b637ba59bd61d57c72f312cd7d"
+  }
+}

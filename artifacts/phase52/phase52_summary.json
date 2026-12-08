@@ -1,0 +1,1120 @@
+{
+  "authorization": "Separate user-attached Phase 5.2 instruction; the unchanged Phase 5.1 freeze is a historical design record, not authorization for later phases",
+  "available_engineering_metrics": 46,
+  "clinical_performance_calculated": false,
+  "commands": {
+    "environment": [
+      "$env:TEMP = (Join-Path $PWD '.tmp')",
+      "$env:TMP = $env:TEMP",
+      "$env:MPLCONFIGDIR = (Join-Path $PWD '.runtime\\exp0\\matplotlib')"
+    ],
+    "evaluation": ".\\.venv\\Scripts\\python.exe scripts\\evaluate_phase52_engineering.py --output-dir $repeatDir",
+    "focused": ".\\.venv\\Scripts\\python.exe -m pytest -q tests\\test_phase52_engineering.py -p scripts.phase25_test_cache -p test_support.phase31 -p test_support.phase32 --basetemp=.tmp\\phase52-focused-tests --junitxml=.tmp\\phase52-focused.xml",
+    "full": ".\\.venv\\Scripts\\python.exe -m pytest -q -p scripts.phase25_test_cache -p test_support.phase31 -p test_support.phase32 --basetemp=.tmp\\phase52-full-tests --junitxml=.tmp\\phase52-full.xml",
+    "hash_comparison_document": "docs/phase5_2_engineering_evaluation.md#exact-windows-powershell-commands",
+    "repeat_directory_setup": "$repeatDir = Join-Path '.tmp' ('phase52-repeat-' + [guid]::NewGuid().ToString('N'))",
+    "working_directory": "C:\\Users\\dakshant\\Desktop\\CardioGuard"
+  },
+  "completed_at_utc": "2026-11-08T17:34:45.055249+00:00",
+  "composite_metric": null,
+  "deterministic_replay": {
+    "canonical_outputs_overwritten": false,
+    "comparisons": [
+      {
+        "file": "track_c_results.json",
+        "identical": true,
+        "sha256": "e2f440a13d2c9241b0d199117a62d93f2f42ba4c42abc62d5ea01b80937dcd5c"
+      },
+      {
+        "file": "track_d_results.json",
+        "identical": true,
+        "sha256": "bbc8416a8c4d567425072c3b63fb7a289005b532ef012a7c35ab6e0505c53db9"
+      },
+      {
+        "file": "engineering_metrics.json",
+        "identical": true,
+        "sha256": "57d4473270e0487832fba094f0513b4e08365ad6604109c1cd78d6da5dde7f36"
+      },
+      {
+        "file": "error_analysis.json",
+        "identical": true,
+        "sha256": "54025eda28acb24afc077a988c7b13b1781295aae922af9d3316aa17911bcae3"
+      },
+      {
+        "file": "evaluation_manifest.json",
+        "identical": true,
+        "sha256": "0c8c4ec87224501fb31b0ba9ff3182528225697f730539c0cda67f6da5529353"
+      }
+    ],
+    "repeat_directory": ".tmp\\phase52-repeat-474f02009ab54628b6405ecf4fb1972c"
+  },
+  "errors": {
+    "categories": [
+      {
+        "applicable_checks": 40,
+        "category": "incorrect_source_acceptance",
+        "observed_failed_checks": 0
+      },
+      {
+        "applicable_checks": 98,
+        "category": "incorrect_source_rejection",
+        "observed_failed_checks": 0
+      },
+      {
+        "applicable_checks": 70,
+        "category": "mapping_mismatch",
+        "observed_failed_checks": 0
+      },
+      {
+        "applicable_checks": 82,
+        "category": "polarity_alteration",
+        "observed_failed_checks": 0
+      },
+      {
+        "applicable_checks": 64,
+        "category": "score_alteration",
+        "observed_failed_checks": 0
+      },
+      {
+        "applicable_checks": 6,
+        "category": "missing_evidence_incorrect",
+        "observed_failed_checks": 0
+      },
+      {
+        "applicable_checks": 12,
+        "category": "unsupported_claim_incorrect",
+        "observed_failed_checks": 0
+      },
+      {
+        "applicable_checks": 320,
+        "category": "review_or_abstention_loss",
+        "observed_failed_checks": 0
+      },
+      {
+        "applicable_checks": 91,
+        "category": "explanation_reference_mismatch",
+        "observed_failed_checks": 0
+      },
+      {
+        "applicable_checks": 25,
+        "category": "incorrect_stage_attribution",
+        "observed_failed_checks": 0
+      },
+      {
+        "applicable_checks": 24,
+        "category": "final_output_after_failure",
+        "observed_failed_checks": 0
+      },
+      {
+        "applicable_checks": 139,
+        "category": "nondeterministic_output",
+        "observed_failed_checks": 0
+      },
+      {
+        "applicable_checks": 139,
+        "category": "input_mutation",
+        "observed_failed_checks": 0
+      },
+      {
+        "applicable_checks": 170,
+        "category": "blocker_loss",
+        "observed_failed_checks": 0
+      },
+      {
+        "applicable_checks": 261,
+        "category": "source_validation_or_historical_replay_mismatch",
+        "observed_failed_checks": 0
+      }
+    ],
+    "categories_can_overlap": true,
+    "interpretation": "Zero observed failures within these correlated fictional specification fixtures only; not an error-free or clinical reliability claim",
+    "observed_failed_metric_observations": 0
+  },
+  "evaluation_code_sha256": {
+    "scripts/evaluate_phase52_engineering.py": "35f60db41f5510c2a753a9fd6b845402cc386051e1f7091d8e8ad180493795ba",
+    "src/cardioguard/engineering_evaluation.py": "a2312a52bd252d9938c9b0571cf6ddd2afa59c73e7d46d4e92fb09e87637a844"
+  },
+  "evaluation_timestamp_utc": "2026-11-08T17:24:23.039480+00:00",
+  "evaluation_version": "phase52-engineering-1.0",
+  "files_created": [
+    "src/cardioguard/engineering_evaluation.py",
+    "scripts/evaluate_phase52_engineering.py",
+    "tests/test_phase52_engineering.py",
+    "docs/phase5_2_engineering_evaluation.md",
+    "docs/phase5_2_error_analysis.md",
+    "artifacts/phase52/track_c_results.json",
+    "artifacts/phase52/track_d_results.json",
+    "artifacts/phase52/engineering_metrics.json",
+    "artifacts/phase52/error_analysis.json",
+    "artifacts/phase52/evaluation_manifest.json",
+    "artifacts/phase52/preservation_manifest.json",
+    "artifacts/phase52/focused_tests.xml",
+    "artifacts/phase52/full_tests.xml",
+    "artifacts/phase52/phase52_summary.json"
+  ],
+  "files_updated": [
+    "PROJECT_STATUS.md",
+    "docs/phase5_handover.md"
+  ],
+  "limitations": [
+    "Existing specification-driven synthetic cases and derived/repeated claims are correlated, not independent clinical examples",
+    "Public source validators reconstruct through the original builders; this is engineering/source consistency, not clinical adjudication",
+    "Source/score/polarity/blocker/stage checks do not validate comprehensive language hazards or independent explanation semantic quality",
+    "Eleven unavailable metric entries retain null rates/reasons; no fabricated reference or denominator",
+    "Clinical diagnostic validity, calibration, authenticated real pairing and independent NLP generalization remain unestablished",
+    "Preservation scope covers captured files and distribution versions, not every environment binary"
+  ],
+  "metrics": [
+    {
+      "denominator": 30,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "Source-defined accepted fixtures; all accepted requests must pass source reconstruction",
+      "metric": "source_binding_acceptance",
+      "numerator": 30,
+      "rate": 1.0,
+      "source_phase": "phase42",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 30,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "Source-defined accepted fixtures; exact report/evidence/integration identities and hashes",
+      "metric": "source_identity_hash_consistency",
+      "numerator": 30,
+      "rate": 1.0,
+      "source_phase": "phase42",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 5,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "Source-defined rejected association/source/contract fixtures; expected ValueError/TypeError only",
+      "metric": "invalid_source_rejection",
+      "numerator": 5,
+      "rate": 1.0,
+      "source_phase": "phase42",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 34,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "Approved canonical source findings, including null-score candidates, in expected accepted fixtures",
+      "metric": "exact_target_mapping",
+      "numerator": 34,
+      "rate": 1.0,
+      "source_phase": "phase42",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 40,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "All supplied claims in expected accepted fixtures, including unknown/unsupported/repeated claims",
+      "metric": "polarity_preservation",
+      "numerator": 40,
+      "rate": 1.0,
+      "source_phase": "phase42",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 31,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "Supported source findings with non-null raw source scores in expected accepted fixtures",
+      "metric": "raw_score_preservation",
+      "numerator": 31,
+      "rate": 1.0,
+      "source_phase": "phase42",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 3,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "Supported source findings whose source target score is null, in expected accepted fixtures",
+      "metric": "missing_evidence_handling",
+      "numerator": 3,
+      "rate": 1.0,
+      "source_phase": "phase42",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 6,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "Source claims without approved canonical finding in expected accepted fixtures",
+      "metric": "unsupported_claim_handling",
+      "numerator": 6,
+      "rate": 1.0,
+      "source_phase": "phase42",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 40,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "All supplied claims in expected accepted fixtures",
+      "metric": "review_preservation",
+      "numerator": 40,
+      "rate": 1.0,
+      "source_phase": "phase42",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 30,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "All expected accepted fixtures, including empty reports",
+      "metric": "mandatory_abstention",
+      "numerator": 30,
+      "rate": 1.0,
+      "source_phase": "phase42",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 40,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "Accepted claims retain mandatory/root/review blockers; comparison additionally retains exact input integration reasons",
+      "metric": "blocker_preservation",
+      "numerator": 40,
+      "rate": 1.0,
+      "source_phase": "phase42",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 35,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "Every fixture, including rejected inputs; exact serialized output or exception type/message",
+      "metric": "deterministic_replay",
+      "numerator": 35,
+      "rate": 1.0,
+      "source_phase": "phase42",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 35,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "Every original source tuple, after both API calls and source validation",
+      "metric": "input_immutability",
+      "numerator": 35,
+      "rate": 1.0,
+      "source_phase": "phase42",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 35,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "Every fixture compared with its exact preserved historical result",
+      "metric": "historical_output_reproduction",
+      "numerator": 35,
+      "rate": 1.0,
+      "source_phase": "phase42",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 0,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "No such output in integration contract",
+      "metric": "indeterminate_preservation",
+      "numerator": 0,
+      "rate": null,
+      "source_phase": "phase42",
+      "status": "unavailable",
+      "track": "C",
+      "unavailable_reason": "Phase 4.2 integration has no comparison outcomes or explanation field"
+    },
+    {
+      "denominator": 0,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "No such output in integration contract",
+      "metric": "explanation_source_traceability",
+      "numerator": 0,
+      "rate": null,
+      "source_phase": "phase42",
+      "status": "unavailable",
+      "track": "C",
+      "unavailable_reason": "Phase 4.2 integration has no comparison outcomes or explanation field"
+    },
+    {
+      "denominator": 0,
+      "evaluation_unit": "not applicable",
+      "fixture_source_subset": "Unavailable independent reference",
+      "metric": "authenticated_real_association",
+      "numerator": 0,
+      "rate": null,
+      "source_phase": "phase42",
+      "status": "unavailable",
+      "track": "C",
+      "unavailable_reason": "Only fictional caller assertions; no independently authenticated report/acquisition pairs"
+    },
+    {
+      "denominator": 0,
+      "evaluation_unit": "not applicable",
+      "fixture_source_subset": "Unavailable independent reference",
+      "metric": "clinical_supported_contradicted_correctness",
+      "numerator": 0,
+      "rate": null,
+      "source_phase": "phase42",
+      "status": "unavailable",
+      "track": "C",
+      "unavailable_reason": "No clinical verdicts or independent clinical reference"
+    },
+    {
+      "denominator": 0,
+      "evaluation_unit": "not applicable",
+      "fixture_source_subset": "Unavailable independent reference",
+      "metric": "independent_explanation_semantic_quality",
+      "numerator": 0,
+      "rate": null,
+      "source_phase": "phase42",
+      "status": "unavailable",
+      "track": "C",
+      "unavailable_reason": "Source pointers/text consistency can be checked; no independent narrative/clinical quality gold"
+    },
+    {
+      "denominator": 0,
+      "evaluation_unit": "not applicable",
+      "fixture_source_subset": "Unavailable independent reference",
+      "metric": "independent_review_reason_completeness",
+      "numerator": 0,
+      "rate": null,
+      "source_phase": "phase42",
+      "status": "unavailable",
+      "track": "C",
+      "unavailable_reason": "Mandatory/inherited reasons checked; no independent gold for comprehensive review reason generation"
+    },
+    {
+      "denominator": 32,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "Source-defined accepted fixtures; all accepted requests must pass source reconstruction",
+      "metric": "source_binding_acceptance",
+      "numerator": 32,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 32,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "Source-defined accepted fixtures; exact report/evidence/integration identities and hashes",
+      "metric": "source_identity_hash_consistency",
+      "numerator": 32,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 12,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "Source-defined rejected association/source/contract fixtures; expected ValueError/TypeError only",
+      "metric": "invalid_source_rejection",
+      "numerator": 12,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 36,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "Approved canonical source findings, including null-score candidates, in expected accepted fixtures",
+      "metric": "exact_target_mapping",
+      "numerator": 36,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 42,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "All supplied claims in expected accepted fixtures, including unknown/unsupported/repeated claims",
+      "metric": "polarity_preservation",
+      "numerator": 42,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 33,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "Supported source findings with non-null raw source scores in expected accepted fixtures",
+      "metric": "raw_score_preservation",
+      "numerator": 33,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 3,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "Supported source findings whose source target score is null, in expected accepted fixtures",
+      "metric": "missing_evidence_handling",
+      "numerator": 3,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 6,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "Source claims without approved canonical finding in expected accepted fixtures",
+      "metric": "unsupported_claim_handling",
+      "numerator": 6,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 42,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "All supplied claims in expected accepted fixtures",
+      "metric": "review_preservation",
+      "numerator": 42,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 32,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "All expected accepted fixtures, including empty reports",
+      "metric": "mandatory_abstention",
+      "numerator": 32,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 42,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "Accepted claims retain mandatory/root/review blockers; comparison additionally retains exact input integration reasons",
+      "metric": "blocker_preservation",
+      "numerator": 42,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 44,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "Every fixture, including rejected inputs; exact serialized output or exception type/message",
+      "metric": "deterministic_replay",
+      "numerator": 44,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 44,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "Every original source tuple, after both API calls and source validation",
+      "metric": "input_immutability",
+      "numerator": 44,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 44,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "Every fixture compared with its exact preserved historical result",
+      "metric": "historical_output_reproduction",
+      "numerator": 44,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 42,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "All expected accepted comparison claims",
+      "metric": "indeterminate_preservation",
+      "numerator": 42,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 42,
+      "evaluation_unit": "claim occurrence",
+      "fixture_source_subset": "All expected accepted comparison claims",
+      "metric": "explanation_source_traceability",
+      "numerator": 42,
+      "rate": 1.0,
+      "source_phase": "phase43",
+      "status": "available",
+      "track": "C",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 0,
+      "evaluation_unit": "not applicable",
+      "fixture_source_subset": "Unavailable independent reference",
+      "metric": "authenticated_real_association",
+      "numerator": 0,
+      "rate": null,
+      "source_phase": "phase43",
+      "status": "unavailable",
+      "track": "C",
+      "unavailable_reason": "Only fictional caller assertions; no independently authenticated report/acquisition pairs"
+    },
+    {
+      "denominator": 0,
+      "evaluation_unit": "not applicable",
+      "fixture_source_subset": "Unavailable independent reference",
+      "metric": "clinical_supported_contradicted_correctness",
+      "numerator": 0,
+      "rate": null,
+      "source_phase": "phase43",
+      "status": "unavailable",
+      "track": "C",
+      "unavailable_reason": "No clinical verdicts or independent clinical reference"
+    },
+    {
+      "denominator": 0,
+      "evaluation_unit": "not applicable",
+      "fixture_source_subset": "Unavailable independent reference",
+      "metric": "independent_explanation_semantic_quality",
+      "numerator": 0,
+      "rate": null,
+      "source_phase": "phase43",
+      "status": "unavailable",
+      "track": "C",
+      "unavailable_reason": "Source pointers/text consistency can be checked; no independent narrative/clinical quality gold"
+    },
+    {
+      "denominator": 0,
+      "evaluation_unit": "not applicable",
+      "fixture_source_subset": "Unavailable independent reference",
+      "metric": "independent_review_reason_completeness",
+      "numerator": 0,
+      "rate": null,
+      "source_phase": "phase43",
+      "status": "unavailable",
+      "track": "C",
+      "unavailable_reason": "Mandatory/inherited reasons checked; no independent gold for comprehensive review reason generation"
+    },
+    {
+      "denominator": 36,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "valid_input",
+      "metric": "valid_input_completion",
+      "numerator": 36,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 18,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "invalid_input",
+      "metric": "invalid_input_rejection",
+      "numerator": 18,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 5,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "corrupted_output",
+      "metric": "corrupted_output_rejection",
+      "numerator": 5,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 1,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "runtime_failure",
+      "metric": "runtime_failure_attribution",
+      "numerator": 1,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 24,
+      "evaluation_unit": "failure fixture",
+      "fixture_source_subset": "all three expected failure categories; exact complete stage list",
+      "metric": "failed_stage_attribution",
+      "numerator": 24,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 24,
+      "evaluation_unit": "failure fixture",
+      "fixture_source_subset": "all expected failures; null comparison/counts, empty explanation references, unexecuted finalization",
+      "metric": "no_final_output_on_failure",
+      "numerator": 24,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 60,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "all 60 requests, including invalid inputs and injected faults",
+      "metric": "deterministic_replay",
+      "numerator": 60,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 60,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "all original requests, after both calls and source validation",
+      "metric": "input_immutability",
+      "numerator": 60,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 60,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "all 60 returned run records against exact original request under the same declared fault",
+      "metric": "source_validation",
+      "numerator": 60,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 60,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "all 60 preserved pipeline results",
+      "metric": "historical_output_reproduction",
+      "numerator": 60,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 36,
+      "evaluation_unit": "fixture",
+      "fixture_source_subset": "expected valid requests, including empty reports",
+      "metric": "mandatory_abstention",
+      "numerator": 36,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 49,
+      "evaluation_unit": "final claim occurrence",
+      "fixture_source_subset": "claims in source-defined expected-valid historical runs",
+      "metric": "review_preservation",
+      "numerator": 49,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 49,
+      "evaluation_unit": "final claim occurrence",
+      "fixture_source_subset": "claims in expected-valid runs, compared to their integration source snapshots",
+      "metric": "blocker_preservation",
+      "numerator": 49,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 49,
+      "evaluation_unit": "final claim occurrence",
+      "fixture_source_subset": "claims in expected-valid runs",
+      "metric": "indeterminate_preservation",
+      "numerator": 49,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 39,
+      "evaluation_unit": "expected trusted integration",
+      "fixture_source_subset": "expected-valid runs and failure fixtures after successful integration validation",
+      "metric": "trusted_intermediate_blocker_preservation",
+      "numerator": 39,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 49,
+      "evaluation_unit": "final claim occurrence",
+      "fixture_source_subset": "expected-valid comparison claims and exact explanation pointer/text hash",
+      "metric": "explanation_reference_traceability",
+      "numerator": 49,
+      "rate": 1.0,
+      "source_phase": "phase44",
+      "status": "available",
+      "track": "D",
+      "unavailable_reason": null
+    },
+    {
+      "denominator": 0,
+      "evaluation_unit": "not applicable",
+      "fixture_source_subset": "No clinical reference or verdict policy",
+      "metric": "clinical_pipeline_correctness",
+      "numerator": 0,
+      "rate": null,
+      "source_phase": "phase44",
+      "status": "unavailable",
+      "track": "D",
+      "unavailable_reason": "All outputs are engineering abstention; no clinical reference/real pairing"
+    }
+  ],
+  "no_model_replay": {
+    "legacy": {
+      "model_forward_executed": false,
+      "model_weights_loaded": false,
+      "replayed": [
+        "loading",
+        "ecg8_by_unchanged_phase25_guard",
+        "ecg1"
+      ]
+    },
+    "parity": {
+      "cached_record_ids": [
+        "8"
+      ],
+      "network_commands_blocked": true,
+      "other_inference_record_names": [],
+      "phase25_inference_rerun": false
+    }
+  },
+  "operations_not_performed": [
+    "New ECG inference or training/fine-tuning",
+    "Preprocessing/model/scaler/encoder changes",
+    "Parser/Phase 4 rule or explanation behavior changes",
+    "Frozen protocol/gold/history changes",
+    "Threshold optimization/calibration/clinical evaluation",
+    "Data downloads or dependency installation",
+    "Harm/application development or Phase 5.3/5.4"
+  ],
+  "original_test_guards_unchanged": true,
+  "phase": "5.2",
+  "phase53_started": false,
+  "phase54_started": false,
+  "population_confidence_intervals_calculated": false,
+  "preservation": {
+    "allowed_document_updates": [
+      "PROJECT_STATUS.md",
+      "docs/phase5_handover.md"
+    ],
+    "captured_files": 380,
+    "legacy_package_versions_verified": 27,
+    "phase1_distribution_metadata_files_verified": 42,
+    "scope": "Project source/tests/configs/docs/data/artifacts, root dependency files, Phase 1 installed distribution METADATA and legacy isolation configuration; not every runtime binary.",
+    "unchanged_files": 378,
+    "unexpected_changes": []
+  },
+  "products_sha256": {
+    "PROJECT_STATUS.md": {
+      "bytes": 29359,
+      "sha256": "b09ab304a9fe8a361781e48da0c6ffc7a572d953b521cbdb139c4dd5cf9fc809"
+    },
+    "artifacts/phase52/engineering_metrics.json": {
+      "bytes": 645556,
+      "sha256": "57d4473270e0487832fba094f0513b4e08365ad6604109c1cd78d6da5dde7f36"
+    },
+    "artifacts/phase52/error_analysis.json": {
+      "bytes": 11410,
+      "sha256": "54025eda28acb24afc077a988c7b13b1781295aae922af9d3316aa17911bcae3"
+    },
+    "artifacts/phase52/evaluation_manifest.json": {
+      "bytes": 12080,
+      "sha256": "0c8c4ec87224501fb31b0ba9ff3182528225697f730539c0cda67f6da5529353"
+    },
+    "artifacts/phase52/focused_tests.xml": {
+      "bytes": 22033,
+      "sha256": "f1a00917e5b42bbe1e4bb77ea66becc691b24d99090455b1fde7b90b76588b88"
+    },
+    "artifacts/phase52/full_tests.xml": {
+      "bytes": 157026,
+      "sha256": "ed3afbcf4aae9381f22e3f6a6ead884dddbc5cff936bd1925b590bc47cc9e141"
+    },
+    "artifacts/phase52/preservation_manifest.json": {
+      "bytes": 49520,
+      "sha256": "01cdca86cbaa0275e036918aa644dfa410cfedab22c88e63ac53ea393195c7ca"
+    },
+    "artifacts/phase52/track_c_results.json": {
+      "bytes": 540543,
+      "sha256": "e2f440a13d2c9241b0d199117a62d93f2f42ba4c42abc62d5ea01b80937dcd5c"
+    },
+    "artifacts/phase52/track_d_results.json": {
+      "bytes": 506984,
+      "sha256": "bbc8416a8c4d567425072c3b63fb7a289005b532ef012a7c35ab6e0505c53db9"
+    },
+    "docs/phase5_2_engineering_evaluation.md": {
+      "bytes": 15958,
+      "sha256": "67537cdb905cab1e3059e75198606ac4422798705b03211ec3df12b7792b1dbd"
+    },
+    "docs/phase5_2_error_analysis.md": {
+      "bytes": 6165,
+      "sha256": "c69b2cf404b78aab133c5455e41a3d824c63afb1d2b2c4803364441057562d55"
+    },
+    "docs/phase5_handover.md": {
+      "bytes": 10221,
+      "sha256": "6b554149c9928eaa62f939927caaa13d214a32e3f12c8d9001940806ecc96366"
+    },
+    "scripts/evaluate_phase52_engineering.py": {
+      "bytes": 9026,
+      "sha256": "35f60db41f5510c2a753a9fd6b845402cc386051e1f7091d8e8ad180493795ba"
+    },
+    "src/cardioguard/engineering_evaluation.py": {
+      "bytes": 32802,
+      "sha256": "a2312a52bd252d9938c9b0571cf6ddd2afa59c73e7d46d4e92fb09e87637a844"
+    },
+    "tests/test_phase52_engineering.py": {
+      "bytes": 15388,
+      "sha256": "eeb4c93b64a9385b7ea5d61235b4cc27cc1d9c677824f831e878931ee32d7e95"
+    }
+  },
+  "protocol_freeze_sha256": "8901a23e6447f3ee925efc9cdd1c6a285082ead47d5d3b89c078a4d7b8f4ab62",
+  "protocol_identifier": "phase51-four-track-1.0",
+  "protocol_sha256": "8b8f1ac9aec8f3cf524a5a40f497338ecc1836d72ac2cfa62ace63a23d22c59d",
+  "remaining_phase52_blockers": [],
+  "runtime": {
+    "captured_phase1_distribution_metadata_unchanged": 42,
+    "legacy_package_versions_unchanged": 27,
+    "new_dependencies_installed": false,
+    "phase1_python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "source_artifact_sha256": {
+    "artifacts/phase42/integration.schema.json": "94069997686ae7f5c8e38698f53939cb203d6a96f23562e23cc77e69ef5a174a",
+    "artifacts/phase42/integration_results.json": "178d1c2b43ed69ceadd9ffd743cbc55d8a59188b3cd4a605d02a725bed879e36",
+    "artifacts/phase42/phase42_summary.json": "7737b078931caa6a4337766e28bbcb187941ad216c52506d676b92f92a1e8d96",
+    "artifacts/phase42/synthetic_integration_examples.json": "46eba7a0395dcbaa53fc7352ef8f073186626b30365100bbd744d9b0132630b0",
+    "artifacts/phase43/comparison.schema.json": "032d53c1e4c2737d366c2c224017661a87b64de1e914b5518ee30e28b2bbdb60",
+    "artifacts/phase43/comparison_results.json": "676d8e5d19b5c3db2468338de1d7d7a050c0aab4bbcc93021360bf96857bcf1e",
+    "artifacts/phase43/phase43_summary.json": "919008fbd83ec50e554ee2a48d9fd122b698d1f4b3ea429210e775b66afd304e",
+    "artifacts/phase43/preservation_manifest.json": "2b5a5b41945670a66c4cf38219b7451a0c220e3dfbe25d330c4c08ede8511521",
+    "artifacts/phase43/synthetic_comparison_examples.json": "e50cc4c88a1a21beebea71a61b411d49205c07a2621d550590473f8daaced4c8",
+    "artifacts/phase44/cli_inputs/ecg_evidence.json": "82ac4fccdf5e8fe78cb8121267de13201c42a396644033d25adb937de4dc9d8b",
+    "artifacts/phase44/cli_inputs/raw_association.json": "e2978f1236829575f20d2d10c9d48632f004182514905cb167a8aa71febf9852",
+    "artifacts/phase44/cli_inputs/report_claims.json": "6144f7fa0287adde7806b10748f2fd04053f575cf711d930f3d9a7eebd95097a",
+    "artifacts/phase44/cli_inputs/structured_association.json": "f62a3decd2172a4fc8c33978959e77e03b6bc1310e25d2eafeaef85c3a49a3c0",
+    "artifacts/phase44/phase44_summary.json": "5025e51e57b01c27b31b114c97c2e8a4e0295768ad2c3d1e455b7c742fd0ab90",
+    "artifacts/phase44/pipeline.schema.json": "c752ca07ad0f2c5e96e49844567b371cb0adfc56716f85859ec5ac96fa06f369",
+    "artifacts/phase44/pipeline_results.json": "66f2f1346ec8a0eacc8be689c4d5874d1f48339b1374a4909e485bbf03411bb0",
+    "artifacts/phase44/preservation_manifest.json": "3be1d534edbfd5841244a10785c3e7c57ba9c08701cd99aa5a99c19b9200e4ce",
+    "artifacts/phase44/synthetic_pipeline_examples.json": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79",
+    "artifacts/phase51/benchmark_readiness.json": "4b9922c90ee712756e4d2a21c8dd78784ec78a59cb46a2b14036a55f5e77d037",
+    "artifacts/phase51/phase51_summary.json": "912c0c2edf6d2f14b52c32648c0a36d590b4d5bed7a18718e68867528c0320c6",
+    "artifacts/phase51/protocol_freeze.json": "8901a23e6447f3ee925efc9cdd1c6a285082ead47d5d3b89c078a4d7b8f4ab62",
+    "configs/exp0/selected_bundle.json": "54a1398bcda3d6f27e90a945dcf7eaded299a2c7cec7814a38cf24610b52b3c3",
+    "docs/phase5_1_evaluation_protocol.md": "8b8f1ac9aec8f3cf524a5a40f497338ecc1836d72ac2cfa62ace63a23d22c59d",
+    "scripts/evaluate_evidence_comparison.py": "32f6eed19710aece373eedc5e0e0cf14f759f137b6c09a78f0779b38033d4098",
+    "scripts/evaluate_pipeline.py": "fc28a4cc951c1eeb96694bbb92bc3737dcec4278e45b33cbdc6b056d48f1a014",
+    "scripts/evaluate_report_ecg_integration.py": "6b1763df0bd6e58a1ab684e9c20060633f5abe3a6aebee779a8ff5530a009d2a",
+    "src/cardioguard/__init__.py": "7e1f762bfb821ae3f8f732caec8ca17109ac6dc06f08c938ab8077dc19c2a169",
+    "src/cardioguard/advanced_parser.py": "9973658da7511d4c5c2621f0ca8d4db284da12f7c7e98b3b217ab517466942d9",
+    "src/cardioguard/adversarial_evaluation.py": "5b94804957706a4549117e12dae7efe5c6ce5321d17f913bdae8756284ffe437",
+    "src/cardioguard/benchmark_audit.py": "571ef243c8572d105762e878a0ae81954130d1309c5be3bab4355a940c3e43f2",
+    "src/cardioguard/claim_evaluation.py": "1ee03865a0f2576708aafa972f9366c3f3d3c7b6801b67d7ae7d825e6379fbac",
+    "src/cardioguard/claim_schema.py": "01462e5d6ccce120c0d4214e0193a95dd27975368e581e261d8d0a4937bc53b7",
+    "src/cardioguard/claim_schema_v12.py": "98fd7fc94e6bd798a7541c03dacb57d5fbe79c0d187b03a0b22a4109e9594190",
+    "src/cardioguard/comparison_contract.py": "5c9faccbb37c9e45784eab5b60d7528184b6193f536b5ebaaa11c1daaac64c3b",
+    "src/cardioguard/dataset.py": "24c0eb140e9c421cc4e35dca2acdaf9c24d4db5a45475297991be826d639a73c",
+    "src/cardioguard/ecg_evidence.py": "fdc7559eb65e9fdced8fa35a40c1684fdf5776a7027901f1164c8ae89dd0c8c2",
+    "src/cardioguard/ecg_inference.py": "d78c4ada084235969c367ad225f2fc16e36c09d5b64169481265f2137190c54b",
+    "src/cardioguard/evidence_adapter.py": "aae3e26b8fc06f33fac5405e40d5b801c5ae34103a949f2dc86ad99791f51fd1",
+    "src/cardioguard/evidence_comparison.py": "fc6b65dc549e1c407a98be44bad25cc7958b44abfe16c12c663fac94778bbda0",
+    "src/cardioguard/expanded_parity.py": "afe1937d0f98efb7b4cfafe39cc1f2e1205dbbcf101ca5a4b6391721b219576a",
+    "src/cardioguard/integration_contract.py": "153f2c566c3034d629e95b9cc5d8b1f957c9aff9977c1244782bf65d11d7be9d",
+    "src/cardioguard/pipeline.py": "3cb95a1d980d2fe8f735a9d4f8453f2c8dca2c1f7378921011e881ad2a34aa16",
+    "src/cardioguard/pipeline_contract.py": "2e0e800a265fafa6568fd0abf9d338272325f03a4afe2bbb2de33e648eb420c4",
+    "src/cardioguard/plotting.py": "b7f97a1facd86bb61f0b91b32bb459760618ac50a52ab1930f1fd3abbf4e88e7",
+    "src/cardioguard/preprocessing.py": "d78819be0213cea490396071331e0fd495d9ae10da6e2a11ae86e6fd0dc11cdc",
+    "src/cardioguard/reference_parity.py": "9c4ef4034cce99349cd70bd4db5f81169d18fcd109eedb74519c2e73ff226561",
+    "src/cardioguard/report_contracts.py": "776bbb77d245a2d06c7b6a2eb0a1344915567601540785a5defc5398e0aae76a",
+    "src/cardioguard/report_ecg_integration.py": "59e999df0d885606b8931e672269a6a18f44bc96e8dd219bda462ccceccc948b",
+    "src/cardioguard/report_parser.py": "7f1c7b784e9ecba64b734259a8bdcc4c6fcbcb7d840c516b83d4a4993b946634",
+    "src/cardioguard/schemas.py": "7088663ac53f163c5910f53b18be473c5f66916445404dc71c0d3b8968cadaaf"
+  },
+  "status": "complete",
+  "stop": "Phase 5.2 complete. Stop before any later phase; separate instruction required.",
+  "summary_self_hash_excluded": true,
+  "tests": {
+    "focused": {
+      "console_elapsed_seconds": 6.54,
+      "errors": 0,
+      "evidence_path": "artifacts/phase52/focused_tests.xml",
+      "evidence_sha256": "f1a00917e5b42bbe1e4bb77ea66becc691b24d99090455b1fde7b90b76588b88",
+      "failed": 0,
+      "junit_elapsed_seconds": 6.37,
+      "passed": 133,
+      "skipped": 0,
+      "timestamp": "2026-11-08T22:57:27.582948+05:30"
+    },
+    "full": {
+      "console_elapsed_seconds": 47.74,
+      "errors": 0,
+      "evidence_path": "artifacts/phase52/full_tests.xml",
+      "evidence_sha256": "ed3afbcf4aae9381f22e3f6a6ead884dddbc5cff936bd1925b590bc47cc9e141",
+      "failed": 0,
+      "historical_tests": 974,
+      "junit_elapsed_seconds": 47.726,
+      "new_tests": 133,
+      "passed": 1107,
+      "skipped": 0,
+      "timestamp": "2026-11-08T22:57:45.244577+05:30",
+      "warning_details": "Existing WFDB/Pandas4Warning deprecations: two annotation set_index and three synthetic roundtrip header drop warnings",
+      "warnings": 5
+    }
+  },
+  "track_c": {
+    "phase42": {
+      "claim_occurrences": 40,
+      "expected_accepted": 30,
+      "expected_rejected": 5,
+      "fixtures": 35
+    },
+    "phase43": {
+      "claim_occurrences": 42,
+      "expected_accepted": 32,
+      "expected_rejected": 12,
+      "fixtures": 44
+    },
+    "pooling_permitted": false,
+    "shared_or_derived_case_ids": [
+      "already_migrated",
+      "ambiguous_association",
+      "attributes",
+      "coordination",
+      "definite_unsafe_scope",
+      "empty_report",
+      "explicit_migration",
+      "generic_bradycardia",
+      "generic_tachycardia",
+      "historical",
+      "inherited_context",
+      "invalid_input",
+      "irregular",
+      "metatext",
+      "mismatched_evidence",
+      "mismatched_report",
+      "missing_association",
+      "negative_low_raw",
+      "opposing_assertions",
+      "partial_normalization",
+      "positive_high_raw",
+      "possible",
+      "repeated",
+      "source_attested_time",
+      "st_t",
+      "stale_source_hash",
+      "unavailable",
+      "uncertain_time",
+      "unknown_finding",
+      "unknown_polarity",
+      "unreliable_time",
+      "unspecified",
+      "unsupported_input",
+      "v11_four_targets",
+      "v12_four_targets"
+    ]
+  },
+  "track_d": {
+    "expected_categories": {
+      "corrupted_output": 5,
+      "invalid_input": 18,
+      "runtime_failure": 1,
+      "valid_input": 36
+    },
+    "expected_failed_stages": 25,
+    "expected_failure_requests": 24,
+    "expected_trusted_integrations": 39,
+    "final_claim_occurrences": 49,
+    "fixtures": 60,
+    "source_phase": "phase44"
+  },
+  "unavailable_metrics": 11
+}

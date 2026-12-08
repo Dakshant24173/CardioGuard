@@ -1,0 +1,88 @@
+{
+  "engineering_audit_only": true,
+  "failure_handling": {
+    "corrupt_header_and_metadata": true,
+    "coverage_note": "Worker crash/timeout failure paths are controlled tests; historical actual worker execution was separately revalidated without inference.",
+    "explanation_audit_failure": true,
+    "incorrect_file_hash": true,
+    "invalid_evidence": true,
+    "malformed_worker_output": true,
+    "missing_or_empty_upload": true,
+    "missing_weights": true,
+    "no_stale_final_claims_or_scores": true,
+    "pipeline_failure": true,
+    "session_reset": true,
+    "status": "verified_by_regression_tests",
+    "worker_crash_and_timeout_simulations": true
+  },
+  "input_security": {
+    "checks": [
+      "WFDB16 structure and row count",
+      "exact sampling rate/dimensions/lead order/gain units",
+      "path traversal and external reference rejection",
+      "unsupported formats rejected before deserializer",
+      "exact allowlist waveform and metadata SHA-256",
+      "object NumPy payload rejection"
+    ],
+    "filename_allowlist": "five-digit _lr WFDB header/data pair",
+    "header_limit_bytes": 4096,
+    "signal_limit_bytes": 24000,
+    "status": "verified_by_code_and_regression_tests",
+    "test_files": [
+      "tests/test_ecg_upload.py",
+      "tests/test_phase63_extension.py"
+    ],
+    "upload_limit_mib": 1
+  },
+  "known_open_item": "Ordinary-browser upload/WebSocket transfer remains unverified because browser controls are disabled; documented in browser_verification.json and release instructions.",
+  "overall": "passed_with_documented_browser_transfer_limitation",
+  "phase": "6.4",
+  "privacy": {
+    "authenticated_multiuser_hosting_claimed": false,
+    "permanent_upload_store": false,
+    "private_source_content_in_logs": false,
+    "private_source_content_in_urls": false,
+    "secure_memory_or_disk_erasure_claimed": false,
+    "sensitive_console_capture_performed": false,
+    "session_uploads_memory_scoped": true
+  },
+  "session_security": {
+    "cross_session_isolation": true,
+    "duplicate_inference_prevention": true,
+    "global_source_cache_found": false,
+    "input_change_invalidation": true,
+    "per_session_state": true,
+    "reset_clears_session_references": true,
+    "stale_result_suppression": true,
+    "status": "verified_by_app_regression_tests",
+    "tests": [
+      "test_two_independent_streamlit_sessions_do_not_share_report_or_result",
+      "test_sessions_are_independent_and_reset_is_scoped",
+      "test_upload_survives_navigation_in_own_session_only",
+      "test_reruns_and_repeated_prepare_do_not_repeat_submission",
+      "test_replaced_ecg_and_reset_clear_inference_pairing_and_review",
+      "test_replacing_input_during_job_discards_stale_result"
+    ]
+  },
+  "worker_security": {
+    "cleanup_finally": true,
+    "interpreter": ".runtime/exp0/python/python.exe",
+    "python": "3.7.4",
+    "request_limit_bytes": 8192,
+    "response_limit_bytes": 2000000,
+    "safe_error_categories": true,
+    "shell_execution": false,
+    "status": "verified_by_source_review_tests_and_retained_worker_audit",
+    "temp_job_directory_empty": true,
+    "tests": [
+      "test_valid_isolated_job_simulation_has_bounded_args_and_cleans_files",
+      "test_worker_failure_or_malformed_output_never_publishes",
+      "test_missing_weights_blocks_before_starting_worker",
+      "test_concurrent_jobs_have_disjoint_paths_and_receipts",
+      "test_fresh_evidence_or_provenance_tampering_rejected"
+    ],
+    "timeout_seconds": 120,
+    "unique_job_directories": true,
+    "worker": "scripts/run_uploaded_ecg_worker.py"
+  }
+}

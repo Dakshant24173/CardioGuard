@@ -1,0 +1,190 @@
+{
+  "artifacts": {
+    "app_tests": "artifacts/phase63/app_tests.xml",
+    "backend_tests": "artifacts/phase63/backend_tests.xml",
+    "browser_verification": "artifacts/phase63/browser_verification.json",
+    "preservation_manifest": "artifacts/phase63/preservation_manifest.json",
+    "preservation_results": "artifacts/phase63/preservation_results.json",
+    "runtime_manifest": "artifacts/phase63/runtime_manifest.json",
+    "worker_audit": "artifacts/phase63/worker_audit.json"
+  },
+  "automated_app_workflow": {
+    "browser_reason": "In-app browser file chooser stalled; WebSocket then closed with code1006 and the Streamlit session returned to Overview.",
+    "manual_http_upload_verified": false,
+    "method": "Streamlit AppTest with actual uploaded bytes and actual isolated worker; model/worker mocks disabled",
+    "passed": true
+  },
+  "clinical_validation": false,
+  "created_or_completed_files": [
+    "artifacts/phase63/app_live_smoke/ecg_evidence.json",
+    "artifacts/phase63/app_live_smoke/fresh_receipt.json",
+    "artifacts/phase63/app_live_smoke/inference_report.json",
+    "artifacts/phase63/app_live_smoke/review_result.json",
+    "artifacts/phase63/app_live_smoke/smoke_summary.json",
+    "artifacts/phase63/app_tests.xml",
+    "artifacts/phase63/backend_tests.xml",
+    "artifacts/phase63/browser_verification.json",
+    "artifacts/phase63/live_smoke/ecg_evidence.json",
+    "artifacts/phase63/live_smoke/inference_report.json",
+    "artifacts/phase63/live_smoke/review_result.json",
+    "artifacts/phase63/live_smoke/smoke_summary.json",
+    "artifacts/phase63/live_smoke/worker_request.json",
+    "artifacts/phase63/live_smoke/worker_response.json",
+    "artifacts/phase63/phase63_summary.json",
+    "artifacts/phase63/preservation_manifest.json",
+    "artifacts/phase63/preservation_results.json",
+    "artifacts/phase63/runtime_manifest.json",
+    "artifacts/phase63/test_results.json",
+    "artifacts/phase63/upload_scope.json",
+    "artifacts/phase63/worker_audit.json",
+    "docs/phase6_3_ecg_upload_and_inference.md",
+    "docs/phase6_3_run_instructions.md",
+    "scripts/audit_phase63.py",
+    "scripts/run_uploaded_ecg_worker.py",
+    "scripts/verify_ecg_upload_app.py",
+    "scripts/verify_uploaded_ecg_inference.py",
+    "src/cardioguard_app/ecg_upload.py",
+    "src/cardioguard_app/upload_protocol.py",
+    "tests/test_ecg_upload.py",
+    "tests/test_ecg_upload_workflow.py"
+  ],
+  "evaluation_type": "engineering integration and reproducibility only",
+  "fresh_inference": {
+    "evidence_contract": "ECG Evidence 1.0 passed unchanged validator in both retained results",
+    "executed": true,
+    "fastai": "1.0.59",
+    "forward_batches": 6,
+    "jobs": 2,
+    "model": "exp0 fastai_xresnet1d101",
+    "output_values_preserved": 142,
+    "outputs_per_job": 71,
+    "review": "completed_abstaining; four claims; source audit validated",
+    "runtime": "3.7.4",
+    "torch": "1.2.0+cpu",
+    "unique_records": [
+      "8"
+    ],
+    "worker_mocked": false
+  },
+  "historical_files_modified": [
+    ".streamlit/config.toml",
+    "PROJECT_STATUS.md",
+    "app/streamlit_app.py",
+    "src/cardioguard_app/review_adapter.py",
+    "src/cardioguard_app/session_controller.py"
+  ],
+  "input_scope": {
+    "format": "paired original WFDB16 .hea and .dat only",
+    "generic_ecg_uploads": "rejected",
+    "identity": "both files and pinned PTB-XL metadata must match the recorded source hashes",
+    "records": [
+      "8",
+      "8251",
+      "13041",
+      "11079",
+      "3273",
+      "3401",
+      "16116",
+      "7045",
+      "21388",
+      "6233"
+    ],
+    "signal_contract": "1000 x 12, 100 Hz, ten seconds, finite physical mV, exact original lead order"
+  },
+  "limitations": [
+    "Manual browser HTTP file transfer remains unverified after the local in-app chooser stalled and WebSocket closed (1006); no second retry was attempted after the prior 642.956-second stall.",
+    "Only checksum-matched records in the ten-record list are accepted; arbitrary ECG uploads are unsupported.",
+    "One unique ECG was used for two fresh engineering runs; this is not an evaluation of accuracy or clinical reliability.",
+    "Full historical test suite was not rerun; 648 relevant regression tests were run and recorded.",
+    "Complete environment binary trees are outside preservation hash scope; package inventories and selected weight/scaler/encoder/source hashes were verified.",
+    "No clinical conclusion, calibrated score, authenticated identity, or treatment recommendation is produced."
+  ],
+  "phase": "6.3",
+  "preservation": {
+    "app_distributions_unchanged": 44,
+    "authorized_changed_files": [
+      ".streamlit/config.toml",
+      "PROJECT_STATUS.md",
+      "app/streamlit_app.py",
+      "src/cardioguard_app/review_adapter.py",
+      "src/cardioguard_app/session_controller.py"
+    ],
+    "captured_historical_files": 471,
+    "complete_runtime_binary_trees_hash_verified": false,
+    "frozen_hashes": {
+      "artifacts/phase53/annotation_package.schema.json": "4bba843951e0db3e031eafe5d018fad3e68e3082289472f5db8a32a6562a962b",
+      "docs/phase5_1_evaluation_protocol.md": "8b8f1ac9aec8f3cf524a5a40f497338ecc1836d72ac2cfa62ace63a23d22c59d",
+      "docs/phase5_3_annotation_protocol.md": "55a3059c89813171614fe4032c13e31c068f2fec2381e817f7bcedce3aaf3059"
+    },
+    "legacy_distributions_unchanged": 27,
+    "phase1_distribution_metadata_files_unchanged": 42,
+    "selected_model_artifacts": {
+      "basic_conv1d.py": {
+        "bytes": 9812,
+        "matches_selected_bundle": true,
+        "path": "artifacts/ptbxl_exp0_audit/original_source/code/models/basic_conv1d.py",
+        "sha256": "1d5ca4466be036bf97c593c7ce3c9db62dfe05b637ba59bd61d57c72f312cd7d"
+      },
+      "encoder": {
+        "bytes": 1414,
+        "matches_selected_bundle": true,
+        "path": "artifacts/ptbxl_exp0_audit/recovery_sources/original_mlb.pkl",
+        "sha256": "d7d209e072c4c09500a53f6d86b7671f73fc3a11a639153dec7bfefd3037a25b"
+      },
+      "scaler": {
+        "bytes": 540,
+        "matches_selected_bundle": true,
+        "path": "artifacts/ptbxl_exp0_audit/recovery_sources/original_standard_scaler.pkl",
+        "sha256": "3c5273f9b2375fcb8605382219b9f8b823d2cbb22334dccc6d3bc870b7f9173d"
+      },
+      "weights": {
+        "bytes": 22998039,
+        "matches_selected_bundle": true,
+        "path": "artifacts/ptbxl_exp0_audit/output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth",
+        "sha256": "ca52f8c81308d9fb07ccbfca2a0f53db9007e8fb5c5de3c28b382d05d6c087cb"
+      },
+      "xresnet1d.py": {
+        "bytes": 9349,
+        "matches_selected_bundle": true,
+        "path": "artifacts/ptbxl_exp0_audit/original_source/code/models/xresnet1d.py",
+        "sha256": "74d2969f51070deddb281d77f04a8c0ba5075faffbf89e77bbb385333594a2a1"
+      }
+    },
+    "unchanged": 466,
+    "unexpected_changes": []
+  },
+  "safeguards": {
+    "generic_formats_rejected": "covered by focused upload protocol tests",
+    "saved_evidence_and_six_fictional_workflows": "covered by app/backend regression tests",
+    "session_isolation_and_duplicate_blocking": "covered by focused workflow/controller tests",
+    "stale_result_suppression": "covered by focused upload workflow tests",
+    "success_and_failure_cleanup": "covered by upload worker tests",
+    "temporary_job_directory_empty": true
+  },
+  "status": "complete_with_manual_browser_transfer_unverified",
+  "tests": {
+    "actual_fresh_inference_verified_separately": true,
+    "application": {
+      "errors": 0,
+      "failures": 0,
+      "file_sha256": "31d3289946eedcc82f077ac1f161b8415126341001d60ebb46e7715bb3882a23",
+      "junit_seconds": 37.129,
+      "skipped": 0,
+      "tests": 124
+    },
+    "clinical_metrics": null,
+    "expensive_worker_simulation_in_unit_tests": true,
+    "full_historical_suite_rerun": false,
+    "no_thresholds_or_calibration": true,
+    "phase": "6.3",
+    "relevant_backend": {
+      "errors": 0,
+      "failures": 0,
+      "file_sha256": "78a0e5f692a37b05a3974754b9a8f7d62100518eb6279864151b6af35fdd0cfb",
+      "junit_seconds": 44.37,
+      "skipped": 0,
+      "tests": 648
+    },
+    "synthetic_and_reproduction_engineering_only": true
+  }
+}

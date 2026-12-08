@@ -1,0 +1,26 @@
+HTTP/1.1 302 Found
+Server: nginx/1.22.1
+Date: Sat, 07 Nov 2026 17:01:06 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 0
+Connection: keep-alive
+Location: https://physionet-open.s3.amazonaws.com/ptb-xl/1.0.3/records100/07000/07045_lr.hea
+X-Frame-Options: DENY
+Vary: Origin
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+Strict-Transport-Security: max-age=2592000; includeSubDomains; preload
+
+HTTP/1.1 200 OK
+x-amz-id-2: v9nCWyq7SAoT+/UKKwymeDWu/eIu9rKuIZRHca9+yyLK9EcmTjSmWBPcNR7fzqBf6KOehVmyqbo=
+x-amz-request-id: W2DMQ36J5TN6YWMD
+Server: AmazonS3
+Date: Sat, 07 Nov 2026 17:01:08 GMT
+Last-Modified: Mon, 15 Jul 2024 13:19:47 GMT
+ETag: "7d1063403ff16d5dd55f93802adc0d75"
+x-amz-server-side-encryption: AES256
+Accept-Ranges: bytes
+Content-Type: binary/octet-stream
+Content-Length: 605
+

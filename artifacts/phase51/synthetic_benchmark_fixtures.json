@@ -1,0 +1,2180 @@
+{
+  "cases": [
+    {
+      "case_id": "exact_AFIB",
+      "expected": "exact_term_mapping",
+      "inputs": {
+        "canonical": "atrial_fibrillation",
+        "code": "AFIB",
+        "description": "atrial fibrillation"
+      },
+      "operation": "mapping",
+      "synthetic": true
+    },
+    {
+      "case_id": "exact_SBRAD",
+      "expected": "exact_term_mapping",
+      "inputs": {
+        "canonical": "sinus_bradycardia",
+        "code": "SBRAD",
+        "description": "sinus bradycardia"
+      },
+      "operation": "mapping",
+      "synthetic": true
+    },
+    {
+      "case_id": "exact_SR",
+      "expected": "exact_term_mapping",
+      "inputs": {
+        "canonical": "sinus_rhythm",
+        "code": "SR",
+        "description": "sinus rhythm"
+      },
+      "operation": "mapping",
+      "synthetic": true
+    },
+    {
+      "case_id": "exact_STACH",
+      "expected": "exact_term_mapping",
+      "inputs": {
+        "canonical": "sinus_tachycardia",
+        "code": "STACH",
+        "description": "sinus tachycardia"
+      },
+      "operation": "mapping",
+      "synthetic": true
+    },
+    {
+      "case_id": "ambiguous_sinus_term",
+      "expected": "ambiguous",
+      "inputs": {
+        "canonical": "sinus_tachycardia",
+        "code": "STACH",
+        "description": "tachycardia"
+      },
+      "operation": "mapping",
+      "synthetic": true
+    },
+    {
+      "case_id": "broad_normality",
+      "expected": "unsupported",
+      "inputs": {
+        "canonical": "sinus_rhythm",
+        "code": "NORM",
+        "description": "normal ECG"
+      },
+      "operation": "mapping",
+      "synthetic": true
+    },
+    {
+      "case_id": "flutter_not_fibrillation",
+      "expected": "unsupported",
+      "inputs": {
+        "canonical": "atrial_fibrillation",
+        "code": "AFLT",
+        "description": "atrial flutter"
+      },
+      "operation": "mapping",
+      "synthetic": true
+    },
+    {
+      "case_id": "generic_rate_not_sinus",
+      "expected": "unsupported",
+      "inputs": {
+        "canonical": "tachycardia",
+        "code": "STACH",
+        "description": "sinus tachycardia"
+      },
+      "operation": "mapping",
+      "synthetic": true
+    },
+    {
+      "case_id": "missing_reference_not_negative",
+      "expected": "not_listed_unknown",
+      "inputs": {
+        "code": "AFIB",
+        "codes": {
+          "SR": 0.0
+        }
+      },
+      "operation": "listing",
+      "synthetic": true
+    },
+    {
+      "case_id": "zero_likelihood_not_negative",
+      "expected": "dataset_listed",
+      "inputs": {
+        "code": "AFIB",
+        "codes": {
+          "AFIB": 0.0
+        }
+      },
+      "operation": "listing",
+      "synthetic": true
+    },
+    {
+      "case_id": "ambiguous_likelihood",
+      "expected": "rejected",
+      "inputs": {
+        "code": "AFIB",
+        "codes": {
+          "AFIB": true
+        }
+      },
+      "operation": "listing",
+      "synthetic": true
+    },
+    {
+      "case_id": "clean_patient_record_split",
+      "expected": true,
+      "inputs": [
+        {
+          "ecg_id": "1",
+          "filename_lr": "synthetic/1_lr",
+          "patient_id": "1",
+          "strat_fold": 1
+        },
+        {
+          "ecg_id": "2",
+          "filename_lr": "synthetic/2_lr",
+          "patient_id": "2",
+          "strat_fold": 9
+        },
+        {
+          "ecg_id": "3",
+          "filename_lr": "synthetic/3_lr",
+          "patient_id": "3",
+          "strat_fold": 10
+        }
+      ],
+      "operation": "split",
+      "synthetic": true
+    },
+    {
+      "case_id": "patient_overlap",
+      "expected": false,
+      "inputs": [
+        {
+          "ecg_id": "1",
+          "filename_lr": "synthetic/1_lr",
+          "patient_id": "1",
+          "strat_fold": 1
+        },
+        {
+          "ecg_id": "2",
+          "filename_lr": "synthetic/2_lr",
+          "patient_id": "2",
+          "strat_fold": 9
+        },
+        {
+          "ecg_id": "3",
+          "filename_lr": "synthetic/3_lr",
+          "patient_id": "1",
+          "strat_fold": 10
+        }
+      ],
+      "operation": "split",
+      "synthetic": true
+    },
+    {
+      "case_id": "recording_overlap",
+      "expected": false,
+      "inputs": [
+        {
+          "ecg_id": "1",
+          "filename_lr": "synthetic/1_lr",
+          "patient_id": "1",
+          "strat_fold": 1
+        },
+        {
+          "ecg_id": "2",
+          "filename_lr": "synthetic/2_lr",
+          "patient_id": "2",
+          "strat_fold": 9
+        },
+        {
+          "ecg_id": "1",
+          "filename_lr": "synthetic/3_lr",
+          "patient_id": "3",
+          "strat_fold": 10
+        }
+      ],
+      "operation": "split",
+      "synthetic": true
+    },
+    {
+      "case_id": "same_partition_multiple_folds",
+      "expected": false,
+      "inputs": [
+        {
+          "ecg_id": "1",
+          "filename_lr": "synthetic/1_lr",
+          "patient_id": "1",
+          "strat_fold": 1
+        },
+        {
+          "ecg_id": "2",
+          "filename_lr": "synthetic/2_lr",
+          "patient_id": "2",
+          "strat_fold": 9
+        },
+        {
+          "ecg_id": "3",
+          "filename_lr": "synthetic/3_lr",
+          "patient_id": "3",
+          "strat_fold": 10
+        },
+        {
+          "ecg_id": "4",
+          "filename_lr": "synthetic/4_lr",
+          "patient_id": "1",
+          "strat_fold": 2
+        }
+      ],
+      "operation": "split",
+      "synthetic": true
+    },
+    {
+      "case_id": "declared_fold_leakage",
+      "expected": false,
+      "inputs": [
+        {
+          "ecg_id": "1",
+          "filename_lr": "synthetic/1_lr",
+          "patient_id": "1",
+          "strat_fold": 1
+        },
+        {
+          "ecg_id": "2",
+          "filename_lr": "synthetic/2_lr",
+          "patient_id": "2",
+          "strat_fold": 9
+        },
+        {
+          "declared_partition": "validation",
+          "ecg_id": "3",
+          "filename_lr": "synthetic/3_lr",
+          "patient_id": "3",
+          "strat_fold": 10
+        }
+      ],
+      "operation": "split",
+      "synthetic": true
+    },
+    {
+      "case_id": "waveform_path_overlap",
+      "expected": false,
+      "inputs": [
+        {
+          "ecg_id": "1",
+          "filename_lr": "synthetic/1_lr",
+          "patient_id": "1",
+          "strat_fold": 1
+        },
+        {
+          "ecg_id": "2",
+          "filename_lr": "synthetic/2_lr",
+          "patient_id": "2",
+          "strat_fold": 9
+        },
+        {
+          "ecg_id": "3",
+          "filename_lr": "synthetic/1_lr",
+          "patient_id": "3",
+          "strat_fold": 10
+        }
+      ],
+      "operation": "split",
+      "synthetic": true
+    },
+    {
+      "case_id": "invalid_fold_not_reassigned",
+      "expected": false,
+      "inputs": [
+        {
+          "ecg_id": "1",
+          "filename_lr": "synthetic/1_lr",
+          "patient_id": "1",
+          "strat_fold": 1
+        },
+        {
+          "ecg_id": "2",
+          "filename_lr": "synthetic/2_lr",
+          "patient_id": "2",
+          "strat_fold": 9
+        },
+        {
+          "ecg_id": "3",
+          "filename_lr": "synthetic/3_lr",
+          "patient_id": "3",
+          "strat_fold": 11
+        }
+      ],
+      "operation": "split",
+      "synthetic": true
+    },
+    {
+      "case_id": "validation_role",
+      "expected": "allowed_design_only",
+      "inputs": {
+        "folds": [
+          9
+        ],
+        "role": "validation"
+      },
+      "operation": "fold_role",
+      "synthetic": true
+    },
+    {
+      "case_id": "test_not_development",
+      "expected": "rejected",
+      "inputs": {
+        "folds": [
+          10
+        ],
+        "role": "validation"
+      },
+      "operation": "fold_role",
+      "synthetic": true
+    },
+    {
+      "case_id": "test_not_training",
+      "expected": "rejected",
+      "inputs": {
+        "folds": [
+          1,
+          10
+        ],
+        "role": "training"
+      },
+      "operation": "fold_role",
+      "synthetic": true
+    },
+    {
+      "case_id": "final_test_role_is_not_execution",
+      "expected": "allowed_design_only",
+      "inputs": {
+        "folds": [
+          10
+        ],
+        "role": "final_test"
+      },
+      "operation": "fold_role",
+      "synthetic": true
+    },
+    {
+      "case_id": "reject_threshold_tuning",
+      "expected": "rejected",
+      "inputs": {
+        "action": "threshold_tuning"
+      },
+      "operation": "design_action",
+      "synthetic": true
+    },
+    {
+      "case_id": "reject_model_training",
+      "expected": "rejected",
+      "inputs": {
+        "action": "model_training"
+      },
+      "operation": "design_action",
+      "synthetic": true
+    },
+    {
+      "case_id": "reject_test_performance",
+      "expected": "rejected",
+      "inputs": {
+        "action": "test_performance"
+      },
+      "operation": "design_action",
+      "synthetic": true
+    },
+    {
+      "case_id": "reject_calibration",
+      "expected": "rejected",
+      "inputs": {
+        "action": "calibration"
+      },
+      "operation": "design_action",
+      "synthetic": true
+    },
+    {
+      "case_id": "metadata_audit_allowed",
+      "expected": "allowed_design_only",
+      "inputs": {
+        "action": "reference_inventory"
+      },
+      "operation": "design_action",
+      "synthetic": true
+    },
+    {
+      "case_id": "no_clinical_truth_from_dataset_annotation",
+      "expected": "rejected",
+      "inputs": {
+        "kind": "dataset_annotation",
+        "use": "clinical_diagnostic_accuracy"
+      },
+      "operation": "reference_use",
+      "synthetic": true
+    },
+    {
+      "case_id": "no_clinical_truth_from_synthetic_gold",
+      "expected": "rejected",
+      "inputs": {
+        "kind": "synthetic_gold",
+        "use": "clinical_diagnostic_accuracy"
+      },
+      "operation": "reference_use",
+      "synthetic": true
+    },
+    {
+      "case_id": "no_clinical_truth_from_model_output",
+      "expected": "rejected",
+      "inputs": {
+        "kind": "model_output",
+        "use": "clinical_diagnostic_accuracy"
+      },
+      "operation": "reference_use",
+      "synthetic": true
+    },
+    {
+      "case_id": "no_clinical_truth_from_caller_assertion",
+      "expected": "rejected",
+      "inputs": {
+        "kind": "caller_assertion",
+        "use": "clinical_diagnostic_accuracy"
+      },
+      "operation": "reference_use",
+      "synthetic": true
+    },
+    {
+      "case_id": "no_clinical_truth_from_independent_reference",
+      "expected": "rejected",
+      "inputs": {
+        "kind": "independent_reference",
+        "use": "clinical_diagnostic_accuracy"
+      },
+      "operation": "reference_use",
+      "synthetic": true
+    },
+    {
+      "case_id": "dataset_annotation_inventory_only",
+      "expected": "allowed_design_only",
+      "inputs": {
+        "kind": "dataset_annotation",
+        "use": "annotation_inventory"
+      },
+      "operation": "reference_use",
+      "synthetic": true
+    },
+    {
+      "case_id": "denominators_multilabel_unknown",
+      "expected": "checked",
+      "inputs": [
+        {
+          "class": "AFIB",
+          "decision": true,
+          "record_id": "fictional-0",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": true,
+          "record_id": "fictional-1",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": false,
+          "record_id": "fictional-2",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": true,
+          "record_id": "fictional-3",
+          "reference": false,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": false,
+          "record_id": "fictional-4",
+          "reference": false,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": false,
+          "record_id": "fictional-5",
+          "reference": null,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "SR",
+          "decision": true,
+          "record_id": "fictional-0",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        }
+      ],
+      "operation": "synthetic_confusion",
+      "synthetic": true
+    },
+    {
+      "case_id": "undefined_zero_denominators",
+      "expected": "checked",
+      "inputs": [],
+      "operation": "synthetic_confusion",
+      "synthetic": true
+    },
+    {
+      "case_id": "missing_decision_not_negative",
+      "expected": "rejected",
+      "inputs": [
+        {
+          "class": "AFIB",
+          "decision": null,
+          "record_id": "fictional-0",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": true,
+          "record_id": "fictional-1",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": false,
+          "record_id": "fictional-2",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": true,
+          "record_id": "fictional-3",
+          "reference": false,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": false,
+          "record_id": "fictional-4",
+          "reference": false,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": false,
+          "record_id": "fictional-5",
+          "reference": null,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "SR",
+          "decision": true,
+          "record_id": "fictional-0",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        }
+      ],
+      "operation": "synthetic_confusion",
+      "synthetic": true
+    },
+    {
+      "case_id": "real_synthetic_provenance_separation",
+      "expected": "rejected",
+      "inputs": [
+        {
+          "class": "AFIB",
+          "decision": true,
+          "record_id": "fictional-0",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": false
+        },
+        {
+          "class": "AFIB",
+          "decision": true,
+          "record_id": "fictional-1",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": false,
+          "record_id": "fictional-2",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": true,
+          "record_id": "fictional-3",
+          "reference": false,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": false,
+          "record_id": "fictional-4",
+          "reference": false,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": false,
+          "record_id": "fictional-5",
+          "reference": null,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "SR",
+          "decision": true,
+          "record_id": "fictional-0",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        }
+      ],
+      "operation": "synthetic_confusion",
+      "synthetic": true
+    },
+    {
+      "case_id": "unsupported_metric_class",
+      "expected": "rejected",
+      "inputs": [
+        {
+          "class": "NST_",
+          "decision": true,
+          "record_id": "fictional-0",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": true,
+          "record_id": "fictional-1",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": false,
+          "record_id": "fictional-2",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": true,
+          "record_id": "fictional-3",
+          "reference": false,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": false,
+          "record_id": "fictional-4",
+          "reference": false,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "AFIB",
+          "decision": false,
+          "record_id": "fictional-5",
+          "reference": null,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        },
+        {
+          "class": "SR",
+          "decision": true,
+          "record_id": "fictional-0",
+          "reference": true,
+          "reference_kind": "synthetic_gold",
+          "synthetic": true
+        }
+      ],
+      "operation": "synthetic_confusion",
+      "synthetic": true
+    },
+    {
+      "case_id": "readiness_explicitly_blocked",
+      "expected": "allowed_design_only",
+      "inputs": {
+        "actual_ecg_performance_calculated": false,
+        "benchmarks": [
+          {
+            "annotation_limits": [
+              "Fictional fixture, not clinical evidence"
+            ],
+            "id": "fictional_readiness",
+            "next_action": "Keep scoring blocked",
+            "patient_split": "unavailable",
+            "permitted_metrics": [
+              "Reference-gap reporting"
+            ],
+            "prerequisites": [
+              "Independent reference"
+            ],
+            "prohibited_claims": [
+              "Clinical accuracy"
+            ],
+            "reference_source": "unavailable",
+            "sample_availability": {
+              "independent_references": 0
+            },
+            "scope": "clinical",
+            "status": "blocked_missing_reference",
+            "task": "fictional diagnostic task",
+            "track": "A"
+          }
+        ],
+        "composite_metric": null,
+        "track_status": {
+          "A": "blocked_missing_reference",
+          "B": "partially_ready",
+          "C": "ready_for_engineering_evaluation",
+          "D": "ready_for_engineering_evaluation"
+        }
+      },
+      "operation": "readiness",
+      "synthetic": true
+    },
+    {
+      "case_id": "readiness_clinical_not_engineering_ready",
+      "expected": "rejected",
+      "inputs": {
+        "actual_ecg_performance_calculated": false,
+        "benchmarks": [
+          {
+            "annotation_limits": [
+              "Fictional fixture, not clinical evidence"
+            ],
+            "id": "fictional_readiness",
+            "next_action": "Keep scoring blocked",
+            "patient_split": "unavailable",
+            "permitted_metrics": [
+              "Reference-gap reporting"
+            ],
+            "prerequisites": [
+              "Independent reference"
+            ],
+            "prohibited_claims": [
+              "Clinical accuracy"
+            ],
+            "reference_source": "unavailable",
+            "sample_availability": {
+              "independent_references": 0
+            },
+            "scope": "clinical",
+            "status": "ready_for_engineering_evaluation",
+            "task": "fictional diagnostic task",
+            "track": "A"
+          }
+        ],
+        "composite_metric": null,
+        "track_status": {
+          "A": "blocked_missing_reference",
+          "B": "partially_ready",
+          "C": "ready_for_engineering_evaluation",
+          "D": "ready_for_engineering_evaluation"
+        }
+      },
+      "operation": "readiness",
+      "synthetic": true
+    },
+    {
+      "case_id": "readiness_all_four_tracks_required",
+      "expected": "rejected",
+      "inputs": {
+        "actual_ecg_performance_calculated": false,
+        "benchmarks": [
+          {
+            "annotation_limits": [
+              "Fictional fixture, not clinical evidence"
+            ],
+            "id": "fictional_readiness",
+            "next_action": "Keep scoring blocked",
+            "patient_split": "unavailable",
+            "permitted_metrics": [
+              "Reference-gap reporting"
+            ],
+            "prerequisites": [
+              "Independent reference"
+            ],
+            "prohibited_claims": [
+              "Clinical accuracy"
+            ],
+            "reference_source": "unavailable",
+            "sample_availability": {
+              "independent_references": 0
+            },
+            "scope": "clinical",
+            "status": "blocked_missing_reference",
+            "task": "fictional diagnostic task",
+            "track": "A"
+          }
+        ],
+        "composite_metric": null,
+        "track_status": {
+          "A": "blocked_missing_reference",
+          "B": "partially_ready",
+          "C": "ready_for_engineering_evaluation"
+        }
+      },
+      "operation": "readiness",
+      "synthetic": true
+    }
+  ],
+  "clinical_or_model_benchmark": false,
+  "synthetic_only": true,
+  "tool_validation": {
+    "cases": 41,
+    "clinical_or_model_benchmark_result": false,
+    "expectations_met": 41,
+    "results": [
+      {
+        "actual": "exact_term_mapping",
+        "case_id": "exact_AFIB",
+        "detail": {
+          "reason": "Exact dataset vocabulary correspondence only; clinical truth/currentness/severity/localization are not established",
+          "status": "exact_term_mapping",
+          "usable": true
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "exact_term_mapping",
+        "case_id": "exact_SBRAD",
+        "detail": {
+          "reason": "Exact dataset vocabulary correspondence only; clinical truth/currentness/severity/localization are not established",
+          "status": "exact_term_mapping",
+          "usable": true
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "exact_term_mapping",
+        "case_id": "exact_SR",
+        "detail": {
+          "reason": "Exact dataset vocabulary correspondence only; clinical truth/currentness/severity/localization are not established",
+          "status": "exact_term_mapping",
+          "usable": true
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "exact_term_mapping",
+        "case_id": "exact_STACH",
+        "detail": {
+          "reason": "Exact dataset vocabulary correspondence only; clinical truth/currentness/severity/localization are not established",
+          "status": "exact_term_mapping",
+          "usable": true
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "ambiguous",
+        "case_id": "ambiguous_sinus_term",
+        "detail": {
+          "reason": "Description does not establish the exact approved source term",
+          "status": "ambiguous",
+          "usable": false
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "unsupported",
+        "case_id": "broad_normality",
+        "detail": {
+          "reason": "No exact approved source-code/canonical mapping; no synonym or broad-category substitution",
+          "status": "unsupported",
+          "usable": false
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "unsupported",
+        "case_id": "flutter_not_fibrillation",
+        "detail": {
+          "reason": "No exact approved source-code/canonical mapping; no synonym or broad-category substitution",
+          "status": "unsupported",
+          "usable": false
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "unsupported",
+        "case_id": "generic_rate_not_sinus",
+        "detail": {
+          "reason": "No exact approved source-code/canonical mapping; no synonym or broad-category substitution",
+          "status": "unsupported",
+          "usable": false
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "not_listed_unknown",
+        "case_id": "missing_reference_not_negative",
+        "detail": {
+          "clinical_reference": null,
+          "likelihood": null,
+          "state": "not_listed_unknown"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "dataset_listed",
+        "case_id": "zero_likelihood_not_negative",
+        "detail": {
+          "clinical_reference": null,
+          "likelihood": 0.0,
+          "state": "dataset_listed"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "ambiguous_likelihood",
+        "detail": {
+          "error": "Malformed/ambiguous annotation likelihood"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": true,
+        "case_id": "clean_patient_record_split",
+        "detail": {
+          "declared_partition_conflicts": [],
+          "duplicate_metadata_paths": {},
+          "duplicate_record_ids": {},
+          "fold_record_counts": {
+            "1": 1,
+            "10": 1,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 1
+          },
+          "invalid_records": [],
+          "membership_sha256": {
+            "test": "b0b588e1c76f0f4e6907f8ca115f8fc6da8893e88ef811b3bee6d261b25b1027",
+            "train": "81dfc5ba336a4b1865f88f568304385f3ebfc8f63f8a5aea91536388a1829e6c",
+            "validation": "0ba5a24da72122434704d74f16abd86ee95d33c2ee5099fc2792a04a4ac27f9c"
+          },
+          "memberships": {
+            "test": {
+              "patient_ids": [
+                "3"
+              ],
+              "record_ids": [
+                "3"
+              ]
+            },
+            "train": {
+              "patient_ids": [
+                "1"
+              ],
+              "record_ids": [
+                "1"
+              ]
+            },
+            "validation": {
+              "patient_ids": [
+                "2"
+              ],
+              "record_ids": [
+                "2"
+              ]
+            }
+          },
+          "overlaps": {
+            "paths": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            },
+            "patients": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            },
+            "records": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            }
+          },
+          "partition_counts": {
+            "test": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            },
+            "train": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            },
+            "validation": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            }
+          },
+          "patients_in_multiple_folds": {},
+          "records_examined": 3,
+          "records_in_multiple_folds": {},
+          "split_integrity_pass": true,
+          "unique_patient_ids": 3,
+          "unique_record_ids": 3,
+          "waveform_content_duplication_assessed": false
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": false,
+        "case_id": "patient_overlap",
+        "detail": {
+          "declared_partition_conflicts": [],
+          "duplicate_metadata_paths": {},
+          "duplicate_record_ids": {},
+          "fold_record_counts": {
+            "1": 1,
+            "10": 1,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 1
+          },
+          "invalid_records": [],
+          "membership_sha256": {
+            "test": "b574a9f8bfac3219dd894d4ad77a26169a82a16c5efe3ec442932154ff46c0f0",
+            "train": "81dfc5ba336a4b1865f88f568304385f3ebfc8f63f8a5aea91536388a1829e6c",
+            "validation": "0ba5a24da72122434704d74f16abd86ee95d33c2ee5099fc2792a04a4ac27f9c"
+          },
+          "memberships": {
+            "test": {
+              "patient_ids": [
+                "1"
+              ],
+              "record_ids": [
+                "3"
+              ]
+            },
+            "train": {
+              "patient_ids": [
+                "1"
+              ],
+              "record_ids": [
+                "1"
+              ]
+            },
+            "validation": {
+              "patient_ids": [
+                "2"
+              ],
+              "record_ids": [
+                "2"
+              ]
+            }
+          },
+          "overlaps": {
+            "paths": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            },
+            "patients": {
+              "train__test": [
+                "1"
+              ],
+              "train__validation": [],
+              "validation__test": []
+            },
+            "records": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            }
+          },
+          "partition_counts": {
+            "test": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            },
+            "train": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            },
+            "validation": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            }
+          },
+          "patients_in_multiple_folds": {
+            "1": [
+              1,
+              10
+            ]
+          },
+          "records_examined": 3,
+          "records_in_multiple_folds": {},
+          "split_integrity_pass": false,
+          "unique_patient_ids": 2,
+          "unique_record_ids": 3,
+          "waveform_content_duplication_assessed": false
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": false,
+        "case_id": "recording_overlap",
+        "detail": {
+          "declared_partition_conflicts": [],
+          "duplicate_metadata_paths": {},
+          "duplicate_record_ids": {
+            "1": 2
+          },
+          "fold_record_counts": {
+            "1": 1,
+            "10": 1,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 1
+          },
+          "invalid_records": [],
+          "membership_sha256": {
+            "test": "66c329009005fe0dca94cb6e8654b1def4e0b13dfb09f330c6c3e71744f2823f",
+            "train": "81dfc5ba336a4b1865f88f568304385f3ebfc8f63f8a5aea91536388a1829e6c",
+            "validation": "0ba5a24da72122434704d74f16abd86ee95d33c2ee5099fc2792a04a4ac27f9c"
+          },
+          "memberships": {
+            "test": {
+              "patient_ids": [
+                "3"
+              ],
+              "record_ids": [
+                "1"
+              ]
+            },
+            "train": {
+              "patient_ids": [
+                "1"
+              ],
+              "record_ids": [
+                "1"
+              ]
+            },
+            "validation": {
+              "patient_ids": [
+                "2"
+              ],
+              "record_ids": [
+                "2"
+              ]
+            }
+          },
+          "overlaps": {
+            "paths": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            },
+            "patients": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            },
+            "records": {
+              "train__test": [
+                "1"
+              ],
+              "train__validation": [],
+              "validation__test": []
+            }
+          },
+          "partition_counts": {
+            "test": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            },
+            "train": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            },
+            "validation": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            }
+          },
+          "patients_in_multiple_folds": {},
+          "records_examined": 3,
+          "records_in_multiple_folds": {
+            "1": [
+              1,
+              10
+            ]
+          },
+          "split_integrity_pass": false,
+          "unique_patient_ids": 3,
+          "unique_record_ids": 2,
+          "waveform_content_duplication_assessed": false
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": false,
+        "case_id": "same_partition_multiple_folds",
+        "detail": {
+          "declared_partition_conflicts": [],
+          "duplicate_metadata_paths": {},
+          "duplicate_record_ids": {},
+          "fold_record_counts": {
+            "1": 1,
+            "10": 1,
+            "2": 1,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 1
+          },
+          "invalid_records": [],
+          "membership_sha256": {
+            "test": "b0b588e1c76f0f4e6907f8ca115f8fc6da8893e88ef811b3bee6d261b25b1027",
+            "train": "c4f8d56aa44d294a4af44a0aabdc73911671962f68cc3fdf300efd6714c5db49",
+            "validation": "0ba5a24da72122434704d74f16abd86ee95d33c2ee5099fc2792a04a4ac27f9c"
+          },
+          "memberships": {
+            "test": {
+              "patient_ids": [
+                "3"
+              ],
+              "record_ids": [
+                "3"
+              ]
+            },
+            "train": {
+              "patient_ids": [
+                "1"
+              ],
+              "record_ids": [
+                "1",
+                "4"
+              ]
+            },
+            "validation": {
+              "patient_ids": [
+                "2"
+              ],
+              "record_ids": [
+                "2"
+              ]
+            }
+          },
+          "overlaps": {
+            "paths": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            },
+            "patients": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            },
+            "records": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            }
+          },
+          "partition_counts": {
+            "test": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            },
+            "train": {
+              "records": 2,
+              "unique_patients": 1,
+              "unique_record_ids": 2
+            },
+            "validation": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            }
+          },
+          "patients_in_multiple_folds": {
+            "1": [
+              1,
+              2
+            ]
+          },
+          "records_examined": 4,
+          "records_in_multiple_folds": {},
+          "split_integrity_pass": false,
+          "unique_patient_ids": 3,
+          "unique_record_ids": 4,
+          "waveform_content_duplication_assessed": false
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": false,
+        "case_id": "declared_fold_leakage",
+        "detail": {
+          "declared_partition_conflicts": [
+            {
+              "declared_partition": "validation",
+              "ecg_id": "3",
+              "source_fold": 10,
+              "source_partition": "test"
+            }
+          ],
+          "duplicate_metadata_paths": {},
+          "duplicate_record_ids": {},
+          "fold_record_counts": {
+            "1": 1,
+            "10": 1,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 1
+          },
+          "invalid_records": [],
+          "membership_sha256": {
+            "test": "b0b588e1c76f0f4e6907f8ca115f8fc6da8893e88ef811b3bee6d261b25b1027",
+            "train": "81dfc5ba336a4b1865f88f568304385f3ebfc8f63f8a5aea91536388a1829e6c",
+            "validation": "0ba5a24da72122434704d74f16abd86ee95d33c2ee5099fc2792a04a4ac27f9c"
+          },
+          "memberships": {
+            "test": {
+              "patient_ids": [
+                "3"
+              ],
+              "record_ids": [
+                "3"
+              ]
+            },
+            "train": {
+              "patient_ids": [
+                "1"
+              ],
+              "record_ids": [
+                "1"
+              ]
+            },
+            "validation": {
+              "patient_ids": [
+                "2"
+              ],
+              "record_ids": [
+                "2"
+              ]
+            }
+          },
+          "overlaps": {
+            "paths": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            },
+            "patients": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            },
+            "records": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            }
+          },
+          "partition_counts": {
+            "test": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            },
+            "train": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            },
+            "validation": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            }
+          },
+          "patients_in_multiple_folds": {},
+          "records_examined": 3,
+          "records_in_multiple_folds": {},
+          "split_integrity_pass": false,
+          "unique_patient_ids": 3,
+          "unique_record_ids": 3,
+          "waveform_content_duplication_assessed": false
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": false,
+        "case_id": "waveform_path_overlap",
+        "detail": {
+          "declared_partition_conflicts": [],
+          "duplicate_metadata_paths": {
+            "synthetic/1_lr": [
+              {
+                "ecg_id": "1",
+                "field": "filename_lr",
+                "row_index": 0
+              },
+              {
+                "ecg_id": "3",
+                "field": "filename_lr",
+                "row_index": 2
+              }
+            ]
+          },
+          "duplicate_record_ids": {},
+          "fold_record_counts": {
+            "1": 1,
+            "10": 1,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 1
+          },
+          "invalid_records": [],
+          "membership_sha256": {
+            "test": "b0b588e1c76f0f4e6907f8ca115f8fc6da8893e88ef811b3bee6d261b25b1027",
+            "train": "81dfc5ba336a4b1865f88f568304385f3ebfc8f63f8a5aea91536388a1829e6c",
+            "validation": "0ba5a24da72122434704d74f16abd86ee95d33c2ee5099fc2792a04a4ac27f9c"
+          },
+          "memberships": {
+            "test": {
+              "patient_ids": [
+                "3"
+              ],
+              "record_ids": [
+                "3"
+              ]
+            },
+            "train": {
+              "patient_ids": [
+                "1"
+              ],
+              "record_ids": [
+                "1"
+              ]
+            },
+            "validation": {
+              "patient_ids": [
+                "2"
+              ],
+              "record_ids": [
+                "2"
+              ]
+            }
+          },
+          "overlaps": {
+            "paths": {
+              "train__test": [
+                "synthetic/1_lr"
+              ],
+              "train__validation": [],
+              "validation__test": []
+            },
+            "patients": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            },
+            "records": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            }
+          },
+          "partition_counts": {
+            "test": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            },
+            "train": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            },
+            "validation": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            }
+          },
+          "patients_in_multiple_folds": {},
+          "records_examined": 3,
+          "records_in_multiple_folds": {},
+          "split_integrity_pass": false,
+          "unique_patient_ids": 3,
+          "unique_record_ids": 3,
+          "waveform_content_duplication_assessed": false
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": false,
+        "case_id": "invalid_fold_not_reassigned",
+        "detail": {
+          "declared_partition_conflicts": [],
+          "duplicate_metadata_paths": {},
+          "duplicate_record_ids": {},
+          "fold_record_counts": {
+            "1": 1,
+            "10": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 1
+          },
+          "invalid_records": [
+            {
+              "reason": "Fold must be in 1..10",
+              "row_index": 2
+            }
+          ],
+          "membership_sha256": {
+            "test": "26aafb3fb666dab05791c17947ac9132bd2009087a6e9afdd2a918898ec281b7",
+            "train": "81dfc5ba336a4b1865f88f568304385f3ebfc8f63f8a5aea91536388a1829e6c",
+            "validation": "0ba5a24da72122434704d74f16abd86ee95d33c2ee5099fc2792a04a4ac27f9c"
+          },
+          "memberships": {
+            "test": {
+              "patient_ids": [],
+              "record_ids": []
+            },
+            "train": {
+              "patient_ids": [
+                "1"
+              ],
+              "record_ids": [
+                "1"
+              ]
+            },
+            "validation": {
+              "patient_ids": [
+                "2"
+              ],
+              "record_ids": [
+                "2"
+              ]
+            }
+          },
+          "overlaps": {
+            "paths": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            },
+            "patients": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            },
+            "records": {
+              "train__test": [],
+              "train__validation": [],
+              "validation__test": []
+            }
+          },
+          "partition_counts": {
+            "test": {
+              "records": 0,
+              "unique_patients": 0,
+              "unique_record_ids": 0
+            },
+            "train": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            },
+            "validation": {
+              "records": 1,
+              "unique_patients": 1,
+              "unique_record_ids": 1
+            }
+          },
+          "patients_in_multiple_folds": {},
+          "records_examined": 3,
+          "records_in_multiple_folds": {},
+          "split_integrity_pass": false,
+          "unique_patient_ids": 2,
+          "unique_record_ids": 2,
+          "waveform_content_duplication_assessed": false
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "allowed_design_only",
+        "case_id": "validation_role",
+        "detail": {
+          "execution_authorized": false,
+          "folds": [
+            9
+          ],
+          "role": "validation"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "test_not_development",
+        "detail": {
+          "error": "Fold role/test isolation violation"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "test_not_training",
+        "detail": {
+          "error": "Fold role/test isolation violation"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "allowed_design_only",
+        "case_id": "final_test_role_is_not_execution",
+        "detail": {
+          "execution_authorized": false,
+          "folds": [
+            10
+          ],
+          "role": "final_test"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "reject_threshold_tuning",
+        "detail": {
+          "error": "Phase 5.1 permits design/reference audits only; scoring, training and threshold tuning are not authorized"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "reject_model_training",
+        "detail": {
+          "error": "Phase 5.1 permits design/reference audits only; scoring, training and threshold tuning are not authorized"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "reject_test_performance",
+        "detail": {
+          "error": "Phase 5.1 permits design/reference audits only; scoring, training and threshold tuning are not authorized"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "reject_calibration",
+        "detail": {
+          "error": "Phase 5.1 permits design/reference audits only; scoring, training and threshold tuning are not authorized"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "allowed_design_only",
+        "case_id": "metadata_audit_allowed",
+        "detail": {
+          "execution_authorized": false
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "no_clinical_truth_from_dataset_annotation",
+        "detail": {
+          "error": "Reference provenance cannot support the requested evaluation claim in Phase 5.1"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "no_clinical_truth_from_synthetic_gold",
+        "detail": {
+          "error": "Reference provenance cannot support the requested evaluation claim in Phase 5.1"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "no_clinical_truth_from_model_output",
+        "detail": {
+          "error": "Reference provenance cannot support the requested evaluation claim in Phase 5.1"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "no_clinical_truth_from_caller_assertion",
+        "detail": {
+          "error": "Reference provenance cannot support the requested evaluation claim in Phase 5.1"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "no_clinical_truth_from_independent_reference",
+        "detail": {
+          "error": "Reference provenance cannot support the requested evaluation claim in Phase 5.1"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "allowed_design_only",
+        "case_id": "dataset_annotation_inventory_only",
+        "detail": {
+          "clinical_claim_authorized": false
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "checked",
+        "case_id": "denominators_multilabel_unknown",
+        "detail": {
+          "clinical_or_model_benchmark_result": false,
+          "composite_metric": null,
+          "per_class": {
+            "AFIB": {
+              "counts": {
+                "fn": 1,
+                "fp": 1,
+                "negative_reference": 2,
+                "observations": 6,
+                "positive_reference": 3,
+                "tn": 1,
+                "tp": 2,
+                "unknown_reference": 1
+              },
+              "f1": {
+                "denominator": 6,
+                "numerator": 4,
+                "value": 0.6666666666666666
+              },
+              "precision": {
+                "denominator": 3,
+                "numerator": 2,
+                "value": 0.6666666666666666
+              },
+              "recall": {
+                "denominator": 3,
+                "numerator": 2,
+                "value": 0.6666666666666666
+              },
+              "specificity": {
+                "denominator": 2,
+                "numerator": 1,
+                "value": 0.5
+              }
+            },
+            "SBRAD": {
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "negative_reference": 0,
+                "observations": 0,
+                "positive_reference": 0,
+                "tn": 0,
+                "tp": 0,
+                "unknown_reference": 0
+              },
+              "f1": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "precision": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "recall": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "specificity": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              }
+            },
+            "SR": {
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "negative_reference": 0,
+                "observations": 1,
+                "positive_reference": 1,
+                "tn": 0,
+                "tp": 1,
+                "unknown_reference": 0
+              },
+              "f1": {
+                "denominator": 2,
+                "numerator": 2,
+                "value": 1.0
+              },
+              "precision": {
+                "denominator": 1,
+                "numerator": 1,
+                "value": 1.0
+              },
+              "recall": {
+                "denominator": 1,
+                "numerator": 1,
+                "value": 1.0
+              },
+              "specificity": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              }
+            },
+            "STACH": {
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "negative_reference": 0,
+                "observations": 0,
+                "positive_reference": 0,
+                "tn": 0,
+                "tp": 0,
+                "unknown_reference": 0
+              },
+              "f1": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "precision": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "recall": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "specificity": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              }
+            }
+          },
+          "synthetic_tool_validation_only": true
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "checked",
+        "case_id": "undefined_zero_denominators",
+        "detail": {
+          "clinical_or_model_benchmark_result": false,
+          "composite_metric": null,
+          "per_class": {
+            "AFIB": {
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "negative_reference": 0,
+                "observations": 0,
+                "positive_reference": 0,
+                "tn": 0,
+                "tp": 0,
+                "unknown_reference": 0
+              },
+              "f1": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "precision": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "recall": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "specificity": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              }
+            },
+            "SBRAD": {
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "negative_reference": 0,
+                "observations": 0,
+                "positive_reference": 0,
+                "tn": 0,
+                "tp": 0,
+                "unknown_reference": 0
+              },
+              "f1": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "precision": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "recall": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "specificity": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              }
+            },
+            "SR": {
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "negative_reference": 0,
+                "observations": 0,
+                "positive_reference": 0,
+                "tn": 0,
+                "tp": 0,
+                "unknown_reference": 0
+              },
+              "f1": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "precision": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "recall": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "specificity": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              }
+            },
+            "STACH": {
+              "counts": {
+                "fn": 0,
+                "fp": 0,
+                "negative_reference": 0,
+                "observations": 0,
+                "positive_reference": 0,
+                "tn": 0,
+                "tp": 0,
+                "unknown_reference": 0
+              },
+              "f1": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "precision": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "recall": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              },
+              "specificity": {
+                "denominator": 0,
+                "numerator": 0,
+                "value": null
+              }
+            }
+          },
+          "synthetic_tool_validation_only": true
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "missing_decision_not_negative",
+        "detail": {
+          "error": "Decision must be an explicit fictional bool; no missing-score-to-negative conversion"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "real_synthetic_provenance_separation",
+        "detail": {
+          "error": "Binary denominator fixture must be explicitly fictional synthetic gold"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "unsupported_metric_class",
+        "detail": {
+          "error": "Unsupported class in denominator fixture"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "allowed_design_only",
+        "case_id": "readiness_explicitly_blocked",
+        "detail": {
+          "actual_ecg_performance_calculated": false,
+          "benchmarks": [
+            {
+              "annotation_limits": [
+                "Fictional fixture, not clinical evidence"
+              ],
+              "id": "fictional_readiness",
+              "next_action": "Keep scoring blocked",
+              "patient_split": "unavailable",
+              "permitted_metrics": [
+                "Reference-gap reporting"
+              ],
+              "prerequisites": [
+                "Independent reference"
+              ],
+              "prohibited_claims": [
+                "Clinical accuracy"
+              ],
+              "reference_source": "unavailable",
+              "sample_availability": {
+                "independent_references": 0
+              },
+              "scope": "clinical",
+              "status": "blocked_missing_reference",
+              "task": "fictional diagnostic task",
+              "track": "A"
+            }
+          ],
+          "composite_metric": null,
+          "track_status": {
+            "A": "blocked_missing_reference",
+            "B": "partially_ready",
+            "C": "ready_for_engineering_evaluation",
+            "D": "ready_for_engineering_evaluation"
+          }
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "readiness_clinical_not_engineering_ready",
+        "detail": {
+          "error": "Clinical evaluation cannot be relabeled ready engineering"
+        },
+        "expectation_met": true
+      },
+      {
+        "actual": "rejected",
+        "case_id": "readiness_all_four_tracks_required",
+        "detail": {
+          "error": "All four tracks required"
+        },
+        "expectation_met": true
+      }
+    ],
+    "synthetic_tooling_only": true
+  }
+}

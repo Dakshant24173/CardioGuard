@@ -1,0 +1,44 @@
+{
+  "AppTest_simulated_browser_widgets": true,
+  "actual_Streamlit_app_script": true,
+  "clinical_metrics": null,
+  "clinical_verdict": null,
+  "displayed_claims": 4,
+  "duplicate_submission_blocked": true,
+  "ecg_id": "8",
+  "evidence_sha256": "779124770a10344d1275f24fcb36c9ee56263d3c5d70763a20b52ca2ff8b41a4",
+  "explanation_audit": "validated",
+  "fresh_inference_executed": true,
+  "inference_confirmation_required": true,
+  "inference_report_sha256": "6fc0f1d7321a1e3a77e89601c6c42d98ec4a651d9f98f3d7dffd7964f2e7518e",
+  "legacy_python": "3.7.4",
+  "live_manual_browser_upload_claimed": false,
+  "model": "exp0 fastai_xresnet1d101",
+  "model_mocked": false,
+  "original_outputs": 71,
+  "phase": "6.3",
+  "pipeline_status": "completed_abstaining",
+  "report_is_existing_fictional_wording": true,
+  "report_pairing_confirmation_required": true,
+  "source": {
+    "ecg_id": "8",
+    "input_files": {
+      "dat": {
+        "bytes": 24000,
+        "filename": "00008_lr.dat",
+        "sha256": "8fbb29fe211d4fbfd718111c459efdcb6788bb5e9598a30961d98d54c7d490e7"
+      },
+      "hea": {
+        "bytes": 594,
+        "filename": "00008_lr.hea",
+        "sha256": "76578466fc1fb3813652a5642380b7eafb23aa5ad88aa1acb7217eb9b1d05941"
+      }
+    },
+    "metadata_sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+    "protocol_version": "phase63-upload-1.0",
+    "record_path": "records100/00000/00008_lr",
+    "scope_sha256": "4c21afde73049b0c982296f9bb6f0193f148c1bc51344f755eb82a4c2634d20a"
+  },
+  "status": "passed",
+  "worker_mocked": false
+}

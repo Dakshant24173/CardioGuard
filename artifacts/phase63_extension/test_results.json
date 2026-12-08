@@ -1,0 +1,31 @@
+{
+  "application_regression": {
+    "errors": 0,
+    "failures": 0,
+    "seconds": 73.033,
+    "sha256": "6ecce9c52eeb99f3f9af1db9721b155c280658175c8c90962b14b7bc69773785",
+    "skipped": 0,
+    "tests": 131
+  },
+  "backend_regression": {
+    "errors": 0,
+    "failures": 0,
+    "seconds": 79.466,
+    "sha256": "1230248806613e813b447edbffcb4b7e702fab8f35632d8e6c0f88f21087f224",
+    "skipped": 0,
+    "tests": 648
+  },
+  "clinical_metrics": null,
+  "engineering_tests_only": true,
+  "focus": {
+    "errors": 0,
+    "failures": 0,
+    "seconds": 4.585,
+    "sha256": "a692ae4e87c5463a35554adcea67e9ca82943c4bb2bc7134a22b199675bdc836",
+    "skipped": 0,
+    "tests": 7
+  },
+  "fresh_ecg_inference_performed": false,
+  "historical_full_suite_rerun": false,
+  "phase": "6.3-extension"
+}

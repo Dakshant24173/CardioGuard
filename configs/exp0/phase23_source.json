@@ -1,0 +1,26 @@
+{
+  "official_commit": "903cadc903772b7800fa17f1556c6a320de45fd3",
+  "fastai_version": "1.0.59",
+  "files": {
+    "crop_and_aggregation": {
+      "path": "artifacts/ptbxl_exp0_runtime/phase23_source/timeseries_utils.py",
+      "sha256": "4bb0b0357cdc393c546b4cce1cc166995fb70aa9116b3febd275681d077455f5",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/code/models/timeseries_utils.py"
+    },
+    "standardizer": {
+      "path": "artifacts/ptbxl_exp0_audit/original_source/code/utils/utils.py",
+      "sha256": "4da70f26d52a41d55ad25c713429f4b8e58f090d7f9f8b8780219dffeb71c914",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/code/utils/utils.py"
+    },
+    "benchmark_wrapper": {
+      "path": "artifacts/ptbxl_exp0_audit/original_source/code/models/fastai_model.py",
+      "sha256": "848d8ace1fd86077b3c2f8819792be62cb0d5ef289f9f0afd0cb213173ff30ae",
+      "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/code/models/fastai_model.py"
+    },
+    "fastai_activation_and_evaluation": {
+      "path": ".runtime/exp0/python/Lib/site-packages/fastai/basic_train.py",
+      "sha256": "4c9133185b58f7498617eca20f9e4baa1b56b70eacedfac3d5a44101359283df",
+      "source_distribution": "fastai-1.0.59.tar.gz, pinned in configs/exp0/downloads.lock.json"
+    }
+  }
+}

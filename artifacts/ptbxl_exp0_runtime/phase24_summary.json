@@ -1,0 +1,156 @@
+{
+  "phase": "2.4",
+  "date": "2026-11-07",
+  "verdict": "passed_one_record_archived_numerical_reproduction",
+  "historical_validation_ids_recovered": 2193,
+  "reconciled_current_validation_records": 2183,
+  "missing_historical_ids": [
+    "140",
+    "143",
+    "461",
+    "3798",
+    "3800",
+    "3832",
+    "7777",
+    "11838",
+    "13797",
+    "15742"
+  ],
+  "ambiguous_record_count": 0,
+  "records_compared": [
+    {
+      "ecg_id": "8",
+      "archived_row_zero_based": 0,
+      "maximum_absolute_difference": 1.7881393432617188e-07,
+      "mean_absolute_difference": 1.0879702354989137e-08,
+      "all_71_within_tolerance": true
+    }
+  ],
+  "tests": {
+    "passed": 76,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 5,
+    "seconds": 38.08,
+    "previous_tests": 32,
+    "new_tests_and_parameter_cases": 44,
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest -q --basetemp=.tmp\\phase24-final-tests"
+  },
+  "preservation": {
+    "baseline_files_checked": 223,
+    "unchanged_files": 221,
+    "changed_existing_files": {
+      "docs/phase2_handover.md": {
+        "before": "d2ac8740cc768e88ac82acfff41b6e24ab776524e3cbf263634bbae6ce33aca8",
+        "after": "a0387d40d345f45061bdb04ea745901220700afff6d9617e7addc4586ce5f4a7"
+      },
+      "PROJECT_STATUS.md": {
+        "before": "cca162c936e29c484ac8fcce39c64e009965afe1f24bad9fa1578c4119c4cc56",
+        "after": "4b5860e146a272aab0a56a7a40960562b432eca953abb3e8a9cc2d46efa13075"
+      }
+    },
+    "unchanged_environment_package_metadata_files": 69,
+    "existing_raw_files_unchanged": true,
+    "original_model_artifacts_unchanged": true,
+    "phase1_and_phase23_implementations_unchanged": true,
+    "dependency_configuration_unchanged": true,
+    "package_installation_or_upgrade_performed": false,
+    "legacy_runtime_distribution_inventory_unchanged": true,
+    "legacy_runtime_distributions_checked": 27,
+    "environment_metadata_hash_scope": "69 existing distribution METADATA files captured before work; legacy runtime additionally checked against the existing 27-package version inventory."
+  },
+  "new_files": {
+    "src/cardioguard/reference_parity.py": {
+      "size_bytes": 12393,
+      "sha256": "9c4ef4034cce99349cd70bd4db5f81169d18fcd109eedb74519c2e73ff226561"
+    },
+    "scripts/audit_reference_parity.py": {
+      "size_bytes": 16349,
+      "sha256": "b5c3e038994196dc4231816a0edecc3f4419ce9ac0f7f7da2095f7a71c0c281e"
+    },
+    "tests/test_reference_parity.py": {
+      "size_bytes": 13839,
+      "sha256": "a61663928384c081e432bd198b029484e2dd0dc9a050db05ad10b40cb47ac04f"
+    },
+    "docs/phase2_4_reference_parity_report.md": {
+      "size_bytes": 16411,
+      "sha256": "d38057567d3e299f4b7ab56d662a2e8696e6572365d309fb856542d07027a60d"
+    },
+    "data/raw/ptb-xl/records100/00000/00008_lr.dat": {
+      "size_bytes": 24000,
+      "sha256": "8fbb29fe211d4fbfd718111c459efdcb6788bb5e9598a30961d98d54c7d490e7"
+    },
+    "data/raw/ptb-xl/records100/00000/00008_lr.hea": {
+      "size_bytes": 594,
+      "sha256": "76578466fc1fb3813652a5642380b7eafb23aa5ad88aa1acb7217eb9b1d05941"
+    },
+    "artifacts/ptbxl_exp0_runtime/record_reconciliation.json": {
+      "size_bytes": 951782,
+      "sha256": "a37311f4b6204e75a700b6b53dc94ddc3e501a039deae5aa4e64bb2a30d66031"
+    },
+    "artifacts/ptbxl_exp0_runtime/reference_parity.json": {
+      "size_bytes": 34425,
+      "sha256": "6f577081cbf53e1ed962ce14706fcab35be2e63d2c7be6718b37079fda243292"
+    },
+    "artifacts/ptbxl_exp0_runtime/phase24_metadata/00008_lr_dat.headers.txt": {
+      "size_bytes": 877,
+      "sha256": "8b172f8ad6def1acac7b426500404b8eabc489c4322f39a8c11f48e51039a5b0"
+    },
+    "artifacts/ptbxl_exp0_runtime/phase24_metadata/00008_lr_hea.headers.txt": {
+      "size_bytes": 895,
+      "sha256": "3a9e741d01b998e5b6e3bc9084baf07b7c50fec702fc02eb602353b3d5472c9b"
+    },
+    "artifacts/ptbxl_exp0_runtime/phase24_metadata/checksums_1.0.1.headers.txt": {
+      "size_bytes": 457,
+      "sha256": "aa1dac72865d0f58cefc427d9ec2483b0b8b8e8e70c500a9a3c3991376acd8d4"
+    },
+    "artifacts/ptbxl_exp0_runtime/phase24_metadata/ptbxl_1.0.1.headers.txt": {
+      "size_bytes": 868,
+      "sha256": "1dce19ff31d694a116220338b0972c76aca6ab6bf89d3d71708b2b3ea49f3b04"
+    },
+    "artifacts/ptbxl_exp0_runtime/phase24_metadata/ptbxl_database.csv": {
+      "size_bytes": 6602796,
+      "sha256": "cd9bf4e6445c5e022605857c4d6f90c90ff0e62df847da52efaebe94de786156"
+    },
+    "artifacts/ptbxl_exp0_runtime/phase24_metadata/SHA256SUMS_1.0.1.first32k.txt": {
+      "size_bytes": 32768,
+      "sha256": "a6dc1dee7019ffdde310b67de146af4e27e552327184f9d5e514859ec14ae87f"
+    },
+    "artifacts/ptbxl_exp0_runtime/phase24_records/8.json": {
+      "size_bytes": 40859,
+      "sha256": "411c087fa8416db9af28cc473c9b16616fb7487ae7e3abe839451363b6773645"
+    }
+  },
+  "network_retrievals": [
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.1/ptbxl_database.csv",
+      "kind": "historical_metadata"
+    },
+    {
+      "url": "https://physionet-open.s3.amazonaws.com/ptb-xl/1.0.1/SHA256SUMS.txt",
+      "kind": "published_checksum_excerpt",
+      "requested_range": "bytes=0-32767",
+      "received_bytes": 32768
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/00000/00008_lr.hea",
+      "kind": "exact_matched_current_release_record",
+      "sha256": "76578466fc1fb3813652a5642380b7eafb23aa5ad88aa1acb7217eb9b1d05941"
+    },
+    {
+      "url": "https://physionet.org/files/ptb-xl/1.0.3/records100/00000/00008_lr.dat",
+      "kind": "exact_matched_current_release_record",
+      "sha256": "8fbb29fe211d4fbfd718111c459efdcb6788bb5e9598a30961d98d54c7d490e7"
+    }
+  ],
+  "unsuccessful_release_note_urls": [
+    "https://physionet.org/files/ptb-xl/1.0.3/release_notes_v102.txt",
+    "https://physionet.org/files/ptb-xl/1.0.2/release_notes_v102.txt"
+  ],
+  "full_dataset_downloaded": false,
+  "substitute_waveform_used": false,
+  "phase25_started": false,
+  "independent_accuracy_evaluation": false,
+  "clinical_validation": false,
+  "clinical_findings_enabled": false
+}

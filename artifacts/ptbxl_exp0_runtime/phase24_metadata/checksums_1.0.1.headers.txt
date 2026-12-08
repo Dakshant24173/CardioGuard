@@ -1,0 +1,13 @@
+HTTP/1.1 206 Partial Content
+x-amz-id-2: pfVLQm93O0VpMey/DwzMmtykwuOtVgG6V+KGZNySMomD4P8qHKi+9pK7/7O2UoD3ceCByqtwb3s=
+x-amz-request-id: ZBHSNPQNMRW6628H
+Server: AmazonS3
+Date: Sat, 07 Nov 2026 16:17:48 GMT
+Last-Modified: Sat, 09 Mar 2024 00:47:42 GMT
+ETag: "03aafd504c93ee6dbfa5a7ba78afe403"
+x-amz-server-side-encryption: AES256
+Accept-Ranges: bytes
+Content-Range: bytes 0-32767/8298464
+Content-Type: binary/octet-stream
+Content-Length: 32768
+

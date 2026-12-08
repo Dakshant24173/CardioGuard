@@ -1,0 +1,122 @@
+{
+  "phase": "3.1",
+  "status": "complete",
+  "date": "2026-11-08",
+  "timezone": "Asia/Kolkata",
+  "schema_version": "1.1",
+  "parser_version": "rules-0.1.0",
+  "normalized_vocabulary": [
+    "sinus_rhythm",
+    "atrial_fibrillation",
+    "sinus_tachycardia",
+    "sinus_bradycardia"
+  ],
+  "tests": {
+    "passed": 219,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 5,
+    "seconds": 31.65,
+    "prior_tests": 107,
+    "new_parser_schema_cases": 112,
+    "synthetic_report_fixtures": 60,
+    "parser_only": {
+      "passed": 112,
+      "seconds": 1.79
+    },
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest -q -p scripts.phase25_test_cache -p test_support.phase31 --basetemp=.tmp\\phase31-final-full-tests",
+    "historical_snapshot_test_scope": "One archival inventory test uses frozen filenames while checking all current original hashes; no legacy source/test/manifest changed.",
+    "inference_cache_guard": {
+      "cached_record_ids": [
+        "8"
+      ],
+      "other_inference_record_names": [
+        "records100/00000/00001_lr"
+      ],
+      "phase25_inference_rerun": false,
+      "network_commands_blocked": true
+    }
+  },
+  "preservation": {
+    "baseline_files_checked": 272,
+    "unchanged_files": 271,
+    "changed_existing_files": {
+      "PROJECT_STATUS.md": {
+        "before": "7d947c9443fa764a665b12b901352c7d9278f1f3bf0258c85e3bfd35e1d44941",
+        "after": "966afeebe53693ce305f490a9cbe51fa899894776182be905dcfcadd039b0e3f"
+      }
+    },
+    "original_phase1_phase2_source_tests_reports_data_and_artifacts_unchanged": true,
+    "legacy_contract_sha256": "7088663ac53f163c5910f53b18be473c5f66916445404dc71c0d3b8968cadaaf",
+    "phase1_distribution_metadata_files_unchanged": 42,
+    "legacy_runtime_distribution_count": 27,
+    "legacy_runtime_version_inventory_unchanged": true,
+    "dependency_installation_or_upgrade": false,
+    "scope": "Earlier file hashes, captured Phase 1 package METADATA, runtime configuration and legacy package versions; not a full environment binary snapshot."
+  },
+  "new_files": {
+    "src/cardioguard/claim_schema.py": {
+      "size_bytes": 3558,
+      "sha256": "01462e5d6ccce120c0d4214e0193a95dd27975368e581e261d8d0a4937bc53b7"
+    },
+    "src/cardioguard/report_parser.py": {
+      "size_bytes": 11757,
+      "sha256": "afdef85f0fff722461d3e9c9af8cf589710799b4d4616f28784f44fce0a52872"
+    },
+    "tests/test_report_parser.py": {
+      "size_bytes": 8083,
+      "sha256": "b3ff2ccd18b5365a617632e0cb3c10da1483b010b5d8bc62a1e6d5fc82ef6f44"
+    },
+    "tests/fixtures/phase31_synthetic_reports.json": {
+      "size_bytes": 10198,
+      "sha256": "2a863cf9f5d3b6edc0d680f8ab3d371d936884a25006640ffa3f57010a296efd"
+    },
+    "test_support/phase31.py": {
+      "size_bytes": 1223,
+      "sha256": "b5b2598564ff87930b5d17b7820e5cb7b55a65e907f418a7d29e97c086ffff1d"
+    },
+    "docs/phase3_1_claim_schema.md": {
+      "size_bytes": 6629,
+      "sha256": "42399170f2cc157d110bac89b799ae8a0cbc389dddca7bde702e930e084874ce"
+    },
+    "docs/phase3_1_parser_report.md": {
+      "size_bytes": 9812,
+      "sha256": "42ff24531a655d9d222443ab0fe16585b433ab6970a9c5c7608dc55f65a883ba"
+    },
+    "docs/phase3_handover.md": {
+      "size_bytes": 4227,
+      "sha256": "9b54d215904809f8fcc0be31077483299adb293b88ee55b6fdbcd099a80f8f08"
+    },
+    "artifacts/phase31/report_claims.schema.json": {
+      "size_bytes": 4256,
+      "sha256": "b18e50d48a9bf60c6e030c0c0da924f745d227cb8ee752e086d05c7087de5186"
+    },
+    "artifacts/phase31/synthetic_claim_examples.json": {
+      "size_bytes": 4966,
+      "sha256": "647f6534d5fa0512da0c441ff52f60c0a9ef9b1fb1279f9ccbf63a97d0ddcb6b"
+    }
+  },
+  "schema_and_synthetic_examples_revalidated": true,
+  "synthetic_reports_only": true,
+  "real_patient_reports_used": false,
+  "external_clinical_datasets_used": false,
+  "network_downloads": 0,
+  "nlp_parser_loads_ecg_model_or_probabilities": false,
+  "clinical_claim_verification": false,
+  "clinical_correctness_confidence": false,
+  "harm_scoring": false,
+  "clinical_findings_enabled": false,
+  "verification_verdicts_enabled": false,
+  "application_implemented": false,
+  "later_phase_started": false,
+  "limitations": [
+    "Rule-based English baseline; no real-report NLP performance is measured.",
+    "Complex scope/attachment/formatting/abbreviations may remain partial or unrecognized.",
+    "Unsupported residual clauses remain verbatim and may be grouped; exhaustive semantic decomposition is not claimed."
+  ],
+  "remaining_phase3_tasks": [
+    "Define annotation expectations for complex scope and unknowns.",
+    "Expand approved synthetic/adversarial coverage.",
+    "Specify parser evaluation and version-aware consumer integration under separate instructions."
+  ]
+}

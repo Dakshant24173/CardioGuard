@@ -1,0 +1,77 @@
+[
+  {
+    "branch": "PR_Bsingstad",
+    "commit": "5c6e02c167ff9dd21cf2b965e8cd9dcc1de127c6",
+    "tree_truncated": false,
+    "exp3_paths": [],
+    "artifact_paths": [
+      "output/exp0/data/mlb.pkl",
+      "output/exp0/data/standard_scaler.pkl",
+      "output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth",
+      "output/exp0/models/fastai_xresnet1d101/models/tmp.pth"
+    ],
+    "archive_links": [
+      "https://datacloud.hhi.fraunhofer.de/s/gLkjQL94d7FXBbS"
+    ]
+  },
+  {
+    "branch": "codex/add-tests-for-apply_thresholds-function",
+    "commit": "bbdf93bfa8b34a5c2f98c275c0f081eb9fb1c885",
+    "tree_truncated": false,
+    "exp3_paths": [],
+    "artifact_paths": [
+      "output/exp0/data/mlb.pkl",
+      "output/exp0/data/standard_scaler.pkl",
+      "output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth",
+      "output/exp0/models/fastai_xresnet1d101/models/tmp.pth"
+    ],
+    "archive_links": [
+      "https://datacloud.hhi.fraunhofer.de/s/gLkjQL94d7FXBbS"
+    ]
+  },
+  {
+    "branch": "codex/find-and-fix-a-bug",
+    "commit": "b870d37966e53ee0319d83a5ee42f421dd0032ad",
+    "tree_truncated": false,
+    "exp3_paths": [],
+    "artifact_paths": [
+      "output/exp0/data/mlb.pkl",
+      "output/exp0/data/standard_scaler.pkl",
+      "output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth",
+      "output/exp0/models/fastai_xresnet1d101/models/tmp.pth"
+    ],
+    "archive_links": [
+      "https://datacloud.hhi.fraunhofer.de/s/gLkjQL94d7FXBbS"
+    ]
+  },
+  {
+    "branch": "codex/fix-spelling-in-readme.md",
+    "commit": "c30576a22a5584675be9099b37422fa43db5ee6a",
+    "tree_truncated": false,
+    "exp3_paths": [],
+    "artifact_paths": [
+      "output/exp0/data/mlb.pkl",
+      "output/exp0/data/standard_scaler.pkl",
+      "output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth",
+      "output/exp0/models/fastai_xresnet1d101/models/tmp.pth"
+    ],
+    "archive_links": [
+      "https://datacloud.hhi.fraunhofer.de/s/gLkjQL94d7FXBbS"
+    ]
+  },
+  {
+    "branch": "codex/update-docstrings-for-dataset_add_std_col-and-dataset_add_iq",
+    "commit": "8342e236a4208eabe3cf52ed1c5e294deabbd5f6",
+    "tree_truncated": false,
+    "exp3_paths": [],
+    "artifact_paths": [
+      "output/exp0/data/mlb.pkl",
+      "output/exp0/data/standard_scaler.pkl",
+      "output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth",
+      "output/exp0/models/fastai_xresnet1d101/models/tmp.pth"
+    ],
+    "archive_links": [
+      "https://datacloud.hhi.fraunhofer.de/s/gLkjQL94d7FXBbS"
+    ]
+  }
+]

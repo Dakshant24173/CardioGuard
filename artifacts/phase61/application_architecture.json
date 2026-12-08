@@ -1,0 +1,145 @@
+{
+  "backend_interface_ids": [
+    "ecg_validate",
+    "ecg_preprocess",
+    "ecg_aggregate",
+    "ecg_forward",
+    "model_load",
+    "ecg_runner",
+    "saved_evidence_adapter",
+    "evidence_validate",
+    "report_parse",
+    "report_validate",
+    "integrate",
+    "integration_source_validate",
+    "compare",
+    "comparison_source_validate",
+    "pipeline_run",
+    "pipeline_source_validate",
+    "pipeline_loading_failure",
+    "attention_assign",
+    "explain",
+    "explanation_audit",
+    "pipeline_cli",
+    "report_file_loader",
+    "canonical_hash",
+    "pipeline_serialize"
+  ],
+  "client_date": "2026-11-09",
+  "contract_type": "cardioguard.application_architecture_design",
+  "documents": [
+    "docs/phase6_1_application_architecture.md",
+    "docs/phase6_1_user_workflow.md",
+    "docs/phase6_1_backend_integration_map.md",
+    "docs/phase6_1_ui_specification.md"
+  ],
+  "fictional_demo_must_be_explicit": true,
+  "generic_ecg_upload_inference_available": false,
+  "next_phase_proposed_only": [
+    "Separate application environment and pinned dependency smoke check",
+    "Five-section Streamlit shell with explicit saved-evidence or fictional demo mode",
+    "Thin source/pairing/review adapters and tested failure/trace rendering",
+    "Session privacy/isolation and repeat-submission guards; generic ECG worker stays unavailable"
+  ],
+  "official_framework_sources": [
+    {
+      "observed": "Python 3.11-3.15 listed; package graph not tested",
+      "url": "https://docs.streamlit.io/get-started/installation/command-line"
+    },
+    {
+      "observed": "Session State tied to WebSocket; reset on reload/disconnect",
+      "url": "https://docs.streamlit.io/develop/api-reference/caching-and-state/st.session_state"
+    },
+    {
+      "observed": "Global cache can be shared across users; design avoids private-data caching",
+      "url": "https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_data"
+    },
+    {
+      "observed": "Extension filtering is best effort, not a security guarantee",
+      "url": "https://docs.streamlit.io/develop/api-reference/widgets/st.file_uploader"
+    }
+  ],
+  "phase": "6.1",
+  "planned_first_mode": "explicit_saved_evidence_review",
+  "planned_parser_schema": "1.2 explicitly selected; unchanged backend default 1.1",
+  "planned_pipeline_mode": "structured",
+  "proposed_digital_ecg_format": "Single WFDB hea/dat pair, pending safe reader, worker and provenance bridge",
+  "report_input_formats": [
+    "pasted_text",
+    "utf8_txt_with_future_browser_adapter",
+    "explicit_ReportClaims_JSON_advanced"
+  ],
+  "safety": {
+    "all_inherited_blockers_visible": true,
+    "attention_is_medical_ranking": false,
+    "automatic_clinical_comparisons": 0,
+    "clinical_verdicts_enabled": false,
+    "failed_runs_publish_final_claims": false,
+    "raw_score_is_calibrated_confidence": false,
+    "unknown_is_negative": false
+  },
+  "schema_version": "1.0",
+  "sections": [
+    {
+      "id": "home",
+      "title": "Home / Overview"
+    },
+    {
+      "id": "input",
+      "title": "ECG and Report Input"
+    },
+    {
+      "id": "processing",
+      "title": "Processing"
+    },
+    {
+      "id": "results",
+      "title": "Results Dashboard"
+    },
+    {
+      "id": "audit",
+      "title": "Limitations and Audit"
+    }
+  ],
+  "session": {
+    "cleanup": "Reset/finally and bounded stale-directory sweeper; crash cleanup not guaranteed by session callbacks",
+    "isolation": "Per-session in-memory state and unpredictable per-analysis temporary directory when required",
+    "local_first": true,
+    "persistent_uploads": false,
+    "private_data_in_global_cache": false,
+    "private_data_in_logs": false
+  },
+  "source_pairing": "Explicit caller confirmation and exact canonical hashes; never independent authentication",
+  "source_snapshots": "Retain complete original request and original payloads, not PipelineRun.request alone",
+  "stack": {
+    "application": "Thin Python adapters around existing contracts",
+    "client": "Web browser",
+    "database": false,
+    "installed_in_this_phase": false,
+    "model_boundary": "Separate pinned legacy Python process; generic upload bridge pending",
+    "node": false,
+    "public_deployment": false,
+    "react": false,
+    "rest_server": false,
+    "web_framework": "Streamlit"
+  },
+  "status": "design_only",
+  "stop_after": "6.1",
+  "ui_implemented": false,
+  "unresolved": [
+    "Generic upload-to-evidence route cannot truthfully satisfy current audited PTBXL runner/provenance contract",
+    "New application environment dependency resolution and runtime/UI tests",
+    "Safe bounded WFDB bytes/header reader and isolated execution controls",
+    "Explicit caller association adapter and immutable input snapshot",
+    "No synchronous backend live progress callback",
+    "External I/O failures may not reconstruct as validated PipelineRun sources",
+    "Session isolation/cleanup/access control not implemented",
+    "Clinical validation, calibration and authenticated pairing remain unavailable"
+  ],
+  "unsupported_report_formats": [
+    "PDF",
+    "DOCX",
+    "image",
+    "OCR"
+  ]
+}

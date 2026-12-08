@@ -1,0 +1,2 @@
+# Project overview
+CardioGuard verifies an existing AI-generated ECG interpretation claim by claim against independently derived signal evidence. It preserves supported, contradicted and uncertain outcomes. Research goals include comparing against simpler baselines on a controlled benchmark. Dataset annotations, model outputs and clinical truth are distinct. This repository currently implements Phase 1 only; no clinical validation or research effectiveness is claimed.

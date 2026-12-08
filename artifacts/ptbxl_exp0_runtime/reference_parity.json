@@ -1,0 +1,962 @@
+{
+  "status": "numerical_match",
+  "archived_prediction_parity_tested": true,
+  "historical_identity_recovered": true,
+  "reconciled_record_count": 2183,
+  "available_matched_waveform_count": 1,
+  "parity_eligible_waveform_count": 1,
+  "sample_limit": 1,
+  "records_tested": 1,
+  "records": [
+    {
+      "ecg_id": "8",
+      "archived_row_zero_based": 0,
+      "input_sha256": {
+        "00008_lr.hea": "76578466fc1fb3813652a5642380b7eafb23aa5ad88aa1acb7217eb9b1d05941",
+        "00008_lr.dat": "8fbb29fe211d4fbfd718111c459efdcb6788bb5e9598a30961d98d54c7d490e7"
+      },
+      "dataset_release": "1.0.3",
+      "input_validation": {
+        "shape": [
+          1000,
+          12
+        ],
+        "dtype": "float64",
+        "sampling_frequency": 100,
+        "lead_names": [
+          "I",
+          "II",
+          "III",
+          "AVR",
+          "AVL",
+          "AVF",
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5",
+          "V6"
+        ],
+        "units": [
+          "mV",
+          "mV",
+          "mV",
+          "mV",
+          "mV",
+          "mV",
+          "mV",
+          "mV",
+          "mV",
+          "mV",
+          "mV",
+          "mV"
+        ],
+        "samples": 1000,
+        "lead_count": 12,
+        "duration_seconds": 10.0,
+        "nan_values": 0,
+        "infinite_values": 0,
+        "missing_values": 0
+      },
+      "historical_waveform_byte_equivalence_verified": true,
+      "inference_report": "phase24_records/8.json",
+      "maximum_absolute_difference": 1.7881393432617188e-07,
+      "mean_absolute_difference": 1.0879702354989137e-08,
+      "rtol": 1e-05,
+      "atol": 1e-06,
+      "matches_within_tolerance": true,
+      "per_class": [
+        {
+          "index": 0,
+          "code": "1AVB",
+          "actual": 0.000603294640313834,
+          "reference": 0.0006032923702150583,
+          "absolute_difference": 2.270098775625229e-09,
+          "tolerance_limit": 1.0060329237021506e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 1,
+          "code": "2AVB",
+          "actual": 3.4035625873229947e-08,
+          "reference": 3.4035753770922383e-08,
+          "absolute_difference": 1.2789769243681803e-13,
+          "tolerance_limit": 1.0000003403575376e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 2,
+          "code": "3AVB",
+          "actual": 1.713264765612621e-07,
+          "reference": 1.7132794027929776e-07,
+          "absolute_difference": 1.4637180356658064e-12,
+          "tolerance_limit": 1.0000017132794028e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 3,
+          "code": "ABQRS",
+          "actual": 0.3048551678657532,
+          "reference": 0.3048553466796875,
+          "absolute_difference": 1.7881393432617188e-07,
+          "tolerance_limit": 4.048553466796875e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 4,
+          "code": "AFIB",
+          "actual": 4.262502625351772e-05,
+          "reference": 4.2625430069165304e-05,
+          "absolute_difference": 4.0381564758718014e-10,
+          "tolerance_limit": 1.0004262543006915e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 5,
+          "code": "AFLT",
+          "actual": 1.5584583934469265e-06,
+          "reference": 1.558473286422668e-06,
+          "absolute_difference": 1.48929757415317e-11,
+          "tolerance_limit": 1.0000155847328643e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 6,
+          "code": "ALMI",
+          "actual": 1.3840974133927375e-05,
+          "reference": 1.3841066902386956e-05,
+          "absolute_difference": 9.276845958083868e-11,
+          "tolerance_limit": 1.0001384106690238e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 7,
+          "code": "AMI",
+          "actual": 0.004780523478984833,
+          "reference": 0.004780536983162165,
+          "absolute_difference": 1.3504177331924438e-08,
+          "tolerance_limit": 1.0478053698316217e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 8,
+          "code": "ANEUR",
+          "actual": 7.404855568893254e-05,
+          "reference": 7.404883217532188e-05,
+          "absolute_difference": 2.764863893389702e-10,
+          "tolerance_limit": 1.0007404883217532e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 9,
+          "code": "ASMI",
+          "actual": 0.0010456388117745519,
+          "reference": 0.0010456368327140808,
+          "absolute_difference": 1.979060471057892e-09,
+          "tolerance_limit": 1.0104563683271407e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 10,
+          "code": "BIGU",
+          "actual": 8.739559416426346e-05,
+          "reference": 8.739584154682234e-05,
+          "absolute_difference": 2.473825588822365e-10,
+          "tolerance_limit": 1.0008739584154682e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 11,
+          "code": "CLBBB",
+          "actual": 2.8211528046995227e-07,
+          "reference": 2.821160762778163e-07,
+          "absolute_difference": 7.958078640513122e-13,
+          "tolerance_limit": 1.0000028211607627e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 12,
+          "code": "CRBBB",
+          "actual": 3.7553948004642734e-06,
+          "reference": 3.755409352379502e-06,
+          "absolute_difference": 1.4551915228366852e-11,
+          "tolerance_limit": 1.0000375540935237e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 13,
+          "code": "DIG",
+          "actual": 5.33259935764363e-06,
+          "reference": 5.3326148190535605e-06,
+          "absolute_difference": 1.546140993013978e-11,
+          "tolerance_limit": 1.0000533261481906e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 14,
+          "code": "EL",
+          "actual": 0.0003305816790089011,
+          "reference": 0.0003305817081127316,
+          "absolute_difference": 2.9103830456733704e-11,
+          "tolerance_limit": 1.0033058170811274e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 15,
+          "code": "HVOLT",
+          "actual": 0.0003525486681610346,
+          "reference": 0.00035254901740700006,
+          "absolute_difference": 3.4924596548080444e-10,
+          "tolerance_limit": 1.0035254901740699e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 16,
+          "code": "ILBBB",
+          "actual": 0.00017894929624162614,
+          "reference": 0.00017894961638376117,
+          "absolute_difference": 3.2014213502407074e-10,
+          "tolerance_limit": 1.0017894961638377e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 17,
+          "code": "ILMI",
+          "actual": 0.0009936988353729248,
+          "reference": 0.0009937017457559705,
+          "absolute_difference": 2.9103830456733704e-09,
+          "tolerance_limit": 1.0099370174575596e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 18,
+          "code": "IMI",
+          "actual": 0.8177076578140259,
+          "reference": 0.8177078366279602,
+          "absolute_difference": 1.7881393432617188e-07,
+          "tolerance_limit": 9.177078366279603e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 19,
+          "code": "INJAL",
+          "actual": 8.064112648753508e-07,
+          "reference": 8.06413595455524e-07,
+          "absolute_difference": 2.3305801732931286e-12,
+          "tolerance_limit": 1.0000080641359545e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 20,
+          "code": "INJAS",
+          "actual": 6.201151336426847e-06,
+          "reference": 6.201192718435777e-06,
+          "absolute_difference": 4.1382008930668235e-11,
+          "tolerance_limit": 1.0000620119271844e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 21,
+          "code": "INJIL",
+          "actual": 7.32811922254939e-10,
+          "reference": 7.32813365544871e-10,
+          "absolute_difference": 1.4432899320127035e-15,
+          "tolerance_limit": 1.0000000073281337e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 22,
+          "code": "INJIN",
+          "actual": 2.5619996790737787e-08,
+          "reference": 2.5620140675641778e-08,
+          "absolute_difference": 1.438849039914203e-13,
+          "tolerance_limit": 1.0000002562014067e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 23,
+          "code": "INJLA",
+          "actual": 8.727145228704103e-09,
+          "reference": 8.727261580077084e-09,
+          "absolute_difference": 1.163513729807164e-13,
+          "tolerance_limit": 1.0000000872726158e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 24,
+          "code": "INVT",
+          "actual": 5.49784854229074e-05,
+          "reference": 5.49785909242928e-05,
+          "absolute_difference": 1.0550138540565968e-10,
+          "tolerance_limit": 1.000549785909243e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 25,
+          "code": "IPLMI",
+          "actual": 1.9075869204243645e-05,
+          "reference": 1.9075978343607858e-05,
+          "absolute_difference": 1.0913936421275139e-10,
+          "tolerance_limit": 1.000190759783436e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 26,
+          "code": "IPMI",
+          "actual": 0.0009273624746128917,
+          "reference": 0.0009273677133023739,
+          "absolute_difference": 5.238689482212067e-09,
+          "tolerance_limit": 1.0092736771330237e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 27,
+          "code": "IRBBB",
+          "actual": 0.0021893938537687063,
+          "reference": 0.002189396182075143,
+          "absolute_difference": 2.3283064365386963e-09,
+          "tolerance_limit": 1.0218939618207513e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 28,
+          "code": "ISCAL",
+          "actual": 1.0537518392084166e-05,
+          "reference": 1.0537558409851044e-05,
+          "absolute_difference": 4.001776687800884e-11,
+          "tolerance_limit": 1.0001053755840985e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 29,
+          "code": "ISCAN",
+          "actual": 5.544855866901344e-06,
+          "reference": 5.5448767852794845e-06,
+          "absolute_difference": 2.091837814077735e-11,
+          "tolerance_limit": 1.0000554487678527e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 30,
+          "code": "ISCAS",
+          "actual": 2.326829417143017e-06,
+          "reference": 2.326849426026456e-06,
+          "absolute_difference": 2.000888343900442e-11,
+          "tolerance_limit": 1.0000232684942603e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 31,
+          "code": "ISCIL",
+          "actual": 3.4691115615714807e-06,
+          "reference": 3.469114744802937e-06,
+          "absolute_difference": 3.183231456205249e-12,
+          "tolerance_limit": 1.000034691147448e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 32,
+          "code": "ISCIN",
+          "actual": 0.00021069453214295208,
+          "reference": 0.00021069553622510284,
+          "absolute_difference": 1.0040821507573128e-09,
+          "tolerance_limit": 1.002106955362251e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 33,
+          "code": "ISCLA",
+          "actual": 4.6356479288078845e-05,
+          "reference": 4.635661389329471e-05,
+          "absolute_difference": 1.3460521586239338e-10,
+          "tolerance_limit": 1.0004635661389329e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 34,
+          "code": "ISC_",
+          "actual": 4.5479286200134084e-05,
+          "reference": 4.5479286200134084e-05,
+          "absolute_difference": 0.0,
+          "tolerance_limit": 1.0004547928620012e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 35,
+          "code": "IVCD",
+          "actual": 0.03784016892313957,
+          "reference": 0.03784016892313957,
+          "absolute_difference": 0.0,
+          "tolerance_limit": 1.3784016892313957e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 36,
+          "code": "LAFB",
+          "actual": 0.000725068966858089,
+          "reference": 0.0007250692578963935,
+          "absolute_difference": 2.9103830456733704e-10,
+          "tolerance_limit": 1.007250692578964e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 37,
+          "code": "LAO/LAE",
+          "actual": 0.004597065970301628,
+          "reference": 0.004597061313688755,
+          "absolute_difference": 4.6566128730773926e-09,
+          "tolerance_limit": 1.0459706131368876e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 38,
+          "code": "LMI",
+          "actual": 0.00013685470912605524,
+          "reference": 0.00013685523299500346,
+          "absolute_difference": 5.238689482212067e-10,
+          "tolerance_limit": 1.00136855232995e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 39,
+          "code": "LNGQT",
+          "actual": 0.0007331957458518445,
+          "reference": 0.0007331985980272293,
+          "absolute_difference": 2.852175384759903e-09,
+          "tolerance_limit": 1.0073319859802722e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 40,
+          "code": "LOWT",
+          "actual": 0.0001556451024953276,
+          "reference": 0.00015564568457193673,
+          "absolute_difference": 5.820766091346741e-10,
+          "tolerance_limit": 1.0015564568457193e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 41,
+          "code": "LPFB",
+          "actual": 6.417617441911716e-06,
+          "reference": 6.417648364731576e-06,
+          "absolute_difference": 3.092281986027956e-11,
+          "tolerance_limit": 1.0000641764836474e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 42,
+          "code": "LPR",
+          "actual": 0.0014241046737879515,
+          "reference": 0.0014240951277315617,
+          "absolute_difference": 9.546056389808655e-09,
+          "tolerance_limit": 1.0142409512773156e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 43,
+          "code": "LVH",
+          "actual": 0.0017098222160711884,
+          "reference": 0.0017098205862566829,
+          "absolute_difference": 1.6298145055770874e-09,
+          "tolerance_limit": 1.0170982058625668e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 44,
+          "code": "LVOLT",
+          "actual": 0.0024176950100809336,
+          "reference": 0.0024177031591534615,
+          "absolute_difference": 8.149072527885437e-09,
+          "tolerance_limit": 1.0241770315915347e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 45,
+          "code": "NDT",
+          "actual": 0.004253017716109753,
+          "reference": 0.004253029823303223,
+          "absolute_difference": 1.210719347000122e-08,
+          "tolerance_limit": 1.042530298233032e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 46,
+          "code": "NORM",
+          "actual": 0.7480396628379822,
+          "reference": 0.748039722442627,
+          "absolute_difference": 5.960464477539063e-08,
+          "tolerance_limit": 8.48039722442627e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 47,
+          "code": "NST_",
+          "actual": 0.0027968783397227526,
+          "reference": 0.002796890214085579,
+          "absolute_difference": 1.1874362826347351e-08,
+          "tolerance_limit": 1.0279689021408557e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 48,
+          "code": "NT_",
+          "actual": 0.0015782928094267845,
+          "reference": 0.001578296534717083,
+          "absolute_difference": 3.725290298461914e-09,
+          "tolerance_limit": 1.0157829653471709e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 49,
+          "code": "PAC",
+          "actual": 0.013277754187583923,
+          "reference": 0.013277791440486908,
+          "absolute_difference": 3.725290298461914e-08,
+          "tolerance_limit": 1.1327779144048692e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 50,
+          "code": "PACE",
+          "actual": 7.713178092672024e-06,
+          "reference": 7.713185368629638e-06,
+          "absolute_difference": 7.275957614183426e-12,
+          "tolerance_limit": 1.0000771318536863e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 51,
+          "code": "PMI",
+          "actual": 4.649893071473343e-06,
+          "reference": 4.649919446819695e-06,
+          "absolute_difference": 2.637534635141492e-11,
+          "tolerance_limit": 1.0000464991944681e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 52,
+          "code": "PRC(S)",
+          "actual": 7.83049654273782e-06,
+          "reference": 7.830571121303365e-06,
+          "absolute_difference": 7.457856554538012e-11,
+          "tolerance_limit": 1.000078305711213e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 53,
+          "code": "PSVT",
+          "actual": 2.480633725099324e-07,
+          "reference": 2.48066186259166e-07,
+          "absolute_difference": 2.8137492336099967e-12,
+          "tolerance_limit": 1.0000024806618625e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 54,
+          "code": "PVC",
+          "actual": 0.060990769416093826,
+          "reference": 0.06099078431725502,
+          "absolute_difference": 1.4901161193847656e-08,
+          "tolerance_limit": 1.6099078431725501e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 55,
+          "code": "QWAVE",
+          "actual": 0.16661767661571503,
+          "reference": 0.16661782562732697,
+          "absolute_difference": 1.4901161193847656e-07,
+          "tolerance_limit": 2.6661782562732697e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 56,
+          "code": "RAO/RAE",
+          "actual": 0.0003529229434207082,
+          "reference": 0.00035292375832796097,
+          "absolute_difference": 8.149072527885437e-10,
+          "tolerance_limit": 1.0035292375832795e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 57,
+          "code": "RVH",
+          "actual": 3.0564756343665067e-06,
+          "reference": 3.0564872304239543e-06,
+          "absolute_difference": 1.1596057447604835e-11,
+          "tolerance_limit": 1.0000305648723043e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 58,
+          "code": "SARRH",
+          "actual": 0.0340360589325428,
+          "reference": 0.03403611481189728,
+          "absolute_difference": 5.587935447692871e-08,
+          "tolerance_limit": 1.3403611481189728e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 59,
+          "code": "SBRAD",
+          "actual": 0.0005692398990504444,
+          "reference": 0.0005692409467883408,
+          "absolute_difference": 1.0477378964424133e-09,
+          "tolerance_limit": 1.0056924094678833e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 60,
+          "code": "SEHYP",
+          "actual": 0.00017556535021867603,
+          "reference": 0.00017556568491272628,
+          "absolute_difference": 3.346940502524376e-10,
+          "tolerance_limit": 1.0017556568491272e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 61,
+          "code": "SR",
+          "actual": 0.9749876856803894,
+          "reference": 0.9749876856803894,
+          "absolute_difference": 0.0,
+          "tolerance_limit": 1.0749876856803895e-05,
+          "within_tolerance": true
+        },
+        {
+          "index": 62,
+          "code": "STACH",
+          "actual": 0.0001816354924812913,
+          "reference": 0.00018163686036132276,
+          "absolute_difference": 1.367880031466484e-09,
+          "tolerance_limit": 1.0018163686036132e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 63,
+          "code": "STD_",
+          "actual": 0.002820962341502309,
+          "reference": 0.0028209651354700327,
+          "absolute_difference": 2.7939677238464355e-09,
+          "tolerance_limit": 1.0282096513547003e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 64,
+          "code": "STE_",
+          "actual": 0.00017548518371768296,
+          "reference": 0.0001754860277287662,
+          "absolute_difference": 8.440110832452774e-10,
+          "tolerance_limit": 1.0017548602772877e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 65,
+          "code": "SVARR",
+          "actual": 0.00010689602640923113,
+          "reference": 0.0001068966303137131,
+          "absolute_difference": 6.039044819772243e-10,
+          "tolerance_limit": 1.0010689663031371e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 66,
+          "code": "SVTAC",
+          "actual": 8.893453014024999e-07,
+          "reference": 8.893487688510504e-07,
+          "absolute_difference": 3.467448550509289e-12,
+          "tolerance_limit": 1.0000088934876885e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 67,
+          "code": "TAB_",
+          "actual": 0.0006359402323141694,
+          "reference": 0.0006359420367516577,
+          "absolute_difference": 1.8044374883174896e-09,
+          "tolerance_limit": 1.0063594203675166e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 68,
+          "code": "TRIGU",
+          "actual": 6.972772825974971e-05,
+          "reference": 6.972833216423169e-05,
+          "absolute_difference": 6.039044819772243e-10,
+          "tolerance_limit": 1.0006972833216423e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 69,
+          "code": "VCLVH",
+          "actual": 0.002282098401337862,
+          "reference": 0.002282098401337862,
+          "absolute_difference": 0.0,
+          "tolerance_limit": 1.0228209840133785e-06,
+          "within_tolerance": true
+        },
+        {
+          "index": 70,
+          "code": "WPW",
+          "actual": 4.141111276112497e-05,
+          "reference": 4.1411505662836134e-05,
+          "absolute_difference": 3.92901711165905e-10,
+          "tolerance_limit": 1.0004141150566282e-06,
+          "within_tolerance": true
+        }
+      ],
+      "selected_targets": {
+        "AFIB": {
+          "index": 4,
+          "code": "AFIB",
+          "actual": 4.262502625351772e-05,
+          "reference": 4.2625430069165304e-05,
+          "absolute_difference": 4.0381564758718014e-10,
+          "tolerance_limit": 1.0004262543006915e-06,
+          "within_tolerance": true
+        },
+        "SBRAD": {
+          "index": 59,
+          "code": "SBRAD",
+          "actual": 0.0005692398990504444,
+          "reference": 0.0005692409467883408,
+          "absolute_difference": 1.0477378964424133e-09,
+          "tolerance_limit": 1.0056924094678833e-06,
+          "within_tolerance": true
+        },
+        "SR": {
+          "index": 61,
+          "code": "SR",
+          "actual": 0.9749876856803894,
+          "reference": 0.9749876856803894,
+          "absolute_difference": 0.0,
+          "tolerance_limit": 1.0749876856803895e-05,
+          "within_tolerance": true
+        },
+        "STACH": {
+          "index": 62,
+          "code": "STACH",
+          "actual": 0.0001816354924812913,
+          "reference": 0.00018163686036132276,
+          "absolute_difference": 1.367880031466484e-09,
+          "tolerance_limit": 1.0018163686036132e-06,
+          "within_tolerance": true
+        }
+      }
+    }
+  ],
+  "maximum_absolute_difference": 1.7881393432617188e-07,
+  "mean_absolute_difference": 1.0879702354989137e-08,
+  "matches_within_tolerance": true,
+  "tolerance": {
+    "rtol": 1e-05,
+    "atol": 1e-06,
+    "criterion": "abs(actual-reference) <= atol + rtol*abs(reference), all 71 outputs",
+    "justification": "Predeclared float32 engineering allowance for unknown archived device/batch kernels; no tolerance tuning or clinical cutoff."
+  },
+  "sample_selection": "First at most ten identity-eligible records in historical order with a complete local 100 Hz pair and matching historical checksums; this command downloads nothing.",
+  "blocker": null,
+  "numerical_reproduction_only": true,
+  "independent_accuracy_evaluation": false,
+  "clinical_validation": false,
+  "clinical_findings_enabled": false,
+  "test_fold_waveform_evaluation": false,
+  "training_or_threshold_selection": false,
+  "reconciliation_path": "record_reconciliation.json",
+  "provenance": {
+    "official_model_commit": "903cadc903772b7800fa17f1556c6a320de45fd3",
+    "inspected_files": {
+      "inspect_artifacts.py": {
+        "size_bytes": 9272,
+        "sha256": "6a09b654e15b664bab4e023b86722d2828b549bb5a43e5b1055e8df3d76d511c",
+        "source_url": null
+      },
+      "recovery_sources/original_mlb.pkl": {
+        "size_bytes": 1414,
+        "sha256": "d7d209e072c4c09500a53f6d86b7671f73fc3a11a639153dec7bfefd3037a25b",
+        "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/output/exp0/data/mlb.pkl"
+      },
+      "recovery_sources/original_standard_scaler.pkl": {
+        "size_bytes": 540,
+        "sha256": "3c5273f9b2375fcb8605382219b9f8b823d2cbb22334dccc6d3bc870b7f9173d",
+        "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/output/exp0/data/standard_scaler.pkl"
+      },
+      "recovery_sources/original_tree.json": {
+        "size_bytes": 14506,
+        "sha256": "f65c1c65ab806a7b485e90991e6d8092066f2f7d1f48582fe37ebd7b07f7bb09",
+        "source_url": "https://api.github.com/repos/helme/ecg_ptbxl_benchmarking/git/trees/903cadc903772b7800fa17f1556c6a320de45fd3?recursive=1"
+      },
+      "output/exp0/data/mlb.pkl": {
+        "size_bytes": 1099,
+        "sha256": "0275bd503ea7132a52fcf5d8ae0fdc130580560223292f792e97b004800d8d9d",
+        "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/cdbf4e66d7e57d9b6a2657b6024716212b8d0afa/output/exp0/data/mlb.pkl"
+      },
+      "output/exp0/data/y_val.npy": {
+        "size_bytes": 1245833,
+        "sha256": "cb0549173014d81c892dcdfc41abce16d2f2a1f20158746baa8c80c5520bee55",
+        "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/cdbf4e66d7e57d9b6a2657b6024716212b8d0afa/output/exp0/data/y_val.npy"
+      },
+      "output/exp0/models/fastai_xresnet1d101/y_val_pred.npy": {
+        "size_bytes": 853977,
+        "sha256": "f8626f84dee06543d520dce605ef50f4b826db3146ba87a397081b3c1aee8a8e",
+        "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/cdbf4e66d7e57d9b6a2657b6024716212b8d0afa/output/exp0/models/fastai_xresnet1d101/y_val_pred.npy"
+      },
+      "output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth": {
+        "size_bytes": 22998039,
+        "sha256": "ca52f8c81308d9fb07ccbfca2a0f53db9007e8fb5c5de3c28b382d05d6c087cb",
+        "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/cdbf4e66d7e57d9b6a2657b6024716212b8d0afa/output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth"
+      },
+      "original_source/output/exp0/data/y_val.npy": {
+        "size_bytes": 1245835,
+        "sha256": "1287bd007cf31b05bbbb4262e5ee73552ccf1f2a80061a7cca1ec0516acbf4ff",
+        "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/output/exp0/data/y_val.npy"
+      },
+      "original_source/get_datasets.sh": {
+        "size_bytes": 966,
+        "sha256": "8126474198711c64c6336ebe5059a80379a652fd4fe2fb8b9010faa78bb4c04f",
+        "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/get_datasets.sh"
+      },
+      "original_source/code/reproduce_results.py": {
+        "size_bytes": 1508,
+        "sha256": "87a6cb8abf9998d0ac7174487f6d6bdcf421f753c2081331abc35c3a0d3d4abe",
+        "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/code/reproduce_results.py"
+      },
+      "original_source/code/experiments/scp_experiment.py": {
+        "size_bytes": 11229,
+        "sha256": "dcf4bf2a16b2721d959639dff9f3184f54c56b8493b62bdca5b6d513ba7c03f9",
+        "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/code/experiments/scp_experiment.py"
+      },
+      "original_source/code/utils/utils.py": {
+        "size_bytes": 19452,
+        "sha256": "4da70f26d52a41d55ad25c713429f4b8e58f090d7f9f8b8780219dffeb71c914",
+        "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/code/utils/utils.py"
+      },
+      "original_source/code/models/fastai_model.py": {
+        "size_bytes": 23142,
+        "sha256": "848d8ace1fd86077b3c2f8819792be62cb0d5ef289f9f0afd0cb213173ff30ae",
+        "source_url": "https://raw.githubusercontent.com/helme/ecg_ptbxl_benchmarking/903cadc903772b7800fa17f1556c6a320de45fd3/code/models/fastai_model.py"
+      }
+    },
+    "historical_metadata": {
+      "release": "1.0.1",
+      "path": "artifacts/ptbxl_exp0_runtime/phase24_metadata/ptbxl_database.csv",
+      "source_url": "https://physionet.org/files/ptb-xl/1.0.1/ptbxl_database.csv",
+      "redirected_url": "https://physionet-open.s3.amazonaws.com/ptb-xl/1.0.1/ptbxl_database.csv",
+      "size_bytes": 6602796,
+      "sha256": "cd9bf4e6445c5e022605857c4d6f90c90ff0e62df847da52efaebe94de786156",
+      "published_checksum_verified": true,
+      "retrieval_date": "2026-11-07",
+      "license": "CC-BY-4.0",
+      "response_headers": "phase24_metadata/ptbxl_1.0.1.headers.txt"
+    },
+    "current_metadata": {
+      "release": "1.0.3",
+      "path": "data/raw/ptb-xl/ptbxl_database.csv",
+      "size_bytes": 6594879,
+      "sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b"
+    },
+    "archived_arrays": {
+      "shape": [
+        2193,
+        71
+      ],
+      "label_dtype": "int64",
+      "prediction_dtype": "float32",
+      "finite": true,
+      "probabilities_in_unit_interval": true,
+      "classes": [
+        "1AVB",
+        "2AVB",
+        "3AVB",
+        "ABQRS",
+        "AFIB",
+        "AFLT",
+        "ALMI",
+        "AMI",
+        "ANEUR",
+        "ASMI",
+        "BIGU",
+        "CLBBB",
+        "CRBBB",
+        "DIG",
+        "EL",
+        "HVOLT",
+        "ILBBB",
+        "ILMI",
+        "IMI",
+        "INJAL",
+        "INJAS",
+        "INJIL",
+        "INJIN",
+        "INJLA",
+        "INVT",
+        "IPLMI",
+        "IPMI",
+        "IRBBB",
+        "ISCAL",
+        "ISCAN",
+        "ISCAS",
+        "ISCIL",
+        "ISCIN",
+        "ISCLA",
+        "ISC_",
+        "IVCD",
+        "LAFB",
+        "LAO/LAE",
+        "LMI",
+        "LNGQT",
+        "LOWT",
+        "LPFB",
+        "LPR",
+        "LVH",
+        "LVOLT",
+        "NDT",
+        "NORM",
+        "NST_",
+        "NT_",
+        "PAC",
+        "PACE",
+        "PMI",
+        "PRC(S)",
+        "PSVT",
+        "PVC",
+        "QWAVE",
+        "RAO/RAE",
+        "RVH",
+        "SARRH",
+        "SBRAD",
+        "SEHYP",
+        "SR",
+        "STACH",
+        "STD_",
+        "STE_",
+        "SVARR",
+        "SVTAC",
+        "TAB_",
+        "TRIGU",
+        "VCLVH",
+        "WPW"
+      ],
+      "serialization": "ndarray.dump pickle; not np.save",
+      "original_and_later_labels_identical": true,
+      "historical_prediction_git_blob_sha1": "15d6e302fc7acefbc0e3f6da2345de3277c8278c"
+    },
+    "historical_checksum_excerpt": {
+      "source_url": "https://physionet-open.s3.amazonaws.com/ptb-xl/1.0.1/SHA256SUMS.txt",
+      "range": "bytes 0-32767/8298464",
+      "size_bytes": 32768,
+      "sha256": "a6dc1dee7019ffdde310b67de146af4e27e552327184f9d5e514859ec14ae87f",
+      "complete_checksum_file_downloaded": false,
+      "checksums_for_retrieved_record": {
+        "records100/00000/00008_lr.dat": "8fbb29fe211d4fbfd718111c459efdcb6788bb5e9598a30961d98d54c7d490e7",
+        "records100/00000/00008_lr.hea": "76578466fc1fb3813652a5642380b7eafb23aa5ad88aa1acb7217eb9b1d05941"
+      }
+    },
+    "ordering_assumptions": [
+      "Pinned exp0 all/min_samples=0/fold9 source protocol generated the supplied arrays.",
+      "Any historical raw100.npy cache retained the same CSV-defined signal order; original cache/ID sidecar absent.",
+      "Exact full-matrix label equality corroborates this source-derived order; labels are not used to infer IDs."
+    ]
+  }
+}

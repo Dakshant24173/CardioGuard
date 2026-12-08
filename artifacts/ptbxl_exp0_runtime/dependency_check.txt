@@ -1,0 +1,9 @@
+fastai 1.0.59 requires beautifulsoup4, which is not installed.
+fastai 1.0.59 requires bottleneck, which is not installed.
+fastai 1.0.59 requires numexpr, which is not installed.
+fastai 1.0.59 requires nvidia-ml-py3, which is not installed.
+fastai 1.0.59 requires pillow, which is not installed.
+fastai 1.0.59 requires spacy, which is not installed.
+fastai 1.0.59 requires torchvision, which is not installed.
+wfdb 2.2.1 requires nose, which is not installed.
+wfdb 2.2.1 requires sklearn, which is not installed.

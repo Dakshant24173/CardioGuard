@@ -1,0 +1,259 @@
+{
+  "platform": "Windows x86_64",
+  "python": "3.7.4",
+  "scope": "Unchanged official model loading only; not the complete historical training environment",
+  "files": [
+    {
+      "filename": "PyYAML-5.1.2-cp37-cp37m-win_amd64.whl",
+      "package": "PyYAML",
+      "version": "5.1.2",
+      "url": "https://files.pythonhosted.org/packages/bc/3f/4f733cd0b1b675f34beb290d465a65e0f06b492c00b111d1b75125062de1/PyYAML-5.1.2-cp37-cp37m-win_amd64.whl",
+      "size_bytes": 215133,
+      "sha256": "7907be34ffa3c5a32b60b95f4d95ea25361c951383a894fec31be7252b2b6f34",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "certifi-2019.9.11-py2.py3-none-any.whl",
+      "package": "certifi",
+      "version": "2019.9.11",
+      "url": "https://files.pythonhosted.org/packages/18/b0/8146a4f8dd402f60744fa380bc73ca47303cccf8b9190fd16a827281eac2/certifi-2019.9.11-py2.py3-none-any.whl",
+      "size_bytes": 154423,
+      "sha256": "fd7c7c74727ddcf00e9acd26bba8da604ffec95bf1c2144e67aff7a8b50e6cef",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "chardet-3.0.4-py2.py3-none-any.whl",
+      "package": "chardet",
+      "version": "3.0.4",
+      "url": "https://files.pythonhosted.org/packages/bc/a9/01ffebfb562e4274b6487b4bb1ddec7ca55ec7510b22e4c51f14098443b8/chardet-3.0.4-py2.py3-none-any.whl",
+      "size_bytes": 133356,
+      "sha256": "fc323ffcaeaed0e0a02bf4d117757b98aed530d9ed4531e3e15460124c106691",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "cycler-0.10.0-py2.py3-none-any.whl",
+      "package": "cycler",
+      "version": "0.10.0",
+      "url": "https://files.pythonhosted.org/packages/f7/d2/e07d3ebb2bd7af696440ce7e754c59dd546ffe1bbe732c8ab68b9c834e61/cycler-0.10.0-py2.py3-none-any.whl",
+      "size_bytes": 6547,
+      "sha256": "1d8a5ae1ff6c5cf9b93e8811e581232ad8920aeec647c37316ceac982b08cb2d",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "fastai-1.0.59.tar.gz",
+      "package": "fastai",
+      "version": "1.0.59",
+      "url": "https://files.pythonhosted.org/packages/94/58/d78c39b2fcbe3358a54a4042219eaf78bc196e771dc02a6f540ee2194a2e/fastai-1.0.59.tar.gz",
+      "size_bytes": 3534761,
+      "sha256": "55a0aee8ae3acde3d95c7782f1b55fba02b8ff0b3ae5491d00e9b9df9b612c55",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "fastprogress-0.1.21-py3-none-any.whl",
+      "package": "fastprogress",
+      "version": "0.1.21",
+      "url": "https://files.pythonhosted.org/packages/83/db/794db47024a26c75635c35f0ee5431aa8b528e895ad1ed958041290f83f7/fastprogress-0.1.21-py3-none-any.whl",
+      "size_bytes": 10084,
+      "sha256": "dd295792e91130a813c418bb39166280c71a3b7ec6d34cdbbcf6b2100c20e481",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "idna-2.8-py2.py3-none-any.whl",
+      "package": "idna",
+      "version": "2.8",
+      "url": "https://files.pythonhosted.org/packages/14/2c/cd551d81dbe15200be1cf41cd03869a46fe7226e7450af7a6545bfc474c9/idna-2.8-py2.py3-none-any.whl",
+      "size_bytes": 58594,
+      "sha256": "ea8b7f6188e6fa117537c3df7da9fc686d485087abf6ac197f9c46432f7e4a3c",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "joblib-0.13.2-py2.py3-none-any.whl",
+      "package": "joblib",
+      "version": "0.13.2",
+      "url": "https://files.pythonhosted.org/packages/cd/c1/50a758e8247561e58cb87305b1e90b171b8c767b15b12a1734001f41d356/joblib-0.13.2-py2.py3-none-any.whl",
+      "size_bytes": 278880,
+      "sha256": "21e0c34a69ad7fde4f2b1f3402290e9ec46f545f15f1541c582edfe05d87b63a",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "kiwisolver-1.1.0-cp37-none-win_amd64.whl",
+      "package": "kiwisolver",
+      "version": "1.1.0",
+      "url": "https://files.pythonhosted.org/packages/c6/ea/e5474014a13ab2dcb5056608e0716c600c3d8a8bcffb10ed55ccd6a42eb0/kiwisolver-1.1.0-cp37-none-win_amd64.whl",
+      "size_bytes": 57803,
+      "sha256": "d3fcf0819dc3fea58be1fd1ca390851bdb719a549850e708ed858503ff25d995",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "matplotlib-3.1.1-cp37-cp37m-win_amd64.whl",
+      "package": "matplotlib",
+      "version": "3.1.1",
+      "url": "https://files.pythonhosted.org/packages/1a/c0/69e3f695d7384012e90be1e16570c08953baae00fd98094179ef87c7d5a2/matplotlib-3.1.1-cp37-cp37m-win_amd64.whl",
+      "size_bytes": 9073464,
+      "sha256": "4442ce720907f67a79d45de9ada47be81ce17e6c2f448b3c64765af93f6829c9",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "numpy-1.17.2-cp37-cp37m-win_amd64.whl",
+      "package": "numpy",
+      "version": "1.17.2",
+      "url": "https://files.pythonhosted.org/packages/bd/51/7df1a3858ff0465f760b482514f1292836f8be08d84aba411b48dda72fa9/numpy-1.17.2-cp37-cp37m-win_amd64.whl",
+      "size_bytes": 12766130,
+      "sha256": "5fd214f482ab53f2cea57414c5fb3e58895b17df6e6f5bca5be6a0bb6aea23bb",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "packaging-19.2-py2.py3-none-any.whl",
+      "package": "packaging",
+      "version": "19.2",
+      "url": "https://files.pythonhosted.org/packages/cf/94/9672c2d4b126e74c4496c6b3c58a8b51d6419267be9e70660ba23374c875/packaging-19.2-py2.py3-none-any.whl",
+      "size_bytes": 30807,
+      "sha256": "d9551545c6d761f3def1677baf08ab2a3ca17c56879e70fecba2fc4dde4ed108",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "pandas-0.25.2-cp37-cp37m-win_amd64.whl",
+      "package": "pandas",
+      "version": "0.25.2",
+      "url": "https://files.pythonhosted.org/packages/6b/88/672fcbab1fda7c3a2af192daf32885e065ff4046649247cebdc5cf7383a4/pandas-0.25.2-cp37-cp37m-win_amd64.whl",
+      "size_bytes": 9215167,
+      "sha256": "27c0603b15b5c6fa24885253bbe49a0c289381e7759385c59308ba4f0b166cf1",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "pip-24.0-py3-none-any.whl",
+      "package": "pip",
+      "version": "24.0",
+      "url": "https://files.pythonhosted.org/packages/8a/6a/19e9fe04fca059ccf770861c7d5721ab4c2aebc539889e97c7977528a53b/pip-24.0-py3-none-any.whl",
+      "size_bytes": 2110226,
+      "sha256": "ba0d021a166865d2265246961bec0152ff124de910c5cc39f1156ce3fa7c69dc",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "pyparsing-2.4.2-py2.py3-none-any.whl",
+      "package": "pyparsing",
+      "version": "2.4.2",
+      "url": "https://files.pythonhosted.org/packages/11/fa/0160cd525c62d7abd076a070ff02b2b94de589f1a9789774f17d7c54058e/pyparsing-2.4.2-py2.py3-none-any.whl",
+      "size_bytes": 65453,
+      "sha256": "d9338df12903bbf5d65a0e4e87c2161968b10d2e489652bb47001d82a9b028b4",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "pytest_runner-5.1-py2.py3-none-any.whl",
+      "package": "pytest-runner",
+      "version": "5.1",
+      "url": "https://files.pythonhosted.org/packages/f8/31/f291d04843523406f242e63b5b90f7b204a756169b4250ff213e10326deb/pytest_runner-5.1-py2.py3-none-any.whl",
+      "size_bytes": 6582,
+      "sha256": "d04243fbf29a3b574f18f1bcff2a07f505db5daede82f706f2e32728f77d3f4d",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "python-3.7.4-embed-amd64.zip",
+      "package": "CPython",
+      "version": "3.7.4",
+      "url": "https://www.python.org/ftp/python/3.7.4/python-3.7.4-embed-amd64.zip",
+      "size_bytes": 7504391,
+      "sha256": "fb65e5cd595ad01049f73b47bc0ee23fd03f0cbadc56cb318990cee83b37761b",
+      "publisher_digest_verified": false
+    },
+    {
+      "filename": "python_dateutil-2.8.0-py2.py3-none-any.whl",
+      "package": "python-dateutil",
+      "version": "2.8.0",
+      "url": "https://files.pythonhosted.org/packages/41/17/c62faccbfbd163c7f57f3844689e3a78bae1f403648a6afb1d0866d87fbb/python_dateutil-2.8.0-py2.py3-none-any.whl",
+      "size_bytes": 226803,
+      "sha256": "7e6584c74aeed623791615e26efd690f29817a27c73085b78e4bad02493df2fb",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "pytz-2019.3-py2.py3-none-any.whl",
+      "package": "pytz",
+      "version": "2019.3",
+      "url": "https://files.pythonhosted.org/packages/e7/f9/f0b53f88060247251bf481fa6ea62cd0d25bf1b11a87888e53ce5b7c8ad2/pytz-2019.3-py2.py3-none-any.whl",
+      "size_bytes": 509158,
+      "sha256": "1c557d7d0e871de1f5ccd5833f60fb2550652da6be2693c1e02300743d21500d",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "requests-2.22.0-py2.py3-none-any.whl",
+      "package": "requests",
+      "version": "2.22.0",
+      "url": "https://files.pythonhosted.org/packages/51/bd/23c926cd341ea6b7dd0b2a00aba99ae0f828be89d72b2190f27c11d4b7fb/requests-2.22.0-py2.py3-none-any.whl",
+      "size_bytes": 57952,
+      "sha256": "9cf5292fcd0f598c671cfc1e0d7d1a7f13bb8085e9a590f48c010551dc6c4b31",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "scikit_learn-0.21.3-cp37-cp37m-win_amd64.whl",
+      "package": "scikit-learn",
+      "version": "0.21.3",
+      "url": "https://files.pythonhosted.org/packages/d6/9e/6a42486ffa64711fb868e5d4a9167153417e7414c3d8d3e0d627cf391e1e/scikit_learn-0.21.3-cp37-cp37m-win_amd64.whl",
+      "size_bytes": 5895613,
+      "sha256": "928050b65781fea9542dfe9bfe02d8c4f5530baa8472ec60782ea77347d2c836",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "scipy-1.3.1-cp37-cp37m-win_amd64.whl",
+      "package": "scipy",
+      "version": "1.3.1",
+      "url": "https://files.pythonhosted.org/packages/50/eb/defa40367863304e1ef01c6572584c411446a5f29bdd9dc90f91509e9144/scipy-1.3.1-cp37-cp37m-win_amd64.whl",
+      "size_bytes": 30342137,
+      "sha256": "a9d606d11eb2eec7ef893eb825017fbb6eef1e1d0b98a5b7fc11446ebeb2b9b1",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "setuptools-41.4.0-py2.py3-none-any.whl",
+      "package": "setuptools",
+      "version": "41.4.0",
+      "url": "https://files.pythonhosted.org/packages/6a/9a/50fadfd53ec909e4399b67c74cc7f4e883488035cfcdb90b685758fa8b34/setuptools-41.4.0-py2.py3-none-any.whl",
+      "size_bytes": 580302,
+      "sha256": "8d01f7ee4191d9fdcd9cc5796f75199deccb25b154eba82d44d6a042cf873670",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "six-1.12.0-py2.py3-none-any.whl",
+      "package": "six",
+      "version": "1.12.0",
+      "url": "https://files.pythonhosted.org/packages/73/fb/00a976f728d0d1fecfe898238ce23f502a721c0ac0ecfedb80e0d88c64e9/six-1.12.0-py2.py3-none-any.whl",
+      "size_bytes": 10586,
+      "sha256": "3350809f0555b11f552448330d0b52d5f24c91a322ea4a15ef22629740f3761c",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "torch-1.2.0+cpu-cp37-cp37m-win_amd64.whl",
+      "package": "torch",
+      "version": "1.2.0+cpu",
+      "url": "https://download.pytorch.org/whl/cpu/torch-1.2.0%2Bcpu-cp37-cp37m-win_amd64.whl",
+      "size_bytes": 89420320,
+      "sha256": "9fe65d753d2676a00f4919b70bf91a81165869b7014a6ceb22e65c9036f71b76",
+      "publisher_digest_verified": false
+    },
+    {
+      "filename": "urllib3-1.24.2-py2.py3-none-any.whl",
+      "package": "urllib3",
+      "version": "1.24.2",
+      "url": "https://files.pythonhosted.org/packages/df/1c/59cca3abf96f991f2ec3131a4ffe72ae3d9ea1f5894abe8a9c5e3c77cfee/urllib3-1.24.2-py2.py3-none-any.whl",
+      "size_bytes": 131747,
+      "sha256": "4c291ca23bbb55c76518905869ef34bdd5f0e46af7afe6861e8375643ffee1a0",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "wfdb-2.2.1.tar.gz",
+      "package": "wfdb",
+      "version": "2.2.1",
+      "url": "https://files.pythonhosted.org/packages/b2/96/c2200539fdf4f087e14d30ed62a66544b6f441196bcb8ecc7a29ec6503b9/wfdb-2.2.1.tar.gz",
+      "size_bytes": 94924,
+      "sha256": "5225326103efde170b28884d85ee170dbc586c9fbaf0ae1a7126d66e1429677c",
+      "publisher_digest_verified": true
+    },
+    {
+      "filename": "wheel-0.33.6-py2.py3-none-any.whl",
+      "package": "wheel",
+      "version": "0.33.6",
+      "url": "https://files.pythonhosted.org/packages/00/83/b4a77d044e78ad1a45610eb88f745be2fd2c6d658f9798a15e384b7d57c9/wheel-0.33.6-py2.py3-none-any.whl",
+      "size_bytes": 21556,
+      "sha256": "f4da1763d3becf2e2cd92a14a7c920f0f00eca30fdde9ea992c836685b9faf28",
+      "publisher_digest_verified": true
+    }
+  ]
+}

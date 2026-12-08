@@ -1,0 +1,2867 @@
+{
+  "cases": [
+    {
+      "case_id": "v11_four_targets",
+      "expected": {
+        "claim_explanations": 4,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 4
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/0",
+      "mode": "integration",
+      "original_source_sha256": "25a0e75fcc2bd025ec1e0333775b18b14502259643323012ae63c9798e825f86",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/0/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/0/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/0/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/0/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "v12_four_targets",
+      "expected": {
+        "claim_explanations": 4,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 4
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/1",
+      "mode": "integration",
+      "original_source_sha256": "bf85d95a20e99b6a1db0e894a7f7186bb0148bb72e90b1b824ef689937dbae45",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/1/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/1/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/1/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/1/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "explicit_migration",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/2",
+      "mode": "integration",
+      "original_source_sha256": "99bdc0f9576bafe368a8981d14d92bfa2a930428fa2e140ffb8f67b655e58d61",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/2/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/2/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/2/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/2/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "already_migrated",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/3",
+      "mode": "integration",
+      "original_source_sha256": "d63ec3a9aa7dd901b352b1cfdf5c612b541ca17885a02d65faaaffcb09e76e84",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/3/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/3/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/3/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/3/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "positive_high_raw",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/4",
+      "mode": "integration",
+      "original_source_sha256": "4fcabbf17d00ebe9add3417e5cfa2622897d3612a36ae2fdf1e07c14d697605e",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/4/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/high_raw",
+        "integration": "artifacts/phase42/integration_results.json#/results/4/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/4/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/4/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "negative_low_raw",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/5",
+      "mode": "integration",
+      "original_source_sha256": "3d3e40df5be639947d786304192986d3bd4b0b95db13c5cc519463c657055081",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/5/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/low_raw",
+        "integration": "artifacts/phase42/integration_results.json#/results/5/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/5/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/5/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "possible",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/6",
+      "mode": "integration",
+      "original_source_sha256": "ef9dca8cd0a3e6fe17d5c426cdae3e4f663d8da2db5a7058671f68c56a63cd85",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/6/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/6/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/6/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/6/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unknown_polarity",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/7",
+      "mode": "integration",
+      "original_source_sha256": "4dccccb9c19c1f596600a1fc6896ba82a93323c3a67971e35a9299b02bb84df0",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/7/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/7/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/7/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/7/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "historical",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/8",
+      "mode": "integration",
+      "original_source_sha256": "da8f071f3cff85c57a6961270093e2cdea372df30c8e99c44b51cc7f7db7ce4b",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/8/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/8/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/8/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/8/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unspecified",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/9",
+      "mode": "integration",
+      "original_source_sha256": "89415fa85f3a8972ccac9fb95902614c9a755075ba4c4603d9470a8f9258424e",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/9/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/9/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/9/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/9/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "uncertain_time",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/10",
+      "mode": "integration",
+      "original_source_sha256": "a22060298d9376ba3d908c449de638d42ea657724fc38b283ade7749b7d155ae",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/10/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/10/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/10/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/10/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "partial_normalization",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/11",
+      "mode": "integration",
+      "original_source_sha256": "68622127c76b3c332ab2d7429cb7c9d04cf51404cc01af25e1ead68999f34e6f",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/11/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/11/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/11/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/11/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "generic_tachycardia",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/12",
+      "mode": "integration",
+      "original_source_sha256": "bac79bd043646a6a08ba3ef5d80d3b81c4cfda83ae7723ca91ac57b840b2463d",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/12/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/12/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/12/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/12/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "generic_bradycardia",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/13",
+      "mode": "integration",
+      "original_source_sha256": "f7dc51b4654b36ea4c4d4ce9d7ee59847d0c74ceedbe070d0a4ee1fa144e1529",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/13/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/13/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/13/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/13/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "irregular",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/14",
+      "mode": "integration",
+      "original_source_sha256": "55e50d4fce4c0536238ee94a449a4394884ac5e170ee55aca735d22758da0849",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/14/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/14/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/14/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/14/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "st_t",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/15",
+      "mode": "integration",
+      "original_source_sha256": "d13b60c27b3ed1bc9a8ca18729f4854803d7f0f0ac141e151dfcb8b9fa5303d6",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/15/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/15/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/15/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/15/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unknown_finding",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/16",
+      "mode": "integration",
+      "original_source_sha256": "aa4c21eab2b777472f42e0499ed2f46b49dd9f0fbae67a5d43a7a9c452638d4f",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/16/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/16/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/16/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/16/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "repeated",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/17",
+      "mode": "integration",
+      "original_source_sha256": "380bbb2b71f4241238b460bf3eb69f444166cf7e0da973aaf44bfaca68a43b3b",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/17/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/17/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/17/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/17/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "opposing_assertions",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/18",
+      "mode": "integration",
+      "original_source_sha256": "a64cd6c8bf16946aa1822ea9c68798fc0802a368fb73a3bd3a34d348fcbb68f5",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/18/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/18/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/18/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/18/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "definite_unsafe_scope",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/19",
+      "mode": "integration",
+      "original_source_sha256": "992b9098ed50f26de8bfd1b0df8148eebfac4c873c1562a80260452316d1c6e1",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/19/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/19/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/19/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/19/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "metatext",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/20",
+      "mode": "integration",
+      "original_source_sha256": "e28eea793e0b4d5478b92f688b1dee26b7215d312f8884be33500235edd8c847",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/20/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/20/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/20/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/20/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "inherited_context",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/21",
+      "mode": "integration",
+      "original_source_sha256": "ee219e219c427c178b8e2f8f325597158521dd480b8013fc1015b629dbd7794d",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/21/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/21/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/21/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/21/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "coordination",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/22",
+      "mode": "integration",
+      "original_source_sha256": "7afe9144802a9147974848441e05ad68133c8dd658a6d772b99f01f2d9833e20",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/22/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/22/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/22/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/22/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "attributes",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/23",
+      "mode": "integration",
+      "original_source_sha256": "29190262fd06758e7f77642306959e5a90c580d90572f8b57a440a24ebc97c04",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/23/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/23/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/23/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/23/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unavailable",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/24",
+      "mode": "integration",
+      "original_source_sha256": "f92add085b24a1c8cf5fd0e9648c0551f1ecbecabf91eeec54873166ab6c0108",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/24/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/unavailable",
+        "integration": "artifacts/phase42/integration_results.json#/results/24/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/24/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/24/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "invalid_input",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/25",
+      "mode": "integration",
+      "original_source_sha256": "58d1925a63a577242e0ff856e9352d881837e41fa4fd7129fb29a5b4a1fb12cb",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/25/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/invalid_input",
+        "integration": "artifacts/phase42/integration_results.json#/results/25/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/25/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/25/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unsupported_input",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/26",
+      "mode": "integration",
+      "original_source_sha256": "6208b9d74e5e8f3f8637831ed822309cdc912b5d1d047c9587a03cee167d4c89",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/26/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/unsupported_input",
+        "integration": "artifacts/phase42/integration_results.json#/results/26/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/26/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/26/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unreliable_time",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/27",
+      "mode": "integration",
+      "original_source_sha256": "3bb9bdf49998674d6402c9497cf5a2789eaf563abdc2f8f07bfe3b29ba60ccfc",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/27/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/unreliable_time",
+        "integration": "artifacts/phase42/integration_results.json#/results/27/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/27/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/27/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "source_attested_time",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/28",
+      "mode": "integration",
+      "original_source_sha256": "a43f311cbf42710574e388e40523d205d96ef724ac60643082b6f7d49c474994",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/28/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/attested_time",
+        "integration": "artifacts/phase42/integration_results.json#/results/28/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/28/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/28/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "empty_report",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "manual_review_required",
+        "run_level_explanations": 1,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/29",
+      "mode": "integration",
+      "original_source_sha256": "c9a790f47e62fe461178268f6aa404904851247837aaf4523eef2aabb3f5ec4c",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/29/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase42/integration_results.json#/results/29/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/29/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/29/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "mismatched_report",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/30",
+      "mode": "integration",
+      "original_source_sha256": "90860142fd26fb1c0e322133f5f192250610a7e5fa27367e10f790a19beb8eeb",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/30/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "unavailable:artifacts/phase42/integration_results.json#/results/30/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/30/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/30/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "mismatched_evidence",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/31",
+      "mode": "integration",
+      "original_source_sha256": "cf2ef6c411e38e449453d43a07ee64b3d7cdfab65f6a6fce2b241cc1d9d39fce",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/31/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "unavailable:artifacts/phase42/integration_results.json#/results/31/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/31/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/31/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "missing_association",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/32",
+      "mode": "integration",
+      "original_source_sha256": "24cbca4364c0289d6192e5153b5f50270c66a7170faf395ceb59b3730ea701bf",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/32/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "unavailable:artifacts/phase42/integration_results.json#/results/32/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/32/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/32/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "stale_source_hash",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/33",
+      "mode": "integration",
+      "original_source_sha256": "dbd3c1e610c7fb88b41582b8dc136d762bf337585afc900b4dd958462d50a649",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/33/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "unavailable:artifacts/phase42/integration_results.json#/results/33/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/33/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/33/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "ambiguous_association",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase42/synthetic_integration_examples.json#/cases/34",
+      "mode": "integration",
+      "original_source_sha256": "8550fa213f8bdfd2e8fe5db3a85f98c35bf25a0ef743657deaec254435b249b6",
+      "source_phase": "phase42",
+      "source_references": {
+        "association": "artifacts/phase42/synthetic_integration_examples.json#/cases/34/association",
+        "evidence": "artifacts/phase42/synthetic_integration_examples.json#/evidence_fixtures/available",
+        "integration": "unavailable:artifacts/phase42/integration_results.json#/results/34/integration",
+        "migration": "artifacts/phase42/synthetic_integration_examples.json#/cases/34/migrate_v11",
+        "report": "artifacts/phase42/synthetic_integration_examples.json#/cases/34/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "v11_four_targets",
+      "expected": {
+        "claim_explanations": 4,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 4
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/0",
+      "mode": "comparison",
+      "original_source_sha256": "2f33e956b0b98f7b19a4094b052fc249a7ef184d47b803cff510cb007f58d7e1",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/0/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/0/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/0/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "v12_four_targets",
+      "expected": {
+        "claim_explanations": 4,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 4
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/1",
+      "mode": "comparison",
+      "original_source_sha256": "4805468475849c053b8dfb63ddc693bc3f318126b604f21e2b559f6f50bdadb9",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/1/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/1/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/1/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "explicit_migration",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/2",
+      "mode": "comparison",
+      "original_source_sha256": "bd1a55e90449db955d478b56e9ae601cc8829844900c80e51f9bb5452e7734dc",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/2/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/2/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/2/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "already_migrated",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/3",
+      "mode": "comparison",
+      "original_source_sha256": "76fc7af5235915062d154cd9266bf7b6b6bec5d8aab7028672155bc1f6f12042",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/3/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/3/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/3/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "positive_high_raw",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/4",
+      "mode": "comparison",
+      "original_source_sha256": "2abbb33c7099cc7624e499ce99e8c31626f5ee949c2945d2edf0250a611cf787",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/4/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/high_raw",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/4/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/4/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "negative_low_raw",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/5",
+      "mode": "comparison",
+      "original_source_sha256": "7899d0cd2035e2e6c50e9c7b8c3e0fc432ca6a6ec82306607b9ec755f40a8e5b",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/5/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/low_raw",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/5/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/5/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "possible",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/6",
+      "mode": "comparison",
+      "original_source_sha256": "ed87bfe1e681ea4202bd034f9ebf018999dffef6fd31a0d7857a761cc843e006",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/6/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/6/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/6/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unknown_polarity",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/7",
+      "mode": "comparison",
+      "original_source_sha256": "682004550cf15958455bf46ba4aec5c777deb782f680df044c31ce14beae81c6",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/7/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/7/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/7/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "historical",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/8",
+      "mode": "comparison",
+      "original_source_sha256": "b539aeb0577c68b8f00b033fc1ed5b84dcb08a1aa59c36f0c7f91f3ed7be6e98",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/8/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/8/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/8/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unspecified",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/9",
+      "mode": "comparison",
+      "original_source_sha256": "77615b401045109524d25891a461b44b48719b67ef8d40cca85b8f8e09bf5671",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/9/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/9/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/9/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "uncertain_time",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/10",
+      "mode": "comparison",
+      "original_source_sha256": "4076782e2ba0173b3ac833bd748009e40f5646fb6cf579c7cf263c7ef79a4850",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/10/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/10/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/10/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "partial_normalization",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/11",
+      "mode": "comparison",
+      "original_source_sha256": "f68c007ea2d0358abe94b701ca4c8d9da9348ca8bc57841ca227685adaa42507",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/11/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/11/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/11/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "generic_tachycardia",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/12",
+      "mode": "comparison",
+      "original_source_sha256": "0ecd0fa8e1eeece5bb806850855bbf1cbaff657ce633d1fdfbfbf65b550918f2",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/12/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/12/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/12/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "generic_bradycardia",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/13",
+      "mode": "comparison",
+      "original_source_sha256": "c11ca19cf7ee86934f5fc12c01690bda3267ad6b50a794ef6dec46866bd6f2e1",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/13/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/13/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/13/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "irregular",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/14",
+      "mode": "comparison",
+      "original_source_sha256": "fd3526c182455cdc2c295fd7cdb444186d08b0b7a828be2e829b6679370e41ee",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/14/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/14/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/14/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "st_t",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/15",
+      "mode": "comparison",
+      "original_source_sha256": "75635f3069bc64280bf722cd7ba3a90c3dd9878b0fc066ad6ca1c2e5591b122f",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/15/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/15/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/15/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unknown_finding",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/16",
+      "mode": "comparison",
+      "original_source_sha256": "f4034591257946c70ded7cdd31e918c251193a4f8fc782ad4135d18fdc0f19bc",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/16/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/16/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/16/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "repeated",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/17",
+      "mode": "comparison",
+      "original_source_sha256": "7f87c6abb728b60cd29555a27f995d24877713b3327d8302e129efd4aabb6591",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/17/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/17/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/17/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "opposing_assertions",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/18",
+      "mode": "comparison",
+      "original_source_sha256": "0470fccaed63e74a7e4f57ce5fcbc3cf97500aa2a8aacc73e8f86ec24d6888f5",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/18/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/18/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/18/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "definite_unsafe_scope",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/19",
+      "mode": "comparison",
+      "original_source_sha256": "ff74e9a74deb383fa932b5a1c7f5f0e7c3df7d813013f004847e6fc1a559f89f",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/19/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/19/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/19/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "metatext",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/20",
+      "mode": "comparison",
+      "original_source_sha256": "d6cce25805adf6787e5418ef3d22b1e9eb1e9dd0c66eb9c880f7fee98aa34606",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/20/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/20/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/20/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "inherited_context",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/21",
+      "mode": "comparison",
+      "original_source_sha256": "498a65b7b07b0a56e111586a682888a1ad96f20f890b98f6750818a303c5f967",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/21/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/21/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/21/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "coordination",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/22",
+      "mode": "comparison",
+      "original_source_sha256": "6db9b4a06fd8225ac911040a440e0ad64b0f9c63158c7387f3412f0b4509fe80",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/22/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/22/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/22/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "attributes",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/23",
+      "mode": "comparison",
+      "original_source_sha256": "162cc01f8f0564b93af717160af75d562ecd935bd8800e55112497e6025d53af",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/23/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/23/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/23/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unavailable",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/24",
+      "mode": "comparison",
+      "original_source_sha256": "6c10861658ec86edb40bad1e59630525859c086bd0f487a8170efe2a8a17c5d0",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/24/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/unavailable",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/24/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/24/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "invalid_input",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/25",
+      "mode": "comparison",
+      "original_source_sha256": "9f0b3a58b7c666146671865520c11d8a91aec6160dfa917035f89a4476fcc748",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/25/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/invalid_input",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/25/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/25/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unsupported_input",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/26",
+      "mode": "comparison",
+      "original_source_sha256": "5d799362c79a8b4890ee70de2e5f4d2c66c536298856d910c66aca6a2a605990",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/26/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/unsupported_input",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/26/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/26/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unreliable_time",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/27",
+      "mode": "comparison",
+      "original_source_sha256": "d392729056ca73c96db49691095adccc3c3188f7ae800450d450360cd6c0b0e7",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/27/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/unreliable_time",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/27/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/27/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "source_attested_time",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/28",
+      "mode": "comparison",
+      "original_source_sha256": "de3e845b3f92e95f9b7077e061decf79907227bd76af91770f88113c244a1599",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/28/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/attested_time",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/28/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/28/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "empty_report",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "manual_review_required",
+        "run_level_explanations": 1,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/29",
+      "mode": "comparison",
+      "original_source_sha256": "08640416f36eebdbb9ce529b56c0a8671bd81a2bf9b9154bce8ff256b1d54041",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/29/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/29/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/29/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "mismatched_report",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/30",
+      "mode": "comparison",
+      "original_source_sha256": "f5193d492dbe0c96fe2dd63c47aacc5b14bb18c6b336cb4523d5ac93a62b1a42",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "unavailable:artifacts/phase43/comparison_results.json#/results/30/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/30/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/30/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "mismatched_evidence",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/31",
+      "mode": "comparison",
+      "original_source_sha256": "2fdcde5b4ef8465cabd6015708455274b12e0f4211dbdb3426f48841a7392ab2",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "unavailable:artifacts/phase43/comparison_results.json#/results/31/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/31/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/31/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "missing_association",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/32",
+      "mode": "comparison",
+      "original_source_sha256": "2f9a7bfaa7d3b1096ff04e1f9e50fa36b970d9823f4c0eb5aa2c998c1f8258ee",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "unavailable:artifacts/phase43/comparison_results.json#/results/32/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/32/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/32/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "stale_source_hash",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/33",
+      "mode": "comparison",
+      "original_source_sha256": "553e23c80bf9f0a945a24b55a07a2bda94a4fd161e70d3ec90f0aeaf2cd52557",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "unavailable:artifacts/phase43/comparison_results.json#/results/33/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/33/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/33/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "ambiguous_association",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/34",
+      "mode": "comparison",
+      "original_source_sha256": "fe7199d1b4f1e928fe5e4842abac9545602c2bee899243aee4c49e3365cc2247",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "unavailable:artifacts/phase43/comparison_results.json#/results/34/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/available",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/34/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/34/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "afib_positive_082",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/35",
+      "mode": "comparison",
+      "original_source_sha256": "4c0d29c4d5899f12f82a9ca60384209feb2ada39828368c8ab0cd8146de7104a",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/35/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/afib_082",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/35/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/35/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "afib_negative_082",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/36",
+      "mode": "comparison",
+      "original_source_sha256": "729ceea07c37c2d7b541f84c281688822c38bfefba25eef860ad42a0af875adc",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "artifacts/phase43/comparison_results.json#/results/36/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/afib_082",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/36/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/36/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "incorrect_mapping",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/37",
+      "mode": "comparison",
+      "original_source_sha256": "466df7a57f343cb87457dc9e7b5348c93f1e0ad73106abe15653a27f8844dd52",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "unavailable:artifacts/phase43/comparison_results.json#/results/37/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/afib_082",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/37/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/37/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "inverted_negative_score",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/38",
+      "mode": "comparison",
+      "original_source_sha256": "e1e157584bf4913bb60c5ead0d8e599814ee396f70c3c80ac36c348fd6672795",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "unavailable:artifacts/phase43/comparison_results.json#/results/38/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/afib_082",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/38/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/38/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "missing_available_target_score",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/39",
+      "mode": "comparison",
+      "original_source_sha256": "513a7ca0b92a250482b02320098a422a16bff0fb2ac177e0e3562bdbd1f7655d",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "unavailable:artifacts/phase43/comparison_results.json#/results/39/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/invalid_missing_score",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/39/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/39/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "tampered_source_polarity",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/40",
+      "mode": "comparison",
+      "original_source_sha256": "cd4e71dc4134e4215c9d0e53e47af99d996a7e57859e056771be7b02a2db139f",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "unavailable:artifacts/phase43/comparison_results.json#/results/40/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/afib_082",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/40/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/40/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "removed_mandatory_blocker",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/41",
+      "mode": "comparison",
+      "original_source_sha256": "9380a5456822827d0d3d81e35695ab0f6ea9b738548e611435847f0c7a9f1792",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "unavailable:artifacts/phase43/comparison_results.json#/results/41/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/afib_082",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/41/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/41/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "inconsistent_record_id",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/42",
+      "mode": "comparison",
+      "original_source_sha256": "6cbe5a6b37c0cc57b67aa5e2f15d1e7d84f8e7a17d637f12b455a57123469f37",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "unavailable:artifacts/phase43/comparison_results.json#/results/42/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/afib_082",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/42/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/42/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unsupported_integration_version",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "source_rejected",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase43/synthetic_comparison_examples.json#/cases/43",
+      "mode": "comparison",
+      "original_source_sha256": "bec741e74ce1d1fdd91ad94ec7110ee4ad8671ebb88c011179f62707a27b59dc",
+      "source_phase": "phase43",
+      "source_references": {
+        "comparison": "unavailable:artifacts/phase43/comparison_results.json#/results/43/comparison",
+        "evidence": "artifacts/phase43/synthetic_comparison_examples.json#/evidence_fixtures/afib_082",
+        "integration": "artifacts/phase43/synthetic_comparison_examples.json#/cases/43/integration_payload",
+        "report": "artifacts/phase43/synthetic_comparison_examples.json#/cases/43/report_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "v11_four_targets",
+      "expected": {
+        "claim_explanations": 4,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 4
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/0",
+      "mode": "pipeline",
+      "original_source_sha256": "4ed30a22357454451eeb44cc556d856aecdf74575fc66721af544e2c8152f9f5",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/0/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/0/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "v12_four_targets",
+      "expected": {
+        "claim_explanations": 4,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 4
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/1",
+      "mode": "pipeline",
+      "original_source_sha256": "3bb977155e28a3ceca404968e673d38569b25e5a8a222e2a1fb0750062ed3ce5",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/1/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/1/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "explicit_migration",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/2",
+      "mode": "pipeline",
+      "original_source_sha256": "54348db8a6f835e717e5f6ce740a98d70244393484b359a60b3623d67c21cf61",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/2/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/2/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "already_migrated",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/3",
+      "mode": "pipeline",
+      "original_source_sha256": "1ffe2f4282c5984c6960ef41eda32f827f78405020536cd971d76bcf33ae603b",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/3/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/3/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "positive_high_raw",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/4",
+      "mode": "pipeline",
+      "original_source_sha256": "fcf5c0f11c21f0130c386b81c7809b25aec9ee4d5b9807b8f318e858497bc6c5",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/4/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/4/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/high_raw"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "negative_low_raw",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/5",
+      "mode": "pipeline",
+      "original_source_sha256": "c0a9e3edb39a36b80a52ee4fb0852810e9b381ded80437552d997e2062e9540b",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/5/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/5/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/low_raw"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "possible",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/6",
+      "mode": "pipeline",
+      "original_source_sha256": "e38e4b68f663fb9b8cc525288e332613b5f9a677eb2a150e734dbf44e0db8840",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/6/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/6/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unknown_polarity",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/7",
+      "mode": "pipeline",
+      "original_source_sha256": "ee4e889a14c2090fe60c182a3fee5573a66dee2d479071920829b5845b7ca3ff",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/7/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/7/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "historical",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/8",
+      "mode": "pipeline",
+      "original_source_sha256": "fa85682a85567e0a48deb7844c1442b9e329a776023caf1f6307c421a70803b2",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/8/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/8/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unspecified",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/9",
+      "mode": "pipeline",
+      "original_source_sha256": "49c38fce497dad54220cf59ead60e0f123def89fcf6882088a82d00fcbcb6db4",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/9/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/9/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "uncertain_time",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/10",
+      "mode": "pipeline",
+      "original_source_sha256": "dfac501b3b5872c5cfb52eb0a9dc1f50abaf78e3edca941221d5505dbb1d5ac8",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/10/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/10/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "partial_normalization",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/11",
+      "mode": "pipeline",
+      "original_source_sha256": "7152090bfc54055898d23b67e986df239bfc4e2bc549ba5c2c7c86109f376e6d",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/11/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/11/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "generic_tachycardia",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/12",
+      "mode": "pipeline",
+      "original_source_sha256": "874894ee9f0fd52ea70fedf85c4e056cadedaa06d7126358d119eb67bb215cce",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/12/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/12/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "generic_bradycardia",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/13",
+      "mode": "pipeline",
+      "original_source_sha256": "b8816435ff9964502b6f8f8ec6592d3faf1bb2fdf9d4abc4b3b845f33205df27",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/13/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/13/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "irregular",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/14",
+      "mode": "pipeline",
+      "original_source_sha256": "c11ed6bb0d5db871ce58d3ff1dcda99927bc25c59bbddfb81d88c8d53673499d",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/14/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/14/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "st_t",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/15",
+      "mode": "pipeline",
+      "original_source_sha256": "5fbe25945ef06fb63366f45409a4c14cc2a7ce9370fe8c507ab2aad3c310d0fd",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/15/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/15/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unknown_finding",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/16",
+      "mode": "pipeline",
+      "original_source_sha256": "ac2970ce6bd38cb722b35563685918ab8045b5ae08456cec4e90029c84a416f8",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/16/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/16/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "repeated",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/17",
+      "mode": "pipeline",
+      "original_source_sha256": "5b32d889106982647dde61650ae54ed0b6be24dc214c83268270835046e57e8e",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/17/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/17/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "opposing_assertions",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/18",
+      "mode": "pipeline",
+      "original_source_sha256": "fc1b36e2922e7ff7ed23de93d0e7ade508269426e6d9163b8e5d57e50e36ad85",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/18/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/18/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "definite_unsafe_scope",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/19",
+      "mode": "pipeline",
+      "original_source_sha256": "5ac69c27904f58661e8296b2dfcb7c6ea38b2f64027c9f2bc724d30294c3db00",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/19/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/19/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "metatext",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/20",
+      "mode": "pipeline",
+      "original_source_sha256": "ca6e2cd02dc268cbfe8f680b80cc9d3b4dada96f3409b4ab43687374a5c517ef",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/20/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/20/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "inherited_context",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/21",
+      "mode": "pipeline",
+      "original_source_sha256": "a2ddd17dfe390e8945ce2a62c56a88608856f7f14d44dd66a976c701ea50e657",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/21/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/21/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "coordination",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/22",
+      "mode": "pipeline",
+      "original_source_sha256": "a606507bdb4b3486f0d85e7c5fba65199655d0d9412356d1f565f0a59e2b1eb0",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/22/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/22/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "attributes",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/23",
+      "mode": "pipeline",
+      "original_source_sha256": "320f9b492390704c7bd3e7d86deb04dc5fbf77ab58a2ccabc829a6bd1bbd4ecb",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/23/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/23/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unavailable",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/24",
+      "mode": "pipeline",
+      "original_source_sha256": "a7dbb69458d597175a2b52add537f90b92baaeabffee9bdb00c5a12eaf730bda",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/24/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/24/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/unavailable"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "invalid_input",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/25",
+      "mode": "pipeline",
+      "original_source_sha256": "b3c1bd1ea214da52cdbbeb51400249f1abf8e7e24d38f270185d04f2554fc052",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/25/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/25/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/invalid_input"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unsupported_input",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/26",
+      "mode": "pipeline",
+      "original_source_sha256": "0658980f89c0f0fa80502b3b475d2e04ff5edfa543199b3320b15d0a4b501388",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/26/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/26/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/unsupported_input"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unreliable_time",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/27",
+      "mode": "pipeline",
+      "original_source_sha256": "a92bab3034fd2ce78f1389f8f9483aa95d4c881b61941e6333da14a10cb70fa8",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/27/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/27/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/unreliable_time"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "source_attested_time",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/28",
+      "mode": "pipeline",
+      "original_source_sha256": "847598d38d6beabdc5c2243b8c320faf4f29d8294bfe4e96a40b99f6127a6df3",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/28/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/28/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/attested_time"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "empty_report",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "manual_review_required",
+        "run_level_explanations": 1,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/29",
+      "mode": "pipeline",
+      "original_source_sha256": "0b150fd9528679c227afa2061ef4ff6bd601ff422e7daafc3420fa90e4df171e",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/29/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/29/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "mismatched_report",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/30",
+      "mode": "pipeline",
+      "original_source_sha256": "ea5c03ff945003ee3b61f0237f2420fbfefe1e2c6510890c6acbc07f43bb0b98",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/30/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/30/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "mismatched_evidence",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/31",
+      "mode": "pipeline",
+      "original_source_sha256": "cb82837e17d560dec14e72192f888f7960418454f169a47e7767cd948f20f5e1",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/31/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/31/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "missing_association",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/32",
+      "mode": "pipeline",
+      "original_source_sha256": "1534aa2918e3b3a43b6203fbd072e6300837358c0adfd0f74ce790ea1737b009",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/32/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/32/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "stale_source_hash",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/33",
+      "mode": "pipeline",
+      "original_source_sha256": "1906698866b94e453536d0bb6db63b777f5ecbc6da0c2a18f24e3db717cfee07",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/33/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/33/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "ambiguous_association",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/34",
+      "mode": "pipeline",
+      "original_source_sha256": "36afb698d386a6990cb1ead110247ca5bb98c4434cc09007b3c47365121887e0",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/34/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/34/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "afib_positive_082",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/35",
+      "mode": "pipeline",
+      "original_source_sha256": "4829fc1f7ab1ce1a4b35907aaf3d37bf6786fb5379bfed3f357b4a851b4542d6",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/35/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/35/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/afib_082"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "afib_negative_082",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/36",
+      "mode": "pipeline",
+      "original_source_sha256": "4a55887b25bfa66922f0084184aefd21c21d9f20a91a7893bdaa166510f6c9a6",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/36/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/36/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/afib_082"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "raw_v11_default",
+      "expected": {
+        "claim_explanations": 4,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 4
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/37",
+      "mode": "pipeline",
+      "original_source_sha256": "f50c39176c8c6d6753f50e0d0b66e725bfe1ff546b218e80c5edd8331ec392e7",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/37/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/37/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "raw_v12",
+      "expected": {
+        "claim_explanations": 1,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/38",
+      "mode": "pipeline",
+      "original_source_sha256": "5cf843af541e1baa0105afca996fb142e79f148f0bf49d0375d962b1a11aaefd",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/38/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/38/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/afib_082"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "raw_crlf_unicode",
+      "expected": {
+        "claim_explanations": 2,
+        "primary": "manual_review_required",
+        "run_level_explanations": 0,
+        "source_state": "validated",
+        "total_explanations": 2
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/39",
+      "mode": "pipeline",
+      "original_source_sha256": "bb43e779c932a0d3c4eca12e37b2b4971c31228796a6986192d12644336f0f68",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/39/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/39/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "raw_empty",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "manual_review_required",
+        "run_level_explanations": 1,
+        "source_state": "validated",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/40",
+      "mode": "pipeline",
+      "original_source_sha256": "aeceb9737f0a2c09b8d9c65a900cb7542620916db2c84aec1a2916b5f35e9c99",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/40/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/40/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "invalid_report",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/41",
+      "mode": "pipeline",
+      "original_source_sha256": "ed2fdf65294c40c178c0693ab7f5033a834ef677fbd23b89014c3d2bcb6ed35b",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/41/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/41/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unsupported_report_version",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/42",
+      "mode": "pipeline",
+      "original_source_sha256": "29872c3e9c94b769629ffa99e90549fc7dc2023a9e12052fa37e73e8736c01dc",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/42/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/42/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "invalid_evidence",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/43",
+      "mode": "pipeline",
+      "original_source_sha256": "d4c8b0aff6ead2443d61d6a054787df7492f5417e50555b403a9c0dbc925cfb2",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/43/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/43/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/invalid_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "both_invalid",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/44",
+      "mode": "pipeline",
+      "original_source_sha256": "3ca03d4e0fabe3fc41b1773b5db05cdae00124532e06d06d0e48bae688bc3e1e",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/44/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/44/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/invalid_payload"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "missing_available_target_score",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/45",
+      "mode": "pipeline",
+      "original_source_sha256": "a7f1fc565b8e86088ee87c43fdfa2853d10671d5beb69367591aac804b27b580",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/45/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/45/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/invalid_available_target_score"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "missing_report",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/46",
+      "mode": "pipeline",
+      "original_source_sha256": "d0c501bbabf4c05fff93a6272415612660069081ea6787df3920e5c08335c65c",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/46/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/46/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "missing_evidence",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/47",
+      "mode": "pipeline",
+      "original_source_sha256": "ca70b10b1eea64f2056b936a1bc160694141b80729fd9f79d33f6ad9b72f342a",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/47/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/47/options + unavailable:input-evidence"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "raw_missing_text",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/48",
+      "mode": "pipeline",
+      "original_source_sha256": "7803c7f292538adb8efdadc8311be5eab252facb9045932f73b983c0c46ce36a",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/48/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/48/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "raw_malformed_text",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/49",
+      "mode": "pipeline",
+      "original_source_sha256": "ac3945ba4ffe3eb723d7d8000775a15b9ec5e3ccf3925437ec235f290d991fac",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/49/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/49/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "raw_without_id",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/50",
+      "mode": "pipeline",
+      "original_source_sha256": "2863f0f62fb1a30950e8f6c70f44021e2d9dbad81eaf9a7ae78cc49283c04cda",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/50/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/50/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "raw_unsupported_schema",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/51",
+      "mode": "pipeline",
+      "original_source_sha256": "aa2440caa69759af1e9c5ff9d952e940784263fc14646bed4d6c4229735425e1",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/51/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/51/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "ambiguous_report_modes",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/52",
+      "mode": "pipeline",
+      "original_source_sha256": "255337b0c0b63990ed5ce43b711caa31b0feb66923d76d7d7ec1d0d7d19bc1d4",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/52/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/52/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "saved_inference_is_not_evidence",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/53",
+      "mode": "pipeline",
+      "original_source_sha256": "534d5d18b2bee9aaae5517bda52edd0940363199829f771f665dc5019ddc0a1d",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/53/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/53/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/unsupported_saved_format"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "tampered_integration",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/54",
+      "mode": "pipeline",
+      "original_source_sha256": "4628e480cb0d1d1d825c3750a6781d71eca1415022a4ac812523da17ff615847",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/54/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/54/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "tampered_comparison",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/55",
+      "mode": "pipeline",
+      "original_source_sha256": "0637509ab27d0be0aebb6c4c14d295432ffa6b75b3c75fa22585844b42015d1f",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/55/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/55/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "malicious_rehashed_comparison",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/56",
+      "mode": "pipeline",
+      "original_source_sha256": "4558e7eaee62b9c5964fb146bcbfd4c0aa7dff283014fa012c7ce35cb9bbc555",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/56/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/56/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "missing_mandatory_blocker",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/57",
+      "mode": "pipeline",
+      "original_source_sha256": "d26019ba6bd6a58e9592976f9ddff913de5fa3d6de8cc66958572972e87763f5",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/57/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/57/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "accidental_clinical_verdict",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/58",
+      "mode": "pipeline",
+      "original_source_sha256": "3220dfa5a2c56ae8ecb3791b7cdee3cbdf8ee8af21d77d322490adf6a813a666",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/58/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/58/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    },
+    {
+      "case_id": "unexpected_execution_error",
+      "expected": {
+        "claim_explanations": 0,
+        "primary": "blocked",
+        "run_level_explanations": 1,
+        "source_state": "pipeline_failed",
+        "total_explanations": 1
+      },
+      "fixture_reference": "artifacts/phase44/synthetic_pipeline_examples.json#/cases/59",
+      "mode": "pipeline",
+      "original_source_sha256": "74fd36b6c11f062657cbdf05b4d9c542bb67213a3eb087b19f0c1e6f4c61923b",
+      "source_phase": "phase44",
+      "source_references": {
+        "pipeline": "artifacts/phase44/pipeline_results.json#/results/59/pipeline",
+        "request": "synthetic-projection:artifacts/phase44/synthetic_pipeline_examples.json#/cases/59/options + artifacts/phase44/synthetic_pipeline_examples.json#/evidence_fixtures/available"
+      },
+      "synthetic_only": true
+    }
+  ],
+  "clinical_performance_calculated": false,
+  "epoch_meaning": "Before-change preservation capture, fixed for deterministic replay; not a new runtime clock",
+  "evaluation_code_sha256": {
+    "scripts/evaluate_review_explanations.py": "6d1310a589a695d78b409cafaf8c0e36df41bf7ae9d5eb089e16f13076c6bf7f",
+    "src/cardioguard/review_attention.py": "c0f62f403c2a4067e63bae2650525369f8e79f7ac0eb2b643751c436e4c80f04",
+    "src/cardioguard/review_explanations.py": "376db7ef6bc324625c9e643976ad79c4cc6bf8adb5595f9e101894c9e15f54a0"
+  },
+  "evaluation_epoch_utc": "2026-11-08T21:24:20.200119+00:00",
+  "evaluation_version": "phase54-source-explanations-1.0",
+  "independent_human_annotation_claimed": false,
+  "overlap_disclosure": "Phase 4.3 derives 35 Phase 4.2 cases; Phase 4.4 reuses/extends them. Separate groups are not independent samples.",
+  "phase": "5.4",
+  "source_artifact_sha256": {
+    "artifacts/phase42/integration_results.json": "178d1c2b43ed69ceadd9ffd743cbc55d8a59188b3cd4a605d02a725bed879e36",
+    "artifacts/phase42/synthetic_integration_examples.json": "46eba7a0395dcbaa53fc7352ef8f073186626b30365100bbd744d9b0132630b0",
+    "artifacts/phase43/comparison_results.json": "676d8e5d19b5c3db2468338de1d7d7a050c0aab4bbcc93021360bf96857bcf1e",
+    "artifacts/phase43/synthetic_comparison_examples.json": "e50cc4c88a1a21beebea71a61b411d49205c07a2621d550590473f8daaced4c8",
+    "artifacts/phase44/pipeline_results.json": "66f2f1346ec8a0eacc8be689c4d5874d1f48339b1374a4909e485bbf03411bb0",
+    "artifacts/phase44/synthetic_pipeline_examples.json": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79",
+    "artifacts/phase52/engineering_metrics.json": "57d4473270e0487832fba094f0513b4e08365ad6604109c1cd78d6da5dde7f36",
+    "artifacts/phase52/error_analysis.json": "54025eda28acb24afc077a988c7b13b1781295aae922af9d3316aa17911bcae3",
+    "artifacts/phase53/annotation_readiness.json": "6e46942b2b00a6d3efe44e7513787af9570e5c7aafcafd43abcc4c547c8204d3"
+  },
+  "source_phase_counts": {
+    "phase42": 35,
+    "phase43": 44,
+    "phase44": 60
+  },
+  "synthetic_engineering_only": true
+}

@@ -1,0 +1,29 @@
+{
+  "adjudication_references": [],
+  "annotation_id": null,
+  "annotation_version": 1,
+  "annotator_id": null,
+  "blinding": {
+    "parser_predictions_seen": null,
+    "peer_labels_seen": null,
+    "working_independently": null
+  },
+  "comments": null,
+  "contract_type": "cardioguard.independent_annotation",
+  "created_at": null,
+  "decisions": [],
+  "findings": [],
+  "human_authorship_attested": false,
+  "protocol_sha256": "55a3059c89813171614fe4032c13e31c068f2fec2381e817f7bcedce3aaf3059",
+  "protocol_version": "phase53-independent-annotation-1.0",
+  "record_origin": "unassigned",
+  "report_disposition": "unreviewed",
+  "report_id": null,
+  "role": "annotator_a",
+  "schema_version": "1.0",
+  "source_sha256": null,
+  "study_id": null,
+  "study_manifest_sha256": null,
+  "submission_status": "draft",
+  "submitted_at": null
+}

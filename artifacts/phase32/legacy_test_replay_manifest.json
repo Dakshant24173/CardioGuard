@@ -1,0 +1,15 @@
+{
+  "purpose": "Replay established legacy model tests without loading/running weights in the NLP-only phase.",
+  "files": {
+    "artifacts/ptbxl_exp0_runtime/loading_result.json": "fb32dc3e01187e9dc5eb994d753b080b362b58aa40fbc5d098053f311c69331f",
+    "artifacts/ptbxl_exp0_runtime/single_record_inference.json": "01506ea4bdb0a8e2f73d4145b751d6c6d4f9d07d0c462d1d655eeabbf31ada6b",
+    "scripts/verify_exp0_loading.py": "0e8678d241f97eb942446ed500297a08a25ee67978a19c24156c4d29da41baad",
+    "scripts/run_single_record_inference.py": "6628a10256fed9cfa0cf7cc962f8743404b143400b5353fecc1eefa1449884af",
+    "src/cardioguard/preprocessing.py": "d78819be0213cea490396071331e0fd495d9ae10da6e2a11ae86e6fd0dc11cdc",
+    "src/cardioguard/ecg_inference.py": "d78c4ada084235969c367ad225f2fc16e36c09d5b64169481265f2137190c54b"
+  },
+  "reports": {
+    "loading": "artifacts/ptbxl_exp0_runtime/loading_result.json",
+    "ecg1": "artifacts/ptbxl_exp0_runtime/single_record_inference.json"
+  }
+}

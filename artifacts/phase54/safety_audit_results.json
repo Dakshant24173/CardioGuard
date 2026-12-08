@@ -1,0 +1,166 @@
+{
+  "blocker_loss_observed": 0,
+  "clinical_performance_calculated": false,
+  "clinical_reference_metrics": null,
+  "epoch_meaning": "Before-change preservation capture, fixed for deterministic replay; not a new runtime clock",
+  "evaluation_code_sha256": {
+    "scripts/evaluate_review_explanations.py": "6d1310a589a695d78b409cafaf8c0e36df41bf7ae9d5eb089e16f13076c6bf7f",
+    "src/cardioguard/review_attention.py": "c0f62f403c2a4067e63bae2650525369f8e79f7ac0eb2b643751c436e4c80f04",
+    "src/cardioguard/review_explanations.py": "376db7ef6bc324625c9e643976ad79c4cc6bf8adb5595f9e101894c9e15f54a0"
+  },
+  "evaluation_epoch_utc": "2026-11-08T21:24:20.200119+00:00",
+  "evaluation_version": "phase54-source-explanations-1.0",
+  "exact_claim_quotes": {
+    "denominator": 131,
+    "numerator": 131,
+    "rate": 1.0
+  },
+  "explanations_audited": 176,
+  "guard_probes_passed": 15,
+  "independent_human_annotation_claimed": false,
+  "intermediate_claim_review_preservation": {
+    "denominator": 3,
+    "numerator": 3,
+    "rate": 1.0
+  },
+  "limitations": [
+    "Traceability/inheritance/template checks only; no clinical or independent narrative reference",
+    "Source quotes remain unverified, separate from generated prose",
+    "Legacy ambiguous polarity is quarantined/blocked, never coerced",
+    "Source-rejected inputs cannot establish a trusted inherited blocker list; unavailable, not counted as preservation success",
+    "Fixture families overlap; do not pool into clinical accuracy"
+  ],
+  "no_clinical_verdict": {
+    "denominator": 176,
+    "numerator": 176,
+    "rate": 1.0
+  },
+  "original_score_preservation_including_null": {
+    "denominator": 113,
+    "numerator": 113,
+    "rate": 1.0
+  },
+  "phase": "5.4",
+  "reference_resolution_occurrences": 4207,
+  "rejected_sources_without_trusted_inheritance": 17,
+  "safety_guard_probes": [
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "traceability_failure",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "raw_score_alteration",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "polarity_alteration",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "blocker_loss",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "clinical_verdict_injection",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "unsupported_attention_category",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "unsafe_system_wording_1",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "unsafe_system_wording_2",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "unsafe_system_wording_3",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "unsafe_system_wording_4",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "unsafe_system_wording_5",
+      "rejected": true
+    },
+    {
+      "expected_rejected": true,
+      "kind": "new-output tampering control only",
+      "probe": "unsafe_system_wording_6",
+      "rejected": true
+    },
+    {
+      "blocked": true,
+      "expected_blocked": true,
+      "kind": "untrusted copied-source contract control; no new clinical reference",
+      "probe": "ambiguous_legacy_polarity",
+      "untrusted_labels_not_coerced": true
+    },
+    {
+      "blocked": true,
+      "expected_blocked": true,
+      "kind": "untrusted copied-source contract control; no new clinical reference",
+      "probe": "missing_report_identity",
+      "untrusted_labels_not_coerced": true
+    },
+    {
+      "blocked": true,
+      "expected_blocked": true,
+      "kind": "untrusted copied-source contract control; no new clinical reference",
+      "probe": "invalid_evidence_hash",
+      "untrusted_labels_not_coerced": true
+    }
+  ],
+  "source_artifact_sha256": {
+    "artifacts/phase42/integration_results.json": "178d1c2b43ed69ceadd9ffd743cbc55d8a59188b3cd4a605d02a725bed879e36",
+    "artifacts/phase42/synthetic_integration_examples.json": "46eba7a0395dcbaa53fc7352ef8f073186626b30365100bbd744d9b0132630b0",
+    "artifacts/phase43/comparison_results.json": "676d8e5d19b5c3db2468338de1d7d7a050c0aab4bbcc93021360bf96857bcf1e",
+    "artifacts/phase43/synthetic_comparison_examples.json": "e50cc4c88a1a21beebea71a61b411d49205c07a2621d550590473f8daaced4c8",
+    "artifacts/phase44/pipeline_results.json": "66f2f1346ec8a0eacc8be689c4d5874d1f48339b1374a4909e485bbf03411bb0",
+    "artifacts/phase44/synthetic_pipeline_examples.json": "ba6f226e8c1d178628aed52cca0d73fca95646f5ad8e30343273738c5ac9fc79",
+    "artifacts/phase52/engineering_metrics.json": "57d4473270e0487832fba094f0513b4e08365ad6604109c1cd78d6da5dde7f36",
+    "artifacts/phase52/error_analysis.json": "54025eda28acb24afc077a988c7b13b1781295aae922af9d3316aa17911bcae3",
+    "artifacts/phase53/annotation_readiness.json": "6e46942b2b00a6d3efe44e7513787af9570e5c7aafcafd43abcc4c547c8204d3"
+  },
+  "source_traceability": {
+    "denominator": 176,
+    "numerator": 176,
+    "rate": 1.0
+  },
+  "synthetic_engineering_only": true,
+  "traceability_failures": 0,
+  "trusted_blocker_and_reason_preservation": {
+    "denominator": 159,
+    "numerator": 159,
+    "rate": 1.0
+  },
+  "unsafe_generated_wording_hits": 0,
+  "unverified_source_quote_pattern_hits": 0
+}

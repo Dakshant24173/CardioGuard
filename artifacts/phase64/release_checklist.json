@@ -1,0 +1,96 @@
+{
+  "checks": {
+    "all_five_sections_render_in_app_test": {
+      "evidence": "test_startup_and_all_five_sections_without_model_import",
+      "passed": true
+    },
+    "application_pip_check": {
+      "passed": true,
+      "result": "No broken requirements found"
+    },
+    "clinical_limitations_visible": {
+      "evidence": "persistent app disclaimer, results text, limitations page and readiness document",
+      "passed": true
+    },
+    "existing_real_inference_provenance": {
+      "evidence": "two Phase 6.3 actual ECG 8 records revalidated read-only; 71 outputs each; no inference rerun",
+      "passed": true
+    },
+    "existing_website_started": {
+      "evidence": "HTTP health ok; root HTTP 200; loopback-only; temporary server stopped",
+      "passed": true
+    },
+    "failed_workflows_cannot_publish_stale_claims": {
+      "evidence": "worker, pipeline, explanation-audit and stale-result tests",
+      "passed": true
+    },
+    "final_documentation_and_machine_summary": {
+      "passed": true
+    },
+    "frozen_hashes": {
+      "count": 3,
+      "passed": true
+    },
+    "generic_ecg_rejected": {
+      "evidence": "scope, generic format, metadata, and Phase 4 contract rejection tests",
+      "passed": true
+    },
+    "historical_phase1_to_phase63_artifacts_preserved": {
+      "passed": true
+    },
+    "manual_browser_upload_verified": {
+      "conditional_release_rule_satisfied": true,
+      "environment_restriction_documented": true,
+      "passed": false,
+      "reproducible_local_steps_provided": true
+    },
+    "protected_environments_unchanged": {
+      "no_packages_installed": true,
+      "passed": true
+    },
+    "publication_requires_source_and_explanation_audit": {
+      "evidence": "failed source/audit regressions and reviewed adapter flow",
+      "passed": true
+    },
+    "relevant_app_tests": {
+      "errors": 0,
+      "failures": 0,
+      "passed": true,
+      "skipped": 0,
+      "tests": 133,
+      "warnings_reported": 0
+    },
+    "relevant_backend_tests": {
+      "errors": 0,
+      "failures": 0,
+      "passed": true,
+      "skipped": 0,
+      "tests": 648,
+      "warnings_reported": 0
+    },
+    "restricted_ecg_upload_validation": {
+      "evidence": "upload AppTest, structural/hash tests, recorded actual ECG 8 preview/inference evidence",
+      "passed": true
+    },
+    "saved_evidence_workflow": {
+      "evidence": "saved workflow AppTest and allowlisted-source regression",
+      "passed": true
+    },
+    "session_isolation_and_cleanup": {
+      "evidence": "session, concurrency and cleanup tests",
+      "passed": true
+    },
+    "six_fictional_workflows": {
+      "evidence": "all allowlisted source workflow tests and Phase 6.2 saved/fictional round-trip record",
+      "passed": true
+    },
+    "source_and_report_confirmation_gates": {
+      "evidence": "upload confirmation and explicit pairing tests",
+      "passed": true
+    }
+  },
+  "clinical_validation_performed": false,
+  "full_historical_test_suite_rerun": false,
+  "phase": "6.4",
+  "release_decision": "READY_WITH_DOCUMENTED_LIMITATIONS"
+}

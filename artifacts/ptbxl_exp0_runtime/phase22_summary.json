@@ -1,0 +1,59 @@
+{
+  "phase": "2.2",
+  "selection": "exp0",
+  "source_commit": "903cadc903772b7800fa17f1556c6a320de45fd3",
+  "preserved_files_checked": 73,
+  "changed_protected_files": [],
+  "tests": {
+    "passed": 11,
+    "warnings": 5,
+    "seconds": 18.26
+  },
+  "setup_script_repeat_run": "passed",
+  "model_loading": "passed_strict",
+  "inference_verified": false,
+  "phase23_started": false,
+  "runtime_dependency_metadata": "incomplete_loading_subset",
+  "evidence_files": [
+    {
+      "path": "configs/exp0/downloads.lock.json",
+      "size_bytes": 12469,
+      "sha256": "6afc90e89f3bb7c371c3266b1e8653c925e37cbdbc20434d13bda84f9b607c6f"
+    },
+    {
+      "path": "configs/exp0/installed-runtime.txt",
+      "size_bytes": 455,
+      "sha256": "c5ced8cc54c848b2e574fff90874ed277a5885fe829efb9d1c0dcd45cde199bb"
+    },
+    {
+      "path": "configs/exp0/requirements-loading.txt",
+      "size_bytes": 565,
+      "sha256": "ac9b89b765476bd7cd5897d553c14715bdfe7a4a321af5091b99c397b3758309"
+    },
+    {
+      "path": "configs/exp0/selected_bundle.json",
+      "size_bytes": 2778,
+      "sha256": "71004f6c87e7c7a4a3e2bc017011a4690f201fdb2d03f46989f756fc7409314b"
+    },
+    {
+      "path": "artifacts/ptbxl_exp0_runtime/dependency_check.json",
+      "size_bytes": 736,
+      "sha256": "6bcf85552f56c70c3f8660913e9debdf04dddad314e76af109cc3f998851bf76"
+    },
+    {
+      "path": "artifacts/ptbxl_exp0_runtime/dependency_check.txt",
+      "size_bytes": 521,
+      "sha256": "af21889805671f9394c2763ad5255155d55de326449929b988e16ea84adf95cf"
+    },
+    {
+      "path": "artifacts/ptbxl_exp0_runtime/installed_packages.json",
+      "size_bytes": 1619,
+      "sha256": "8d5acddda6ed2c20235b30dc6dd4adbe9d067a53bee4cfa0c444ee07ea367e87"
+    },
+    {
+      "path": "artifacts/ptbxl_exp0_runtime/loading_result.json",
+      "size_bytes": 3384,
+      "sha256": "fb32dc3e01187e9dc5eb994d753b080b362b58aa40fbc5d098053f311c69331f"
+    }
+  ]
+}

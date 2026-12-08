@@ -1,0 +1,6 @@
+{
+  "src/cardioguard/advanced_parser.py": "b33626cd9e73b3eba2daaaa835d58dec90bfee1400b2c010ac8a4c6b674ac0cd",
+  "src/cardioguard/claim_evaluation.py": "3c93cf5b09854ce24eeb99d276ea8d8a723948367f4fb43d8391542de138fe15",
+  "scripts/evaluate_claim_parser.py": "a23abac13b80b67b8dd0ba919881ec330c9129ac4a76bb235a87b261f871896a",
+  "artifacts/phase32/initial_evaluation_results.json": "a08719333f385ceaf7620d2c41907093ef210635ee79f1d59a6f8d33e29719e7"
+}

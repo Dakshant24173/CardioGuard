@@ -1,0 +1,570 @@
+{
+  "actual_artifact_and_source_hashes_verified": {
+    ".runtime/exp0/python/Lib/site-packages/fastai/basic_train.py": "4c9133185b58f7498617eca20f9e4baa1b56b70eacedfac3d5a44101359283df",
+    "artifacts/ptbxl_exp0_audit/original_source/code/models/basic_conv1d.py": "1d5ca4466be036bf97c593c7ce3c9db62dfe05b637ba59bd61d57c72f312cd7d",
+    "artifacts/ptbxl_exp0_audit/original_source/code/models/fastai_model.py": "848d8ace1fd86077b3c2f8819792be62cb0d5ef289f9f0afd0cb213173ff30ae",
+    "artifacts/ptbxl_exp0_audit/original_source/code/models/xresnet1d.py": "74d2969f51070deddb281d77f04a8c0ba5075faffbf89e77bbb385333594a2a1",
+    "artifacts/ptbxl_exp0_audit/original_source/code/utils/utils.py": "4da70f26d52a41d55ad25c713429f4b8e58f090d7f9f8b8780219dffeb71c914",
+    "artifacts/ptbxl_exp0_audit/output/exp0/models/fastai_xresnet1d101/models/fastai_xresnet1d101.pth": "ca52f8c81308d9fb07ccbfca2a0f53db9007e8fb5c5de3c28b382d05d6c087cb",
+    "artifacts/ptbxl_exp0_audit/recovery_sources/original_mlb.pkl": "d7d209e072c4c09500a53f6d86b7671f73fc3a11a639153dec7bfefd3037a25b",
+    "artifacts/ptbxl_exp0_audit/recovery_sources/original_standard_scaler.pkl": "3c5273f9b2375fcb8605382219b9f8b823d2cbb22334dccc6d3bc870b7f9173d",
+    "artifacts/ptbxl_exp0_runtime/phase23_source/timeseries_utils.py": "4bb0b0357cdc393c546b4cce1cc166995fb70aa9116b3febd275681d077455f5",
+    "data/raw/ptb-xl-phase25/records100/03000/03273_lr.dat": "94e1d4103f9e61d98d7c1851771a814894dc9a14f8a3f95bf9a9f0fdf4e5746e",
+    "data/raw/ptb-xl-phase25/records100/03000/03273_lr.hea": "6c05511cfae24cc7573bfa5d4fd832f2fb3c791d18a801ef5e266ca7a72d2a28",
+    "data/raw/ptb-xl-phase25/records100/03000/03401_lr.dat": "de0a74cf906613e64b6e041adc362bd84761ed196d287482007797ed9e15eb8a",
+    "data/raw/ptb-xl-phase25/records100/03000/03401_lr.hea": "6d61e07a0997a151813a61966e0efd5d8099b93db6def009e74f1ade3d2f3b13",
+    "data/raw/ptb-xl-phase25/records100/06000/06233_lr.dat": "0e59170e98d65350f295e5d12af5e9f4a0049ec9b2eeddda8e107505cccaa7e8",
+    "data/raw/ptb-xl-phase25/records100/06000/06233_lr.hea": "1fc2a8240e983fecf8e92f96435d1a88fdda035f1efd583dc772712c638fd417",
+    "data/raw/ptb-xl-phase25/records100/07000/07045_lr.dat": "5e46fa43364cb21deccde3a0e221c2d393302e7feff42cc24cb18080b34c6de0",
+    "data/raw/ptb-xl-phase25/records100/07000/07045_lr.hea": "025b1fe2ee80bb18502d53a1a3d629d12b3793e8fb466a10d029cdea1f30f389",
+    "data/raw/ptb-xl-phase25/records100/08000/08251_lr.dat": "001a006146babbaad91335e4200452adf5866de7f6848f3d13678ffc100c3acb",
+    "data/raw/ptb-xl-phase25/records100/08000/08251_lr.hea": "aa0d57d270eb5b02ce204e9fd1b46e62736511de6bb69fad15aa6a2436f9fa99",
+    "data/raw/ptb-xl-phase25/records100/11000/11079_lr.dat": "6c9c15fbe71e4a039ab53e14e396e6949f2db4a5ad3a6ed8113f0092cf615808",
+    "data/raw/ptb-xl-phase25/records100/11000/11079_lr.hea": "c867a0ca0d39d2fb4b9c5744e4939c787044e27ff174f313063b06a92e7b71f8",
+    "data/raw/ptb-xl-phase25/records100/13000/13041_lr.dat": "e780bedd845c9610f129cb6c3c355a2c45db83e81d5d9c16ce99542a3c4255fd",
+    "data/raw/ptb-xl-phase25/records100/13000/13041_lr.hea": "4c4b5850fa03e774a79137e663d47a65c5e8265dcf2599df6ad87ca65e44a37b",
+    "data/raw/ptb-xl-phase25/records100/16000/16116_lr.dat": "841a05764ce63fc0cb14cc5b487278509e120ff7e59966e2d4aa2537fa8e5600",
+    "data/raw/ptb-xl-phase25/records100/16000/16116_lr.hea": "3f5081ce4757711a68504020f8931b70bae2da2a73a86a1703f55ed4d042981e",
+    "data/raw/ptb-xl-phase25/records100/21000/21388_lr.dat": "3d52b91044c92dd37b7816f023e49e7c30fbfe3c62cce6186693907345c5f54f",
+    "data/raw/ptb-xl-phase25/records100/21000/21388_lr.hea": "e6e2dd30aed5fe465281e98968f49fc5f15a3a74fea9f50c94d6b98d04ad5d2f",
+    "data/raw/ptb-xl/records100/00000/00001_lr.dat": "308012fb657e1eea29a86902a8576e2e173594bd16f11ec1f45c7445cec97572",
+    "data/raw/ptb-xl/records100/00000/00001_lr.hea": "051aa38ee3f530df1f2dd35ec097439a54befceef18c60d4157da2a5628aefbb",
+    "data/raw/ptb-xl/records100/00000/00008_lr.dat": "8fbb29fe211d4fbfd718111c459efdcb6788bb5e9598a30961d98d54c7d490e7",
+    "data/raw/ptb-xl/records100/00000/00008_lr.hea": "76578466fc1fb3813652a5642380b7eafb23aa5ad88aa1acb7217eb9b1d05941",
+    "scripts/run_single_record_inference.py": "6628a10256fed9cfa0cf7cc962f8743404b143400b5353fecc1eefa1449884af",
+    "src/cardioguard/ecg_inference.py": "d78c4ada084235969c367ad225f2fc16e36c09d5b64169481265f2137190c54b",
+    "src/cardioguard/preprocessing.py": "d78819be0213cea490396071331e0fd495d9ae10da6e2a11ae86e6fd0dc11cdc"
+  },
+  "adapter_deterministic": true,
+  "architecture": "fastai_xresnet1d101",
+  "calibration": false,
+  "classes": [
+    "1AVB",
+    "2AVB",
+    "3AVB",
+    "ABQRS",
+    "AFIB",
+    "AFLT",
+    "ALMI",
+    "AMI",
+    "ANEUR",
+    "ASMI",
+    "BIGU",
+    "CLBBB",
+    "CRBBB",
+    "DIG",
+    "EL",
+    "HVOLT",
+    "ILBBB",
+    "ILMI",
+    "IMI",
+    "INJAL",
+    "INJAS",
+    "INJIL",
+    "INJIN",
+    "INJLA",
+    "INVT",
+    "IPLMI",
+    "IPMI",
+    "IRBBB",
+    "ISCAL",
+    "ISCAN",
+    "ISCAS",
+    "ISCIL",
+    "ISCIN",
+    "ISCLA",
+    "ISC_",
+    "IVCD",
+    "LAFB",
+    "LAO/LAE",
+    "LMI",
+    "LNGQT",
+    "LOWT",
+    "LPFB",
+    "LPR",
+    "LVH",
+    "LVOLT",
+    "NDT",
+    "NORM",
+    "NST_",
+    "NT_",
+    "PAC",
+    "PACE",
+    "PMI",
+    "PRC(S)",
+    "PSVT",
+    "PVC",
+    "QWAVE",
+    "RAO/RAE",
+    "RVH",
+    "SARRH",
+    "SBRAD",
+    "SEHYP",
+    "SR",
+    "STACH",
+    "STD_",
+    "STE_",
+    "SVARR",
+    "SVTAC",
+    "TAB_",
+    "TRIGU",
+    "VCLVH",
+    "WPW"
+  ],
+  "clinical_validation": false,
+  "dataset_metadata": {
+    "limitation": "Naive source dates lack established timezone/clock assurance; adapter deliberately retains unknown time. Patient/fold/date are not in the saved inference JSON.",
+    "path": "data/raw/ptb-xl/ptbxl_database.csv",
+    "recording_dates": [
+      {
+        "ecg_id": "1",
+        "patient_id": "15709",
+        "raw_recording_date": "1984-11-09 09:17:34",
+        "record_path": "records100/00000/00001_lr",
+        "reliability": "unassessed",
+        "source_field": "recording_date",
+        "strat_fold": 3,
+        "timezone": null,
+        "usable_timestamp": null
+      },
+      {
+        "ecg_id": "8",
+        "patient_id": "11275",
+        "raw_recording_date": "1984-12-01 14:49:52",
+        "record_path": "records100/00000/00008_lr",
+        "reliability": "unassessed",
+        "source_field": "recording_date",
+        "strat_fold": 9,
+        "timezone": null,
+        "usable_timestamp": null
+      },
+      {
+        "ecg_id": "3273",
+        "patient_id": "1040",
+        "raw_recording_date": "1989-08-05 08:59:43",
+        "record_path": "records100/03000/03273_lr",
+        "reliability": "unassessed",
+        "source_field": "recording_date",
+        "strat_fold": 9,
+        "timezone": null,
+        "usable_timestamp": null
+      },
+      {
+        "ecg_id": "3401",
+        "patient_id": "7511",
+        "raw_recording_date": "1989-09-09 14:02:38",
+        "record_path": "records100/03000/03401_lr",
+        "reliability": "unassessed",
+        "source_field": "recording_date",
+        "strat_fold": 9,
+        "timezone": null,
+        "usable_timestamp": null
+      },
+      {
+        "ecg_id": "6233",
+        "patient_id": "18411",
+        "raw_recording_date": "1991-06-03 10:31:00",
+        "record_path": "records100/06000/06233_lr",
+        "reliability": "unassessed",
+        "source_field": "recording_date",
+        "strat_fold": 9,
+        "timezone": null,
+        "usable_timestamp": null
+      },
+      {
+        "ecg_id": "7045",
+        "patient_id": "19599",
+        "raw_recording_date": "1991-09-26 14:58:38",
+        "record_path": "records100/07000/07045_lr",
+        "reliability": "unassessed",
+        "source_field": "recording_date",
+        "strat_fold": 9,
+        "timezone": null,
+        "usable_timestamp": null
+      },
+      {
+        "ecg_id": "8251",
+        "patient_id": "12459",
+        "raw_recording_date": "1992-06-21 15:17:08",
+        "record_path": "records100/08000/08251_lr",
+        "reliability": "unassessed",
+        "source_field": "recording_date",
+        "strat_fold": 9,
+        "timezone": null,
+        "usable_timestamp": null
+      },
+      {
+        "ecg_id": "11079",
+        "patient_id": "11908",
+        "raw_recording_date": "1993-09-24 08:53:21",
+        "record_path": "records100/11000/11079_lr",
+        "reliability": "unassessed",
+        "source_field": "recording_date",
+        "strat_fold": 9,
+        "timezone": null,
+        "usable_timestamp": null
+      },
+      {
+        "ecg_id": "13041",
+        "patient_id": "702",
+        "raw_recording_date": "1994-09-25 11:59:59",
+        "record_path": "records100/13000/13041_lr",
+        "reliability": "unassessed",
+        "source_field": "recording_date",
+        "strat_fold": 9,
+        "timezone": null,
+        "usable_timestamp": null
+      },
+      {
+        "ecg_id": "16116",
+        "patient_id": "14499",
+        "raw_recording_date": "1996-05-20 07:46:19",
+        "record_path": "records100/16000/16116_lr",
+        "reliability": "unassessed",
+        "source_field": "recording_date",
+        "strat_fold": 9,
+        "timezone": null,
+        "usable_timestamp": null
+      },
+      {
+        "ecg_id": "21388",
+        "patient_id": "9032",
+        "raw_recording_date": "2000-09-24 13:51:16",
+        "record_path": "records100/21000/21388_lr",
+        "reliability": "unassessed",
+        "source_field": "recording_date",
+        "strat_fold": 9,
+        "timezone": null,
+        "usable_timestamp": null
+      }
+    ],
+    "sha256": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b"
+  },
+  "downloads": false,
+  "encoder_inspection": "Literal pickle opcode order + pinned bytes + prior original strict-loader inspection; no pickle execution",
+  "findings_enabled": false,
+  "model_execution": false,
+  "model_weights_loaded": false,
+  "official_commit": "903cadc903772b7800fa17f1556c6a320de45fd3",
+  "original_scores_preserved": 781,
+  "phase": "4.1",
+  "records": [
+    {
+      "ecg_id": "1",
+      "evidence_sha256": "b301bfac9d1fc9add5638ca151aa518263dba3cd94c74a48866602e5f5b15674",
+      "header_first_line": "00001_lr 12 100 1000",
+      "header_time_fields_present": false,
+      "input_file_hashes_verified": [
+        {
+          "path": "data/raw/ptb-xl/records100/00000/00001_lr.dat",
+          "sha256": "308012fb657e1eea29a86902a8576e2e173594bd16f11ec1f45c7445cec97572"
+        },
+        {
+          "path": "data/raw/ptb-xl/records100/00000/00001_lr.hea",
+          "sha256": "051aa38ee3f530df1f2dd35ec097439a54befceef18c60d4157da2a5628aefbb"
+        }
+      ],
+      "preserved_scores": 71,
+      "recording_time_status": "unknown",
+      "signal_quality": "unassessed",
+      "source_report": "artifacts/ptbxl_exp0_runtime/single_record_inference.json",
+      "source_sha256": "01506ea4bdb0a8e2f73d4145b751d6c6d4f9d07d0c462d1d655eeabbf31ada6b",
+      "target_scores": {
+        "AFIB": 4.296489350963384e-05,
+        "SBRAD": 0.025287553668022156,
+        "SR": 0.9612012505531311,
+        "STACH": 0.00032275172998197377
+      }
+    },
+    {
+      "ecg_id": "8",
+      "evidence_sha256": "0ac2c2c3aafbfd25fa36e64fd6d46720beb9b85ca70cf7b3359c48de766ed4bb",
+      "header_first_line": "00008_lr 12 100 1000",
+      "header_time_fields_present": false,
+      "input_file_hashes_verified": [
+        {
+          "path": "data/raw/ptb-xl/records100/00000/00008_lr.dat",
+          "sha256": "8fbb29fe211d4fbfd718111c459efdcb6788bb5e9598a30961d98d54c7d490e7"
+        },
+        {
+          "path": "data/raw/ptb-xl/records100/00000/00008_lr.hea",
+          "sha256": "76578466fc1fb3813652a5642380b7eafb23aa5ad88aa1acb7217eb9b1d05941"
+        }
+      ],
+      "preserved_scores": 71,
+      "recording_time_status": "unknown",
+      "signal_quality": "unassessed",
+      "source_report": "artifacts/ptbxl_exp0_runtime/phase25_records/8.json",
+      "source_sha256": "411c087fa8416db9af28cc473c9b16616fb7487ae7e3abe839451363b6773645",
+      "target_scores": {
+        "AFIB": 4.262502625351772e-05,
+        "SBRAD": 0.0005692398990504444,
+        "SR": 0.9749876856803894,
+        "STACH": 0.0001816354924812913
+      }
+    },
+    {
+      "ecg_id": "3273",
+      "evidence_sha256": "329b71d003adf6a84773dc29b89d97b5d826db08a1d2b770339b8e8145101117",
+      "header_first_line": "03273_lr 12 100 1000",
+      "header_time_fields_present": false,
+      "input_file_hashes_verified": [
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/03000/03273_lr.dat",
+          "sha256": "94e1d4103f9e61d98d7c1851771a814894dc9a14f8a3f95bf9a9f0fdf4e5746e"
+        },
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/03000/03273_lr.hea",
+          "sha256": "6c05511cfae24cc7573bfa5d4fd832f2fb3c791d18a801ef5e266ca7a72d2a28"
+        }
+      ],
+      "preserved_scores": 71,
+      "recording_time_status": "unknown",
+      "signal_quality": "unassessed",
+      "source_report": "artifacts/ptbxl_exp0_runtime/phase25_records/3273.json",
+      "source_sha256": "2739058feacb9c0398f65473a094c3f67071202146f89a3dd83945e58d039bfd",
+      "target_scores": {
+        "AFIB": 9.374955880048219e-06,
+        "SBRAD": 0.0005670380778610706,
+        "SR": 0.9831681847572327,
+        "STACH": 1.26061167975422e-05
+      }
+    },
+    {
+      "ecg_id": "3401",
+      "evidence_sha256": "8d425a0d8c0a785adec402704fc155abe70264ee4a77d76b87579f995d2b04be",
+      "header_first_line": "03401_lr 12 100 1000",
+      "header_time_fields_present": false,
+      "input_file_hashes_verified": [
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/03000/03401_lr.dat",
+          "sha256": "de0a74cf906613e64b6e041adc362bd84761ed196d287482007797ed9e15eb8a"
+        },
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/03000/03401_lr.hea",
+          "sha256": "6d61e07a0997a151813a61966e0efd5d8099b93db6def009e74f1ade3d2f3b13"
+        }
+      ],
+      "preserved_scores": 71,
+      "recording_time_status": "unknown",
+      "signal_quality": "unassessed",
+      "source_report": "artifacts/ptbxl_exp0_runtime/phase25_records/3401.json",
+      "source_sha256": "fa03cf496cb4b4d2a1972e690b75ad1d56caa4150284ca50a3f898a1064a5ad7",
+      "target_scores": {
+        "AFIB": 0.0034587460104376078,
+        "SBRAD": 0.0008687471854500473,
+        "SR": 0.9678255915641785,
+        "STACH": 0.019726406782865524
+      }
+    },
+    {
+      "ecg_id": "6233",
+      "evidence_sha256": "7ffd299039adf6d1fb7a9f90844ba68cec60b1fd8dec11bb1cf7212d00849ec8",
+      "header_first_line": "06233_lr 12 100 1000",
+      "header_time_fields_present": false,
+      "input_file_hashes_verified": [
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/06000/06233_lr.dat",
+          "sha256": "0e59170e98d65350f295e5d12af5e9f4a0049ec9b2eeddda8e107505cccaa7e8"
+        },
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/06000/06233_lr.hea",
+          "sha256": "1fc2a8240e983fecf8e92f96435d1a88fdda035f1efd583dc772712c638fd417"
+        }
+      ],
+      "preserved_scores": 71,
+      "recording_time_status": "unknown",
+      "signal_quality": "unassessed",
+      "source_report": "artifacts/ptbxl_exp0_runtime/phase25_records/6233.json",
+      "source_sha256": "e19e748adf4c70a21a98f4eee9de0e4b3f43f8361436a52536d6e7436dfd029b",
+      "target_scores": {
+        "AFIB": 8.509116742061451e-05,
+        "SBRAD": 0.0008521978743374348,
+        "SR": 0.9677849411964417,
+        "STACH": 0.0005848589353263378
+      }
+    },
+    {
+      "ecg_id": "7045",
+      "evidence_sha256": "f8a0543b2a7dd4d6096f4ec96f411da1339a28694c6e8e72140a3931a9eca7e1",
+      "header_first_line": "07045_lr 12 100 1000",
+      "header_time_fields_present": false,
+      "input_file_hashes_verified": [
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/07000/07045_lr.dat",
+          "sha256": "5e46fa43364cb21deccde3a0e221c2d393302e7feff42cc24cb18080b34c6de0"
+        },
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/07000/07045_lr.hea",
+          "sha256": "025b1fe2ee80bb18502d53a1a3d629d12b3793e8fb466a10d029cdea1f30f389"
+        }
+      ],
+      "preserved_scores": 71,
+      "recording_time_status": "unknown",
+      "signal_quality": "unassessed",
+      "source_report": "artifacts/ptbxl_exp0_runtime/phase25_records/7045.json",
+      "source_sha256": "632d942468874308c80e097676836d9fc5bc098c3efbbe6e776224c7fbd12a1d",
+      "target_scores": {
+        "AFIB": 0.0022865182254463434,
+        "SBRAD": 0.0048412359319627285,
+        "SR": 0.961725652217865,
+        "STACH": 0.0003694133192766458
+      }
+    },
+    {
+      "ecg_id": "8251",
+      "evidence_sha256": "d7ec8c846d7ef7d3bd223d89049df67728ed4157eeda2f7eb502c1d4f24d4082",
+      "header_first_line": "08251_lr 12 100 1000",
+      "header_time_fields_present": false,
+      "input_file_hashes_verified": [
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/08000/08251_lr.dat",
+          "sha256": "001a006146babbaad91335e4200452adf5866de7f6848f3d13678ffc100c3acb"
+        },
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/08000/08251_lr.hea",
+          "sha256": "aa0d57d270eb5b02ce204e9fd1b46e62736511de6bb69fad15aa6a2436f9fa99"
+        }
+      ],
+      "preserved_scores": 71,
+      "recording_time_status": "unknown",
+      "signal_quality": "unassessed",
+      "source_report": "artifacts/ptbxl_exp0_runtime/phase25_records/8251.json",
+      "source_sha256": "9c64587fc146d8752437f19131af4b90be69ccb7e014d8d87f008d9dd83e5d84",
+      "target_scores": {
+        "AFIB": 0.00116085191257298,
+        "SBRAD": 0.11411606520414352,
+        "SR": 0.9265155792236328,
+        "STACH": 0.0005917607923038304
+      }
+    },
+    {
+      "ecg_id": "11079",
+      "evidence_sha256": "39072759acdc1925bd2f78ca57be6ef7b91fe0d1a0cc86c6dee978a57088a925",
+      "header_first_line": "11079_lr 12 100 1000",
+      "header_time_fields_present": false,
+      "input_file_hashes_verified": [
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/11000/11079_lr.dat",
+          "sha256": "6c9c15fbe71e4a039ab53e14e396e6949f2db4a5ad3a6ed8113f0092cf615808"
+        },
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/11000/11079_lr.hea",
+          "sha256": "c867a0ca0d39d2fb4b9c5744e4939c787044e27ff174f313063b06a92e7b71f8"
+        }
+      ],
+      "preserved_scores": 71,
+      "recording_time_status": "unknown",
+      "signal_quality": "unassessed",
+      "source_report": "artifacts/ptbxl_exp0_runtime/phase25_records/11079.json",
+      "source_sha256": "110638cbc1b05f7b3efd80796cb6fbd73908b2ab26660cff189817bd2ed38e9d",
+      "target_scores": {
+        "AFIB": 0.0003388014156371355,
+        "SBRAD": 0.02012714371085167,
+        "SR": 0.9384837746620178,
+        "STACH": 0.0003635491884779185
+      }
+    },
+    {
+      "ecg_id": "13041",
+      "evidence_sha256": "1886e985513157a1bf18df4fdfa57010128cd0a3d04ae79f6f7ed6f6ad1e768c",
+      "header_first_line": "13041_lr 12 100 1000",
+      "header_time_fields_present": false,
+      "input_file_hashes_verified": [
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/13000/13041_lr.dat",
+          "sha256": "e780bedd845c9610f129cb6c3c355a2c45db83e81d5d9c16ce99542a3c4255fd"
+        },
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/13000/13041_lr.hea",
+          "sha256": "4c4b5850fa03e774a79137e663d47a65c5e8265dcf2599df6ad87ca65e44a37b"
+        }
+      ],
+      "preserved_scores": 71,
+      "recording_time_status": "unknown",
+      "signal_quality": "unassessed",
+      "source_report": "artifacts/ptbxl_exp0_runtime/phase25_records/13041.json",
+      "source_sha256": "bf70cf4a4e78ba338c1f2046fb5a61871319bd64d3a189c880e60c0a8574862b",
+      "target_scores": {
+        "AFIB": 0.00011913713387912139,
+        "SBRAD": 0.003213188610970974,
+        "SR": 0.9640739560127258,
+        "STACH": 0.0011217197170481086
+      }
+    },
+    {
+      "ecg_id": "16116",
+      "evidence_sha256": "6276732bccaf0b7302ee39bb4440ef9c4277a297f9464d9d8f126104d90755e4",
+      "header_first_line": "16116_lr 12 100 1000",
+      "header_time_fields_present": false,
+      "input_file_hashes_verified": [
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/16000/16116_lr.dat",
+          "sha256": "841a05764ce63fc0cb14cc5b487278509e120ff7e59966e2d4aa2537fa8e5600"
+        },
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/16000/16116_lr.hea",
+          "sha256": "3f5081ce4757711a68504020f8931b70bae2da2a73a86a1703f55ed4d042981e"
+        }
+      ],
+      "preserved_scores": 71,
+      "recording_time_status": "unknown",
+      "signal_quality": "unassessed",
+      "source_report": "artifacts/ptbxl_exp0_runtime/phase25_records/16116.json",
+      "source_sha256": "70e84699e601ada74b6b619d18e4cd8ee8987d4af45e2f06ff79ce1eb05718d2",
+      "target_scores": {
+        "AFIB": 0.010073939338326454,
+        "SBRAD": 0.01142931915819645,
+        "SR": 0.8802658915519714,
+        "STACH": 0.0011641740566119552
+      }
+    },
+    {
+      "ecg_id": "21388",
+      "evidence_sha256": "33ddc34cfa04eaedea405dae455a2ed365a8e022f04da66acf4818042867f264",
+      "header_first_line": "21388_lr 12 100 1000",
+      "header_time_fields_present": false,
+      "input_file_hashes_verified": [
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/21000/21388_lr.dat",
+          "sha256": "3d52b91044c92dd37b7816f023e49e7c30fbfe3c62cce6186693907345c5f54f"
+        },
+        {
+          "path": "data/raw/ptb-xl-phase25/records100/21000/21388_lr.hea",
+          "sha256": "e6e2dd30aed5fe465281e98968f49fc5f15a3a74fea9f50c94d6b98d04ad5d2f"
+        }
+      ],
+      "preserved_scores": 71,
+      "recording_time_status": "unknown",
+      "signal_quality": "unassessed",
+      "source_report": "artifacts/ptbxl_exp0_runtime/phase25_records/21388.json",
+      "source_sha256": "02112c6b4748caadd882a5abbfa031e3eede34407249031d2d99858ce5e4c722",
+      "target_scores": {
+        "AFIB": 0.98780357837677,
+        "SBRAD": 0.0003219576319679618,
+        "SR": 0.001807713066227734,
+        "STACH": 0.000337941077305004
+      }
+    }
+  ],
+  "saved_reports_adapted": 11,
+  "targets": {
+    "AFIB": {
+      "canonical_finding": "atrial_fibrillation",
+      "index": 4
+    },
+    "SBRAD": {
+      "canonical_finding": "sinus_bradycardia",
+      "index": 59
+    },
+    "SR": {
+      "canonical_finding": "sinus_rhythm",
+      "index": 61
+    },
+    "STACH": {
+      "canonical_finding": "sinus_tachycardia",
+      "index": 62
+    }
+  },
+  "verification_verdicts_enabled": false
+}

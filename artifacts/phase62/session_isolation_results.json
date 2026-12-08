@@ -1,0 +1,56 @@
+{
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "check": "other_session_has_no_report_result_or_confirmation_alias",
+      "passed": true
+    },
+    {
+      "check": "analysis_ids_differ",
+      "passed": true
+    },
+    {
+      "check": "reset_removes_own_source_result_and_confirmation_references",
+      "passed": true
+    },
+    {
+      "check": "reset_does_not_change_other_session",
+      "passed": true
+    },
+    {
+      "check": "identical_rerun_does_not_submit",
+      "passed": true
+    },
+    {
+      "check": "report_edit_clears_publication_pairing_and_preparation",
+      "passed": true
+    },
+    {
+      "check": "selection_edit_clears_publication_pairing_and_preparation",
+      "passed": true
+    },
+    {
+      "check": "schema_edit_clears_publication_pairing_and_preparation",
+      "passed": true
+    },
+    {
+      "check": "missing_confirmation_blocks_submission",
+      "passed": true
+    },
+    {
+      "check": "failed_audit_publishes_no_partial_claims_or_scores",
+      "passed": true
+    },
+    {
+      "check": "exception_message_not_exposed",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "passed": 11,
+  "phase": "6.2",
+  "secure_memory_erasure_claimed": false,
+  "separate_streamlit_sessions_tested_in": "tests/test_app_workflow.py::test_two_independent_streamlit_sessions_do_not_share_report_or_result",
+  "source_payloads_persisted": false,
+  "synthetic_engineering_only": true
+}

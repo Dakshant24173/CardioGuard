@@ -1,0 +1,19 @@
+{
+  "protocol_version": "phase51-four-track-1.0",
+  "frozen_at_utc": "2026-11-08T10:11:23.371387+00:00",
+  "protocol_path": "docs/phase5_1_evaluation_protocol.md",
+  "protocol_sha256": "8b8f1ac9aec8f3cf524a5a40f497338ecc1836d72ac2cfa62ace63a23d22c59d",
+  "sources_sha256": {
+    "data/raw/ptb-xl/ptbxl_database.csv": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b",
+    "data/raw/ptb-xl/scp_statements.csv": "ad05b0b1fcae83bb1230755ad9cfc7c96f303feddc08a4a9ad5bdc9ca63bac8f",
+    "configs/exp0/selected_bundle.json": "54a1398bcda3d6f27e90a945dcf7eaded299a2c7cec7814a38cf24610b52b3c3",
+    "artifacts/phase33/annotated_reports.json": "f100b303fd539db12b66e42602d9aa8a2e6987d08dcce2da752f0dc275a35869",
+    "artifacts/phase33/evaluation_results.json": "5efc9ee4d5d79e37eed3b45706df075a15f33a16a034803dd1a92a17c4a2c075",
+    "src/cardioguard/report_parser.py": "7f1c7b784e9ecba64b734259a8bdcc4c6fcbcb7d840c516b83d4a4993b946634",
+    "src/cardioguard/advanced_parser.py": "9973658da7511d4c5c2621f0ca8d4db284da12f7c7e98b3b217ab517466942d9"
+  },
+  "test_metadata_and_historical_results_already_known": true,
+  "new_model_test_performance_calculated": false,
+  "threshold_tuning_performed": false,
+  "phase52_authorized": false
+}
